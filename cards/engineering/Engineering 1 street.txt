@@ -1,4 +1,4 @@
-# Engineering 1 street, v0.1, for room_builder v2.0
+# Engineering 1 street, v0.2, for room_builder v2.0
 finish;amber;.88,.52,.14,1;;1
 finish;bay;1,.97,.9,1;;1
 finish;blockw;1,1,1,1;engineering wall;.2
@@ -202,17 +202,17 @@ eng console;console;lit,equip,3,.06;3.165,-12.75,.755;1.8,1.45,1.26;0,0,270;mesh
 eng tool chest;tool chest;;-3.6,-15.25,.651;.95,.5,1.047;0,0,90;mesh;hull;@amber/bright/ink;;1,1,0,0;1
 hab planter;planter;;1.95,-20.15,.725;1.68,.96,1.2;0,0,0;mesh;hull;@leaf/soil/stone;;1,1,0,0;1
 hab seat;bench seat;;1.25,-28.58,.615;2.2,.7,.98;0,0,180;mesh;hull;@cloth/timber;;1,1,0,0;1
-eng bay lamp;bay lamp;lit,lights,0,.14;.05,10.35,5.075;.492,.5,.7;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;.05,10.35,5.775;.492,.5,.7;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
 prim;light prim;light,lights,1,.97,.92,0.95,10,0.6;.05,10.35,4.825;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-eng bay lamp;bay lamp;lit,lights,0,.14;.05,4.99,5.075;.492,.5,.7;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;.05,4.99,5.775;.492,.5,.7;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
 prim;light prim;light,lights,1,.97,.92,0.95,10,0.6;.05,4.99,4.825;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-eng bay lamp;bay lamp;lit,lights,0,.14;.05,-.37,5.075;.492,.5,.7;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;.05,-.37,5.775;.492,.5,.7;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
 prim;light prim;light,lights,1,.97,.92,0.95,10,0.6;.05,-.37,4.825;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-eng bay lamp;bay lamp;lit,lights,0,.14;.05,-5.73,5.075;.492,.5,.7;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;.05,-5.73,5.775;.492,.5,.7;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
 prim;light prim;light,lights,1,.97,.92,0.95,10,0.6;.05,-5.73,4.825;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-eng bay lamp;bay lamp;lit,lights,0,.14;.05,-11.09,5.075;.492,.5,.7;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;.05,-11.09,5.775;.492,.5,.7;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
 prim;light prim;light,lights,1,.97,.92,0.95,10,0.6;.05,-11.09,4.825;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-eng bay lamp;bay lamp;lit,lights,0,.14;.05,-16.45,5.075;.492,.5,.7;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;.05,-16.45,5.775;.492,.5,.7;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
 prim;light prim;light,lights,1,.97,.92,0.95,10,0.6;.05,-16.45,4.825;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
 HS lamp;lamp;lit,lights,1,.12;-1.75,15.95,3.145;1.5,.2,.56;0,0,90;mesh;none;0.30,0.32,0.35/1.00,0.97,0.90;;1,1,0,0;1
 prim;light prim;light,lights,1,.97,.92,0.6,7,0.6;-1.75,15.95,2.625;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

@@ -1,0 +1,74 @@
+finish;amber;.88,.52,.14,1;;1
+finish;batten;1,.96,.86,1;;1
+finish;bay;1,.97,.9,1;;1
+finish;blockw;1,1,1,1;engineering wall;.2
+finish;bright;.7,.72,.74,1;steel;1
+finish;cable1;.9,.45,.1,1;;1
+finish;cell;.16,.19,.24,1;;1
+finish;cloth;.86,.52,.36,1;plaster;.5
+finish;copper;.72,.42,.22,1;;1
+finish;desk;.82,.83,.82,1;;1
+finish;duct;.66,.69,.71,1;steel;.5
+finish;esign;1,.99,1,1;engineering signs;0
+finish;go2;.35,.95,.6,1;;1
+finish;grille;.42,.45,.48,.38;;1
+finish;hid;1,1,1,0;;1
+finish;ink;.12,.13,.15,1;;1
+finish;m_air_filter;.12,.12,.13,1;;1
+finish;m_band;.15,.15,.16,1;;1
+finish;m_battery;.08,.08,.09,1;;1
+finish;m_battery_terminal;.8,.12,.1,1;;1
+finish;m_bellows;.4,.4,.42,1;;1
+finish;m_black;.1,.1,.11,1;;1
+finish;m_cabinet;.3,.4,.52,1;;1
+finish;m_coil_glow;.3,.85,1,1;;1
+finish;m_concrete;.6,.61,.6,1;;1
+finish;m_coupling;.8,.7,.3,1;;1
+finish;m_cryocooler;.35,.42,.55,1;;1
+finish;m_cryostat;.86,.88,.9,1;;1
+finish;m_current_lead;.8,.45,.2,1;;1
+finish;m_dipstick;.98,.85,.2,1;;1
+finish;m_dump_resistor;.18,.16,.15,1;;1
+finish;m_estop;.85,.1,.1,1;;1
+finish;m_frame;.22,.24,.26,1;;1
+finish;m_fuel_gauge;.75,.85,.85,1;;1
+finish;m_fuel_pipe;.95,.8,.1,1;;1
+finish;m_fuel_valve;.85,.12,.1,1;;1
+finish;m_galv;.7,.72,.72,1;;1
+finish;m_grille;.22,.22,.22,1;;1
+finish;m_lamp;.2,.9,.3,1;;1
+finish;m_lamp_fault;.9,.15,.12,1;;1
+finish;m_lamp_run;.2,.85,.35,1;;1
+finish;m_lamp_standby;.95,.65,.1,1;;1
+finish;m_loto_hasp;.85,.3,.75,1;;1
+finish;m_oil_filter;.15,.3,.7,1;;1
+finish;m_panel;.12,.13,.14,1;;1
+finish;m_pcs;.36,.44,.4,1;;1
+finish;m_radiator;.55,.57,.6,1;;1
+finish;m_rubber;.2,.2,.21,1;;1
+finish;m_rust;.55,.27,.16,1;;1
+finish;m_screen;.05,.12,.14,1;;1
+finish;m_silencer;.88,.88,.86,1;;1
+finish;m_tank;.35,.42,.38,1;;1
+finish;m_tray;.45,.47,.47,1;;1
+finish;m_warning;.95,.78,.1,1;;1
+finish;m_yellow;.88,.62,.1,1;;1
+finish;psign;1,1,.98,1;power signs;0
+finish;red;.8,.16,.12,1;;1
+finish;screed;1,1,1,1;engineering floor;.25
+finish;screen;.1,.12,.14,1;;1
+finish;slatey;.27,.31,.34,1;;1
+finish;soffit;.8,.81,.8,1;plaster;.25
+finish;steel;.42,.44,.46,1;steel;.5
+finish;tread;.66,.66,.65,1;maintenance floor;.25
+finish;treadp;.3,.32,.34,1;steel;.5
+finish;white;.93,.93,.91,1;;1
+align;Sim centre;-104,-35.45,-25.245
+prim;Power hall floor;;0,0,0;22.8,23.9,.25;0,0,0;box;hull;@screed;;p,.125,.125,-.5,-.3625;1
+prim;floor drift;;20.5,-2.95,0;18.2,6,.25;0,0,0;box;hull;@screed;;p,.125,.125,-.375,-.1;1
+prim;wall hall n over;;0,11.85,7.625;22.8,.2,5;0,0,0;box;hull;@blockw;;p,.1,.05,.1742,.25;1
+prim;wall hall n;;-7.6,11.85,2.625;7.6,.2,5;0,0,0;box;hull;@blockw;;p,.1,.05,.1742,-.25;1
+prim;wall hall n;;7.6,11.85,2.625;7.6,.2,5;0,0,0;box;hull;@blockw;;p,.1,.05,.1166,-.25;1
+prim;wall hall s;;0,-11.85,5.125;22.8,.2,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.3564,0;1
+prim;wall hall w;;-11.3,0,5.125;.2,23.5,10;0,0,0;box;hull;@blockw;;p,.1,.05,.1866,0;1
+prim;wall hall e over;;11.3,0,7.625;.2,23.5,5;0,0,0;box;hull;@blockw;;p,.1,.05,-.4122,.25;1

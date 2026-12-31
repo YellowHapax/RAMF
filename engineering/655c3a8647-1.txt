@@ -1,0 +1,46 @@
+finish;amber;.88,.52,.14,1;;1
+finish;bay;1,.97,.9,1;;1
+finish;blockw;1,1,1,1;engineering wall;.2
+finish;blue;.16,.36,.62,1;;1
+finish;bright;.7,.72,.74,1;steel;1
+finish;card;.72,.56,.38,1;;1
+finish;copper;.72,.42,.22,1;;1
+finish;dark;.2,.21,.23,1;;1
+finish;duct;.66,.69,.71,1;steel;.5
+finish;esign;1,.99,1,1;engineering signs;0
+finish;felt;.27,.33,.36,1;plaster;.5
+finish;green;.2,.44,.26,1;;1
+finish;hid;1,1,1,0;;1
+finish;ink;.12,.13,.15,1;;1
+finish;paint;.36,.5,.47,1;;1
+finish;pipe;.62,.66,.68,1;steel;.5
+finish;red;.8,.16,.12,1;;1
+finish;screed;1,1,1,1;engineering floor;.25
+finish;screen;.1,.12,.14,1;;1
+finish;soffit;.8,.81,.8,1;plaster;.25
+finish;steel;.42,.44,.46,1;steel;.5
+finish;timber;1,1,1,1;timber;.5
+finish;white;.93,.93,.91,1;;1
+align;Sim centre;-38,2.85,-11.245
+prim;Engineering east floor;;0,0,0;12.2,18.1,.25;0,0,0;box;hull;@screed;;p,.125,.125,0,.2125;1
+prim;floor machine;;-2.85,25,0;6.5,8.5,.25;0,0,0;box;hull;@screed;;p,.125,.125,.2875,.4625;1
+prim;floor cell plant;;2.35,-13.2,0;7.5,8.3,.25;0,0,0;box;hull;@screed;;p,.125,.125,-.4125,-.0875;1
+prim;wall machine n;;-2.8,29.15,2.475;6.2,.2,4.7;0,0,0;box;hull;@blockw;;p,.1,.05,.16,-.265;1
+prim;ceiling machine;;-2.8,24.95,4.725;6.2,8.2,.2;0,0,0;box;hull;@soffit;;p,.125,.125,.3,.45;1
+prim;wall bay over shop;;.1,9.15,6.775;12,.2,4.3;0,0,0;box;hull;@blockw;;p,.1,.05,.4,.165;1
+prim;wall bay e;;6,4.05,4.525;.2,10,8.8;0,0,0;box;hull;@blockw;;p,.1,.05,.144,-.06;1
+prim;wall bay s;;0,-.85,4.525;11.8,.2,8.8;0,0,0;box;hull;@blockw;;p,.1,.05,.02,-.06;1
+prim;wall cell e;;6,-9.15,3.225;.2,16.4,6.2;0,0,0;box;hull;@blockw;;p,.1,.05,-.236,-.19;1
+prim;wall cell s over;;0,-8.95,4.475;11.8,.2,3.7;0,0,0;box;hull;@blockw;;p,.1,.05,-.4778,-.065;1
+prim;wall cell s;;-2.1,-8.95,1.375;7.6,.2,2.5;0,0,0;box;hull;@blockw;;p,.1,.05,-.4778,-.375;1
+prim;wall cell s;;4.5,-8.95,1.375;2.8,.2,2.5;0,0,0;box;hull;@blockw;;p,.1,.05,.0802,-.375;1
+prim;wall plant w;;-1.3,-13.2,2.625;.2,8.3,5;0,0,0;box;hull;@blockw;;p,.1,.05,-.1864,-.25;1
+prim;wall plant s;;2.35,-17.25,2.625;7.1,.2,5;0,0,0;box;hull;@blockw;;p,.1,.05,.3282,-.25;1
+prim;ceiling bay;;0,4.15,8.825;11.8,9.8,.2;0,0,0;box;hull;@soffit;;p,.125,.125,0,.25;1
+prim;ceiling cell;;0,-4.9,6.225;11.8,7.9,.2;0,0,0;box;hull;@soffit;;p,.125,.125,0,-.0125;1
+prim;ceiling plant;;2.35,-13.1,5.025;7.1,8.1,.2;0,0,0;box;hull;@soffit;;p,.125,.125,-.4125,-.0625;1
+HS door frame;door frame plant;;2.4,-8.95,1.375;1.4,.26,2.5;0,0,0;mesh;none;0.48,0.50,0.52/0.12,0.12,0.13;;1,1,0,0;1
+HS door leaf;door plant;door,staff,s,1.25,engplant,2.400,-8.954,1.325;2.4,-8.954,1.325;1.292,.062,2.39;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign plant;;2.4,-8.835,2.985;1.7,.03,.317;0,0,180;box;none;@esign;;.3301,.0615,-.334,.2104;1
+eng lathe;lathe;;-4.251,28.485,.935;2.701,.89,1.62;0,0,0;mesh;hull;@amber/bright/ink/paint/screen;;1,1,0,0;1
+eng lathe;lathe;;-1.401,28.485,.935;2.701,.89,1.62;0,0,0;mesh;hull;@amber/bright/ink/paint/screen;;1,1,0,0;1

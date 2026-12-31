@@ -1,4 +1,6 @@
-Engineering 1 street;3165750705;9;214
+Engineering 1 street;e8a5d96595;9;214
 Engineering 2 west rooms;d043234b83;7;156
-Engineering 3 east rooms;5db7e28154;5;107
+Engineering 3 east rooms;655c3a8647;5;107
 Engineering 4 Electrical shop;abfdac7054;4;85
+Engineering 5 power hall;8cb2871ba7;10;240
+Engineering 6 control;358ecd9b07;5;111

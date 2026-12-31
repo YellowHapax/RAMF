@@ -1,0 +1,31 @@
+eng tool chest;tool chest;;-1.4,8.28,.651;.95,.5,1.047;0,0,0;mesh;hull;@amber/bright/ink;;1,1,0,0;1
+HS cabinet;cabinet;;1,8.77,1.15;.78,.55,2.05;0,0,0;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+HS cabinet;cabinet;;1.8,8.77,1.15;.78,.55,2.05;0,0,0;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+HS cabinet;cabinet;;2.6,8.77,1.15;.78,.55,2.05;0,0,0;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+eng test rig;test rig;;.6,-5.05,1.05;4.6,2.4,1.85;0,0,0;mesh;hull;@amber/bright/copper/ink/paint/screen;;1,1,0,0;1
+prim;sound panel;;-4.2,-.985,2.675;1.1,.07,3.3;0,0,0;box;none;@felt;;.55,1.65,0,0;1
+prim;sound panel;;-1.8,-.985,2.675;1.1,.07,3.3;0,0,0;box;none;@felt;;.55,1.65,0,0;1
+prim;sound panel;;.6,-.985,2.675;1.1,.07,3.3;0,0,0;box;none;@felt;;.55,1.65,0,0;1
+prim;sound panel;;3,-.985,2.675;1.1,.07,3.3;0,0,0;box;none;@felt;;.55,1.65,0,0;1
+prim;sound panel;;4.825,-.985,2.675;1.55,.07,3.3;0,0,0;box;none;@felt;;.775,1.65,0,0;1
+prim;sound panel;;5.865,-2.85,2.675;.07,1.6,3.3;0,0,0;box;none;@felt;;.8,1.65,0,0;1
+prim;sound panel;;5.865,-5.05,2.675;.07,1.6,3.3;0,0,0;box;none;@felt;;.8,1.65,0,0;1
+prim;sound panel;;5.865,-7.25,2.675;.07,1.6,3.3;0,0,0;box;none;@felt;;.8,1.65,0,0;1
+prim;hazard strip;;.6,-7,.116;5.8,.3,.042;0,0,0;box;none;@esign;;.4758,.0293,-.2621,.084;1
+prim;extract duct;;.35,-8.05,5.275;10.7,.6,.5;0,0,0;box;none;@duct;;5.35,.3,0,0;1
+HS hanger;duct hanger;;-3,-8.05,5.55;.66,.042,1.15;0,0,0;mesh;none;0.48,0.50,0.52;;1,1,0,0;1
+HS hanger;duct hanger;;3,-8.05,5.55;.66,.042,1.15;0,0,0;mesh;none;0.48,0.50,0.52;;1,1,0,0;1
+eng receiver;receiver;;0,-15.7,1.475;1.108,1.209,2.7;0,0,180;mesh;hull;@amber/blue/ink/pipe/white;;1,1,0,0;1
+prim;drop;;0,-15.75,3.125;.1,.1,.6;0,0,0;cyl;none;@pipe;;.157,.3,0,0;1
+eng receiver;receiver;;2.55,-15.7,1.475;1.108,1.209,2.7;0,0,180;mesh;hull;@amber/blue/ink/pipe/white;;1,1,0,0;1
+prim;drop;;2.55,-15.75,3.125;.1,.1,.6;0,0,0;cyl;none;@pipe;;.157,.3,0,0;1
+eng receiver;receiver;;5.1,-15.7,1.475;1.108,1.209,2.7;0,0,180;mesh;hull;@amber/blue/ink/pipe/white;;1,1,0,0;1
+prim;drop;;5.1,-15.75,3.125;.1,.1,.6;0,0,0;cyl;none;@pipe;;.157,.3,0,0;1
+prim;coolant header;;2.55,-15.75,3.475;.11,.11,5.2;0,90,0;cyl;none;@green;;.173,2.6,0,0;1
+bot pump;pump;;.61,-11.45,.615;1.52,.7,.98;0,0,0;mesh;hull;@blue/dark/pipe/steel;;1,1,0,0;1
+bot pump;pump;;4.21,-11.45,.615;1.52,.7,.98;0,0,0;mesh;hull;@blue/dark/pipe/steel;;1,1,0,0;1
+prim;pump riser;;1.08,-11.45,2.265;.1,.1,2.32;0,0,0;cyl;none;@pipe;;.157,1.16,0,0;1
+prim;pump riser;;4.68,-11.45,2.265;.1,.1,2.32;0,0,0;cyl;none;@pipe;;.157,1.16,0,0;1
+prim;coolant header;;3.075,-11.45,3.475;.11,.11,4.15;0,90,0;cyl;none;@green;;.173,2.075,0,0;1
+prim;coolant cross;;5.2,-13.6,3.475;.116,.116,4.4;90,0,0;cyl;none;@green;;.182,2.2,0,0;1
+HS lamp;lamp;lit,lights,1,.12;-3.8,25.55,4.345;1.5,.2,.56;0,0,90;mesh;none;0.30,0.32,0.35/1.00,0.97,0.90;;1,1,0,0;1
