@@ -1,0 +1,28 @@
+hab counter;permit counter;;3.73,12.5,.765;3.28,.8,1.28;0,0,90;mesh;hull;@dark/steel/stone/timber/white;;1,1,0,0;1
+prim;sign board;;-.15,14.885,1.875;2.2,.03,1.271;0,0,0;box;none;@esign;;.4395,.2539,-.2793,-.3574;1
+HS cabinet;cabinet;;-5.35,14.6,1.15;.78,.55,2.05;0,0,0;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+HS cabinet;cabinet;;2.45,14.6,1.15;.78,.55,2.05;0,0,0;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+hab seat;bench seat;;3.25,6.47,.615;2.2,.7,.98;0,0,180;mesh;hull;@cloth/timber;;1,1,0,0;1
+hab planter;planter;;.05,6.6,.725;1.68,.84,1.2;0,0,0;mesh;hull;@leaf/soil/stone;;1,1,0,0;1
+eng shelving;shelving;;-4.75,5.58,1.225;1.9,.6,2.2;0,0,0;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng shelving;shelving;;-4.75,-3.58,1.225;1.9,.6,2.2;0,0,180;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng shelving;shelving;;-2.8,5.58,1.225;1.9,.6,2.2;0,0,0;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng shelving;shelving;;-2.8,-3.58,1.225;1.9,.6,2.2;0,0,180;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng shelving;shelving;;-.85,5.58,1.225;1.9,.6,2.2;0,0,0;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng shelving;shelving;;-.85,-3.58,1.225;1.9,.6,2.2;0,0,180;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng shelving;shelving;;1.1,5.58,1.225;1.9,.6,2.2;0,0,0;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng shelving;shelving;;1.1,-3.58,1.225;1.9,.6,2.2;0,0,180;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng shelving;shelving;;3.05,5.58,1.225;1.9,.6,2.2;0,0,0;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng shelving;shelving;;3.05,-3.58,1.225;1.9,.6,2.2;0,0,180;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng shelving;shelving;;4.99,5.58,1.225;1.9,.6,2.2;0,0,0;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng shelving;shelving;;4.99,-3.58,1.225;1.9,.6,2.2;0,0,180;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng pallet;pallet;;-4.75,3.8,.8;1.2,1,1.35;0,0,0;mesh;hull;@blue/card/ink/timber;;1,1,0,0;1
+eng pallet;pallet;;-3.05,3.7,.8;1.2,1,1.35;0,0,90;mesh;hull;@blue/card/ink/timber;;1,1,0,0;1
+eng pallet;pallet;;-4.65,-2.3,.8;1.2,1,1.35;0,0,0;mesh;hull;@blue/card/ink/timber;;1,1,0,0;1
+eng pallet;pallet;;.85,3.8,.8;1.2,1,1.35;0,0,0;mesh;hull;@blue/card/ink/timber;;1,1,0,0;1
+eng pallet;pallet;;1.05,-2.4,.8;1.2,1,1.35;0,0,90;mesh;hull;@blue/card/ink/timber;;1,1,0,0;1
+prim;lane line;;.05,1.65,.116;11.4,.1,.042;0,0,0;box;none;@amber;;11.4,.1,0,0;1
+prim;lane line;;.05,-1.65,.116;11.4,.1,.042;0,0,0;box;none;@amber;;11.4,.1,0,0;1
+eng ladder;ladder;;-1.45,-8.52,1.915;.712,.72,3.58;0,0,180;mesh;none;@amber/bright;;1,1,0,0;1
+prim;hatch;;-1.45,-8.385,3.7;.9,.87,.05;0,0,0;box;none;@steel;;.45,.435,0,0;1
+HS cabinet;cabinet;;-4.95,-4.38,1.15;.78,.55,2.05;0,0,0;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1

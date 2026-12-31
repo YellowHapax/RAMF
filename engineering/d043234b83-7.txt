@@ -1,0 +1,4 @@
+prim;light escape;light,escape,1,.05,.03,0.5,11,0.6;4.05,1,2.625;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,11,0.6;4.05,-6.5,2.625;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,11,0.6;4.05,-12.5,2.625;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,11,0.6;4.05,-20,2.625;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

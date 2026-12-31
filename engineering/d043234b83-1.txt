@@ -1,0 +1,50 @@
+finish;amber;.88,.52,.14,1;;1
+finish;blockw;1,1,1,1;engineering wall;.2
+finish;blue;.16,.36,.62,1;;1
+finish;brass;1,.95,.85,1;brass;1
+finish;bright;.7,.72,.74,1;steel;1
+finish;card;.72,.56,.38,1;;1
+finish;cloth;.86,.52,.36,1;plaster;.5
+finish;copper;.72,.42,.22,1;;1
+finish;dark;.2,.21,.23,1;;1
+finish;duct;.66,.69,.71,1;steel;.5
+finish;esign;1,.99,1,1;engineering signs;0
+finish;gear;.45,.53,.47,1;;1
+finish;go;.35,.88,.52,1;;1
+finish;hid;1,1,1,0;;1
+finish;ink;.12,.13,.15,1;;1
+finish;lamp;1,.94,.82,1;;1
+finish;leaf;1,1,1,1;foliage;0
+finish;paint;.36,.5,.47,1;;1
+finish;pipe;.62,.66,.68,1;steel;.5
+finish;red;.8,.16,.12,1;;1
+finish;screed;1,1,1,1;engineering floor;.25
+finish;screen;.1,.12,.14,1;;1
+finish;soffit;.8,.81,.8,1;plaster;.25
+finish;soil;.3,.23,.17,1;;1
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;timber;1,1,1,1;timber;.5
+finish;white;.93,.93,.91,1;;1
+align;Sim centre;-58.05,8,-11.245
+prim;Engineering west floor;;0,0,0;12.1,48.2,.25;0,0,0;box;hull;@screed;;p,.125,.125,-.0125,-.5;1
+prim;wall west over;;-5.95,0,3.975;.2,48.2,1.7;0,0,0;box;hull;@blockw;;p,.1,.05,-.0924,-.115;1
+prim;wall west;;-5.95,17.25,1.625;.2,13.7,3;0,0,0;box;hull;@blockw;;p,.1,.05,-.0924,-.35;1
+prim;wall west head;;-5.95,9.8,2.875;.2,1.2,.5;0,0,0;box;hull;@blockw;;p,.1,.05,-.243,-.225;1
+prim;wall west;;-5.95,5.35,1.625;.2,7.7,3;0,0,0;box;hull;@blockw;;p,.1,.05,-.1686,-.35;1
+prim;wall west;;-5.95,-12.8,1.625;.2,22.6,3;0,0,0;box;hull;@blockw;;p,.1,.05,.4948,-.35;1
+prim;wall pipe n;;.05,24,2.475;11.8,.2,4.7;0,0,0;box;hull;@blockw;;p,.1,.05,-.08,-.265;1
+prim;wall air s;;.05,-24,2.025;11.8,.2,3.8;0,0,0;box;hull;@blockw;;p,.1,.05,-.104,-.31;1
+prim;wall pipe s;;.05,15,2.475;11.8,.2,4.7;0,0,0;box;hull;@blockw;;p,.1,.05,.478,-.265;1
+prim;wall permit s;;.05,6,2.025;11.8,.2,3.8;0,0,0;box;hull;@blockw;;p,.1,.05,.036,-.31;1
+prim;wall parts s;;.05,-4,2.025;11.8,.2,3.8;0,0,0;box;hull;@blockw;;p,.1,.05,-.344,-.31;1
+prim;wall landing s;;.05,-9,2.325;11.8,.2,4.4;0,0,0;box;hull;@blockw;;p,.1,.05,-.034,-.28;1
+prim;wall mcc s;;.05,-16,2.325;11.8,.2,4.4;0,0,0;box;hull;@blockw;;p,.1,.05,.4,-.28;1
+prim;ceiling pipe;;.05,19.5,4.725;11.8,8.8,.2;0,0,0;box;hull;@soffit;;p,.125,.125,0,.375;1
+prim;ceiling permit;;.05,10.5,3.225;11.8,8.8,.2;0,0,0;box;hull;@soffit;;p,.125,.125,0,.125;1
+prim;ceiling parts;;.05,1,3.825;11.8,9.8,.2;0,0,0;box;hull;@soffit;;p,.125,.125,0,-.25;1
+prim;ceiling landing;;.05,-6.5,3.825;11.8,4.8,.2;0,0,0;box;hull;@soffit;;p,.125,.125,0,-.125;1
+prim;ceiling mcc;;.05,-12.5,4.425;11.8,6.8,.2;0,0,0;box;hull;@soffit;;p,.125,.125,0,.375;1
+prim;ceiling air;;.05,-20,3.825;11.8,7.8,.2;0,0,0;box;hull;@soffit;;p,.125,.125,0,-.5;1
+HS door frame;door frame ramp;;-5.95,9.8,1.375;1.2,.26,2.5;0,0,90;mesh;none;0.48,0.50,0.52/0.12,0.12,0.13;;1,1,0,0;1
+HS door leaf;door ramp;door,staff,s,1.07,engramp,-5.946,9.800,1.325;-5.946,9.8,1.325;1.108,.062,2.39;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1

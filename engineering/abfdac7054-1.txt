@@ -1,0 +1,36 @@
+finish;blockw;1,1,1,1;engineering wall;.2
+finish;duct;.66,.69,.71,1;steel;.5
+finish;hid;1,1,1,0;;1
+finish;screed;1,1,1,1;engineering floor;.25
+finish;soffit;.8,.81,.8,1;plaster;.25
+finish;steel;.42,.44,.46,1;steel;.5
+align;Sim centre;-38,16.6,-11.245
+prim;Electrical shop floor;;0,0,0;12.2,9.4,.25;0,0,0;box;hull;@screed;;p,.125,.125,0,-.35;1
+prim;ceiling;;0,0,4.75;11.8,9,.25;0,0,0;box;hull;@soffit;;p,.125,.125,0,-.35;1
+prim;wall north;;0,4.6,2.375;12.2,.2,4.5;0,0,0;box;hull;@blockw;;p,.1,.05,-.1828,-.275;1
+prim;wall south;;0,-4.6,2.375;12.2,.2,4.5;0,0,0;box;hull;@blockw;;p,.1,.05,.3876,-.275;1
+prim;wall east;;6,0,2.375;.2,9,4.5;0,0,0;box;hull;@blockw;;p,.1,.05,-.4264,-.275;1
+prim;wall west south;;-6,-2.9,2.375;.2,3.2,4.5;0,0,0;box;hull;@blockw;;p,.1,.05,.1892,-.275;1
+prim;wall west north;;-6,2.9,2.375;.2,3.2,4.5;0,0,0;box;hull;@blockw;;p,.1,.05,-.1704,-.275;1
+prim;wall over door;;-6,0,3.625;.2,2.6,2;0,0,0;box;hull;@blockw;;p,.1,.05,.028,-.15;1
+HS door frame;door frame;;-6,0,1.375;2.6,.26,2.5;0,0,90;mesh;none;0.48,0.50,0.52/0.12,0.12,0.13;;1,1,0,0;1
+prim;cable tray;;-.05,0,4.055;11.5,.3,.06;0,0,0;box;none;@steel;;5.75,.15,0,0;1
+HS hanger;tray hanger;;-4.6,0,4.303;.42,.042,.644;0,0,90;mesh;none;0.48,0.50,0.52;;1,1,0,0;1
+HS hanger;tray hanger;;-1.6,0,4.303;.42,.042,.644;0,0,90;mesh;none;0.48,0.50,0.52;;1,1,0,0;1
+HS hanger;tray hanger;;1.6,0,4.303;.42,.042,.644;0,0,90;mesh;none;0.48,0.50,0.52;;1,1,0,0;1
+HS hanger;tray hanger;;4.6,0,4.303;.42,.042,.644;0,0,90;mesh;none;0.48,0.50,0.52;;1,1,0,0;1
+prim;supply duct;;-.09,-3.725,4.16;11.38,.45,.35;0,0,0;box;none;@duct;;5.69,.225,0,0;1
+HS diffuser;diffuser;;-3.8,-3.725,3.925;.5,.5,.12;0,0,0;mesh;none;0.48,0.50,0.52/0.12,0.12,0.13;;1,1,0,0;1
+HS diffuser;diffuser;;.2,-3.725,3.925;.5,.5,.12;0,0,0;mesh;none;0.48,0.50,0.52/0.12,0.12,0.13;;1,1,0,0;1
+HS diffuser;diffuser;;4.2,-3.725,3.925;.5,.5,.12;0,0,0;mesh;none;0.48,0.50,0.52/0.12,0.12,0.13;;1,1,0,0;1
+HS hanger;duct hanger;;-4.6,-3.725,4.283;.6,.042,.684;0,0,0;mesh;none;0.48,0.50,0.52;;1,1,0,0;1
+HS hanger;duct hanger;;-.6,-3.725,4.283;.6,.042,.684;0,0,0;mesh;none;0.48,0.50,0.52;;1,1,0,0;1
+HS hanger;duct hanger;;3.4,-3.725,4.283;.6,.042,.684;0,0,0;mesh;none;0.48,0.50,0.52;;1,1,0,0;1
+prim;conduit lights;;-5.855,0,4.57;.04,.04,4.8;90,0,0;cyl;none;@steel;;.1,2.4,0,0;1
+prim;conduit lights riser;;-5.855,2.4,3.263;.04,.04,2.615;0,0,0;cyl;none;@steel;;.1,1.308,0,0;1
+prim;conduit power riser;;-5.855,2.62,3.05;.05,.05,2.19;0,0,0;cyl;none;@steel;;.1,1.095,0,0;1
+prim;conduit power west;;-5.855,0,4.145;.05,.05,8.91;90,0,0;cyl;none;@steel;;.1,4.455,0,0;1
+prim;conduit power north;;-1.358,4.455,4.145;.05,.05,8.995;0,90,0;cyl;none;@steel;;.1,4.498,0,0;1
+prim;conduit power south;;-5.407,-4.455,4.145;.05,.05,.895;0,90,0;cyl;none;@steel;;.1,.448,0,0;1
+prim;conduit lights row;;-.603,-2.4,4.57;.04,.04,10.505;0,90,0;cyl;none;@steel;;.1,5.253,0,0;1
+HS lamp;lamp;lit,lights,1,0.12;-4,-2.4,4.27;1.5,.2,.56;0,0,0;mesh;none;0.30,0.32,0.35/1.00,0.97,0.90;;1,1,0,0;1
