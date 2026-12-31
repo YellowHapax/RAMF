@@ -1,0 +1,170 @@
+# Woods 8-7 v0.3: 32 m of the southeast woods, 154 parts, about 160 land impact
+align;Sim centre;112,-80,14.787
+finish;pine0;.78,.88,.86,1;shortleaf pine;1
+finish;pine1;.88,.95,.84,1;shortleaf pine;1
+finish;pine2;1,1,.96,1;shortleaf pine;1
+finish;pine3;.98,.96,.78,1;shortleaf pine;1
+finish;pine4;.88,.84,.68,1;shortleaf pine;1
+finish;hard0;.8,.78,.78,1;hardwood;1
+finish;hard1;.9,.88,.88,1;hardwood;1
+finish;hard2;1,1,1,1;hardwood;1
+finish;brush0;.88,.84,.8,1;brush;1
+finish;brush1;1,.96,.88,1;brush;1
+finish;floor0;1,1,1,1;forest floor;1
+finish;floor1;.9,.86,.78,1;forest floor;1
+finish;peg;.35,.28,.2,1;;1
+finish;soil;1,1,1,1;ground 8-7;1
+prim;peg;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Ground 8-7;Ground 8-7;;0,0,0.445;32,32,6.491;0,0,0;mesh;mesh;@soil;;1,1,0,0;1
+Bare hardwood;oak;;4.805,15.861,12.3;17.782,18.526,18.831;0,0,29.7;mesh;none;@hard0;;1,1,0,0;1
+prim;trunk;;4.805,15.861,4.573;.466,.466,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Shortleaf pine tall;pine;;13.416,9.434,10.917;6.594,6.768,16.44;0,0,3.2;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;12.688,5.89,9.976;6.373,6.541,15.889;0,0,-10.9;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;-.678,-8.925,8.426;6.911,7.093,17.229;0,0,17.6;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;-7.082,-3.983,9.177;6.268,6.433,15.627;0,0,35.8;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;-9.488,-10.791,10.154;6.81,6.989,16.978;0,0,127.3;mesh;none;@pine2;;1,1,0,0;1
+Bare hardwood;oak;;14.14,-11.74,4.25;11.551,12.035,12.233;0,0,-52.2;mesh;none;@hard2;;1,1,0,0;1
+Shortleaf pine tall;pine;;-12.276,-15.024,7.725;6.035,6.194,15.046;0,0,79.7;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;12.367,14.878,10.347;6.272,6.438,15.638;0,0,178.1;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;4.65,6.545,10.045;5.879,6.033,14.656;0,0,-162.6;mesh;none;@pine0;;1,1,0,0;1
+prim;trunk;;4.745,6.481,4.314;.348,.348,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Shortleaf pine tall;pine;;-5.339,-7.962,8.542;6.131,6.292,15.285;0,0,91.9;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;-10.926,-3.221,9.325;6.011,6.169,14.986;0,0,-102.7;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;9.672,12.747,10.179;5.997,6.155,14.951;0,0,5.9;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;-11.153,.848,9.392;5.624,5.772,14.022;0,0,-149.1;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;7.676,-1.201,7.187;6.067,6.226,15.125;0,0,8.2;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;14.841,-5.321,5.967;6.049,6.208,15.08;0,0,-18.2;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-5.056,-3.21,8.501;5.892,6.047,14.689;0,0,-21.5;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;-4.716,-13.82,9.068;6.143,6.305,15.316;0,0,144.4;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;7.478,9.067,10.572;5.896,6.051,14.7;0,0,10.7;mesh;none;@pine1;;1,1,0,0;1
+prim;trunk;;7.391,9.142,4.821;.349,.349,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Shortleaf pine tall;pine;;5.398,5.16,9.834;6.072,6.231,15.137;0,0,-108.8;mesh;none;@pine0;;1,1,0,0;1
+Cut stump;stump;;6.326,-7.84,-.821;1.66,1.588,.778;0,0,-35.9;mesh;hull;@floor0;;1,1,0,0;1
+Shortleaf pine tall;pine;;14.148,-1.15,6.337;5.511,5.656,13.74;0,0,51.1;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;-1.258,-10.954,7.578;6.081,6.241,15.161;0,0,97.7;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;.181,1.668,8.205;5.549,5.696,13.836;0,0,141.0;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;9.091,11.48,10.593;6.129,6.291,15.282;0,0,-10.4;mesh;none;@pine3;;1,1,0,0;1
+prim;trunk;;9.035,11.586,4.562;.363,.363,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Bare hardwood;oak;;10.36,-6.07,4.384;11.551,12.035,12.233;0,0,73.1;mesh;none;@hard1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;2.119,-15.082,4.08;4.018,4.057,8.181;0,0,53.5;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-10.593,-6.545,4.686;3.004,3.033,6.117;0,0,-102.0;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;3.049,-2.469,4.309;4.45,4.493,9.061;0,0,-52.7;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;1.5,-5.731,3.9;4.142,4.182,8.434;0,0,-143.8;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-14.576,-4.928,5.086;3.735,3.771,7.604;0,0,16.5;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;4.156,-5.885,2.792;3.518,3.552,7.163;0,0,132.2;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-3.369,-11.671,4.982;4.244,4.285,8.641;0,0,-167.3;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-.478,-14.484,4.124;3.357,3.389,6.835;0,0,-9.7;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;5.053,-11.607,2.341;3.397,3.429,6.916;0,0,125.3;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;7.398,-14.22,2.531;3.693,3.729,7.52;0,0,-123.4;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;2.538,-11.59,3.876;4.381,4.423,8.92;0,0,-71.9;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-.99,-4.823,5.015;4.763,4.808,9.697;0,0,-61.1;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-14.185,1.612,7.434;4.685,4.73,9.539;0,0,134.0;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;3.439,3.336,4.715;3.096,3.126,6.304;0,0,-55.6;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;11.129,3.934,6.013;4.565,4.608,9.294;0,0,-137.1;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-1.685,-1.592,5.188;4.212,4.252,8.576;0,0,-31.8;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;5.201,.867,5.321;4.805,4.851,9.783;0,0,158.2;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;5.94,15.573,6.011;2.992,3.02,6.091;0,0,-84.9;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-2.47,.48,6.443;4.912,4.96,10.002;0,0,-94.0;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-15.799,-10.076,2.961;4.106,4.145,8.36;0,0,134.3;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;11.471,-13.547,1.471;2.949,2.977,6.004;0,0,-167.0;mesh;none;@pine3;;1,1,0,0;1
+Winter brush 7m;brush;;5.052,-5.434,-.219;2.492,2.625,1.1;3.6,8.8,-62.6;mesh;none;@brush0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;12.155,2.175,4.205;3.429,3.462,6.981;0,0,130.1;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;11.149,-1.993,3.237;3.694,3.729,7.52;0,0,138.0;mesh;none;@pine2;;1,1,0,0;1
+Winter brush 7m;brush;;11.018,-13.508,-.755;3.319,3.497,1.465;-13.6,-3.4,143.1;mesh;none;@brush0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-5.1,-10.524,3.924;2.824,2.851,5.75;0,0,72.8;mesh;none;@pine1;;1,1,0,0;1
+Winter brush 7m;brush;;3.299,.597,1.369;3.072,3.237,1.356;16.6,5.2,72.4;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-12.645,6.898,3.708;3.536,3.725,1.561;2.9,-8.6,51.5;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;.086,-5.852,.823;3.489,3.676,1.541;3.6,9.2,-147.2;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;13.548,-2.667,-.05;3.535,3.724,1.561;17.5,2.1,21.6;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-4.302,-.28,2.463;3.505,3.692,1.547;6.2,2.4,72.0;mesh;none;@brush0;;1,1,0,0;1
+Shortleaf pine tall;pine;;-3.938,2.992,11.486;7.869,8.077,19.62;0,0,-103.0;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-14.08,14.918,11.292;6.879,7.06,17.15;0,0,135.5;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;-11.493,10.44,10.755;6.321,6.487,15.759;0,0,143.8;mesh;none;@pine3;;1,1,0,0;1
+prim;trunk;;-11.488,10.317,4.495;.374,.374,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Shortleaf pine edge;young pine;;11.906,-9.634,3.547;5.756,5.812,11.72;0,0,61.3;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;.169,5.876,12.139;7.931,8.14,19.773;0,0,162.4;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;-13.719,12.602,9.834;5.618,5.766,14.007;0,0,-173.6;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;14.898,13.224,9.966;5.679,5.829,14.159;0,0,112.7;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-8.654,6.18,8.093;5.278,5.329,10.746;0,0,77.6;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-5.185,4.224,7.836;5.62,5.674,11.443;0,0,-93.1;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;9.298,-8.909,5.583;5.952,6.109,14.839;0,0,-41.1;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-7.402,4.326,8.565;6.154,6.213,12.529;0,0,-178.7;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-6.993,2.249,7.991;5.874,5.93,11.959;0,0,122.9;mesh;none;@pine2;;1,1,0,0;1
+Bare sapling;sapling;;11.439,-4.204,.55;2.774,2.867,3.651;0,0,146.7;mesh;none;@hard2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-13.458,-11.878,2.282;2.338,2.36,4.76;0,0,-142.7;mesh;none;@pine3;;1,1,0,0;1
+Bare sapling;sapling;;-2.13,4.956,5.827;5.586,5.774,7.351;0,0,62.2;mesh;none;@hard0;;1,1,0,0;1
+Bare sapling;sapling;;.758,4.667,4.715;4.076,4.213,5.364;0,0,-119.5;mesh;none;@hard1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;12.874,-5.061,2.797;4.344,4.386,8.845;0,0,-120.6;mesh;none;@pine2;;1,1,0,0;1
+Bare sapling;sapling;;-11.811,15.027,4.704;2.859,2.955,3.763;0,0,123.0;mesh;none;@hard2;;1,1,0,0;1
+Bare sapling;sapling;;7.328,4.059,3.51;2.368,2.448,3.116;0,0,19.8;mesh;none;@hard0;;1,1,0,0;1
+Bare sapling;sapling;;-3.604,-5.968,2.156;2.52,2.605,3.317;0,0,-60.6;mesh;none;@hard0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-15.126,-1.739,4.592;2.629,2.654,5.352;0,0,85.8;mesh;none;@pine1;;1,1,0,0;1
+Bare sapling;sapling;;2.863,5.37,5.467;4.939,5.105,6.5;0,0,-103.3;mesh;none;@hard0;;1,1,0,0;1
+Bare sapling;sapling;;-7.888,-5.9,3.05;2.235,2.31,2.941;0,0,19.9;mesh;none;@hard2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-5.256,5.887,4.804;2.242,2.263,4.565;0,0,-163.4;mesh;none;@pine1;;1,1,0,0;1
+Bare sapling;sapling;;5.111,-14.168,.756;2.211,2.285,2.909;0,0,-117.2;mesh;none;@hard0;;1,1,0,0;1
+Bare sapling;sapling;;-6.732,-6.669,2.996;2.507,2.591,3.299;0,0,33.1;mesh;none;@hard1;;1,1,0,0;1
+Bare sapling;sapling;;14.499,11.189,4.405;2.104,2.175,2.769;0,0,157.7;mesh;none;@hard1;;1,1,0,0;1
+Winter brush 7m;brush;;-9.851,15.756,3.458;3.183,3.353,1.405;-8.6,3.0,-110.2;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;7.544,13.032,3.683;2.228,2.347,.984;-4.6,12.6,99.6;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-9.437,11.982,3.692;2.662,2.804,1.175;1.8,-2.3,-87.2;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;7.191,7.496,3.58;2.344,2.469,1.035;11.7,2.9,57.7;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-11.807,11.288,3.586;2.714,2.859,1.198;-2.4,-4.0,-94.7;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-1.512,6.48,3.186;2.19,2.307,.967;7.2,1.0,0.6;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-9.821,11.069,3.681;2.673,2.816,1.18;-0.8,-2.0,-107.7;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-9.762,8.2,3.781;2.669,2.812,1.178;-0.7,-0.8,-61.8;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-9.586,14.634,3.483;2.287,2.409,1.01;-10.2,-1.1,-124.2;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;9.744,9.51,3.732;2.204,2.322,.973;2.0,1.7,57.2;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;1.208,5.98,3.1;2.286,2.408,1.009;19.0,-1.6,27.6;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;2.133,6.4,3.274;2.306,2.43,1.018;18.4,0.7,43.7;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;-8.807,7.904,3.643;2.266,2.387,1.001;6.0,3.8,-52.7;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;8.858,8.668,3.74;2.624,2.764,1.159;7.6,2.6,78.8;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;9.005,15.542,3.363;2.606,2.745,1.15;-3.5,10.3,90.2;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;1.117,7.205,3.588;3.058,3.222,1.35;12.3,-4.4,13.5;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-9.014,4.145,3.315;2.871,3.024,1.267;11.8,6.5,-40.6;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;-12.307,13.773,3.586;3.148,3.316,1.39;0.1,0.3,-50.5;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-12.86,-10.804,.879;1.749,1.842,.772;7.9,-22.8,-91.7;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-10.638,13.343,3.721;3.389,3.57,1.496;-2.0,-5.4,-101.7;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-14.294,11.117,3.434;2.827,2.978,1.248;7.0,-1.7,-47.3;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;-4.987,2.671,2.593;2.232,2.351,.985;8.6,8.4,-102.8;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;-3.626,-4.654,1.411;2.764,2.911,1.22;11.9,9.2,179.1;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-7.301,.056,2.483;2.615,2.755,1.155;7.5,5.9,-174.0;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;-15.606,11.688,3.435;3.006,3.166,1.327;1.8,-6.4,12.3;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;-15.096,-12.667,-.925;1.746,1.839,.771;5.5,-23.4,-150.0;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-12.629,-13.06,.63;1.474,1.553,.651;8.0,-22.7,-15.8;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;14.579,14.649,3.39;3.001,3.161,1.325;-11.2,-2.8,69.2;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-12.973,-7.49,1.727;3.205,3.376,1.415;10.6,-20.5,-174.2;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;-8.507,-1.498,2.745;3.758,3.959,1.659;3.5,5.8,-36.4;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;-10.21,3.241,3.176;2.102,2.215,.928;4.9,8.8,107.7;mesh;none;@brush1;;1,1,0,0;1
+Winter brush 7m;brush;;-8.107,1.657,2.792;2.483,2.615,1.096;11.2,7.3,149.0;mesh;none;@brush0;;1,1,0,0;1
+Winter brush 7m;brush;;-11.373,-8.455,2.025;2.532,2.667,1.118;3.7,-15.1,93.3;mesh;none;@brush1;;1,1,0,0;1
+Fern patch;ferns;;-.191,-12.348,.264;2.254,2.669,.456;-14.9,8.4,-35.3;mesh;none;@floor0;;1,1,0,0;1
+Fern patch;ferns;;11.535,-8.438,-1.857;2.327,2.755,.47;4.8,1.9,-157.2;mesh;none;@floor0;;1,1,0,0;1
+Fern patch;ferns;;7.569,-6.938,-1.185;2.84,3.362,.574;3.7,13.8,24.4;mesh;none;@floor0;;1,1,0,0;1
+Fern patch;ferns;;6.827,-10.145,-1.335;2.083,2.466,.421;1.6,7.7,-18.7;mesh;none;@floor0;;1,1,0,0;1
+Fern patch;ferns;;13.897,-14.137,-1.182;2.164,2.562,.437;-17.9,1.0,33.0;mesh;none;@floor0;;1,1,0,0;1
+Fern patch;ferns;;7.607,-11.691,-1.431;1.995,2.363,.403;-4.0,10.2,95.2;mesh;none;@floor0;;1,1,0,0;1
+Fern patch;ferns;;5.504,-15.193,-.541;2.064,2.444,.417;-10.4,15.8,59.6;mesh;none;@floor0;;1,1,0,0;1
+Fern patch;ferns;;9.93,-11.162,-1.801;1.471,1.741,.297;-2.9,10.4,-106.7;mesh;none;@floor0;;1,1,0,0;1
+Fern patch;ferns;;14.228,-9.774,-2.007;2.023,2.395,.409;-3.8,1.5,-151.3;mesh;none;@floor0;;1,1,0,0;1
+Fern patch;ferns;;9.008,-7.087,-1.513;2.434,2.882,.492;4.9,8.2,72.3;mesh;none;@floor0;;1,1,0,0;1
+Grass patch;grass;;2.955,15.459,3.579;3.315,3.595,.719;-10.5,0.9,-98.0;mesh;none;@floor1;;1,1,0,0;1
+Grass patch;grass;;-5.067,11.12,3.36;3.116,3.379,.676;2.4,-2.5,-82.2;mesh;none;@floor0;;1,1,0,0;1
+Grass patch;grass;;3.366,10.568,3.828;2.549,2.764,.553;3.3,-0.9,-6.7;mesh;none;@floor0;;1,1,0,0;1
+Grass patch;grass;;6.231,11.894,3.828;3.882,4.21,.842;-3.0,4.9,131.2;mesh;none;@floor0;;1,1,0,0;1
+Grass patch;grass;;-1.985,9.106,3.324;2.828,3.067,.613;6.1,-1.8,-30.0;mesh;none;@floor0;;1,1,0,0;1
+Grass patch;grass;;-5.129,8.237,3.18;2.8,3.037,.607;1.7,-0.5,68.7;mesh;none;@floor0;;1,1,0,0;1
+Grass patch;grass;;2.214,7.994,3.45;2.545,2.76,.552;10.1,-2.7,78.8;mesh;none;@floor0;;1,1,0,0;1
+Grass patch;grass;;-6.539,9.903,3.335;3.399,3.686,.737;1.1,2.4,-164.4;mesh;none;@floor1;;1,1,0,0;1
+Grass patch;grass;;-6.182,8.102,3.2;2.738,2.97,.594;1.9,3.3,-93.1;mesh;none;@floor0;;1,1,0,0;1
+Grass patch;grass;;-2.219,10.832,3.545;3.199,3.469,.694;5.4,-5.0,-76.8;mesh;none;@floor0;;1,1,0,0;1
+Grass patch;grass;;.923,13.787,3.753;2.438,2.644,.529;-3.9,-3.3,-43.5;mesh;none;@floor1;;1,1,0,0;1
+Grass patch;grass;;5.379,13.341,3.782;3.517,3.814,.763;-5.7,3.5,-173.6;mesh;none;@floor1;;1,1,0,0;1
+Grass patch;grass;;4.406,11.633,3.932;3.533,3.832,.766;-0.4,1.3,-35.7;mesh;none;@floor1;;1,1,0,0;1
+Grass patch;grass;;-3.845,7.99,3.208;3.31,3.59,.718;4.7,-1.7,-25.1;mesh;none;@floor0;;1,1,0,0;1
+Grass patch;grass;;-6.953,13.756,3.293;2.806,3.044,.609;-3.6,1.4,-178.3;mesh;none;@floor1;;1,1,0,0;1
+Dropped limbs;limbs;;-14.915,9.838,3.069;3.324,2.671,.498;1.3,-1.8,-37.0;mesh;none;@floor0;;1,1,0,0;1
+Dropped limbs;limbs;;-13.463,-9.081,.753;2.77,2.226,.415;10.1,-21.9,-23.2;mesh;none;@floor0;;1,1,0,0;1
+Fallen log;log;;-7.738,-12.001,2.034;4.773,.531,.604;-4.0,5.9,-94.3;mesh;hull;@floor0;;1,1,0,0;1
+Fallen log;log;;.452,9.822,3.57;4.176,.464,.529;7.0,-4.9,12.3;mesh;hull;@floor0;;1,1,0,0;1
+Fallen log;log;;-2.722,15.971,3.215;3.236,.36,.41;-13.2,-0.3,-24.0;mesh;hull;@floor0;;1,1,0,0;1

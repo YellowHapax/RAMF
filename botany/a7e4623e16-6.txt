@@ -1,0 +1,32 @@
+hab planter;planter;;7.4,5.15,.725;2.1,1.2,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planter;;-13.6,.98,.725;2.1,1.2,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planter;;-4.6,.98,.725;2.1,1.2,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planter;;8.8,.98,.725;2.1,1.2,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+bot pump;pump;pump,bot;14.61,7.05,.615;1.52,.7,.98;0,0,0;mesh;mesh;@blue/dark/pipe/steel;;1,1,0,0;1
+prim;pump shaft;spin,pump;14.63,7.05,.565;.26,.04,.04;0,0,0;box;none;@brass;;.26,.04,0,0;1
+bot dosing tank;feed tank;;14.15,8.368,1.375;1.11,1.275,2.5;0,0,0;mesh;none;@blue/green/pipe/steel/tray;;1,1,0,0;1
+HS cabinet;pump cabinet;;15.35,8.82,1.15;.78,.55,2.05;0,0,0;mesh;none;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+prim;suction;;15.585,7.05,.565;.168,.168,.43;0,90,0;cyl;none;@pipe;;.264,.215,0,0;1
+prim;riser;;14.89,7.05,1.336;.168,.168,.462;0,0,0;cyl;none;@pipe;;.264,.231,0,0;1
+HS butterfly valve;valve;;14.95,7.05,1.625;.15,.284,.404;0,90,0;mesh;none;@brass/dark/pipe;;1,1,0,0;1
+HS valve handle;valve handle;valve,main;15.169,7.05,1.48;.35,.06,.035;0,90,0;mesh;none;@dark/valve;;1,1,0,0;1
+prim;riser;;14.89,7.05,2.137;.168,.168,.907;0,0,0;cyl;none;@pipe;;.264,.454,0,0;1
+HS pipe elbow down;pipe elbow;;14.89,6.994,2.788;.397,.284,.397;0,0,90;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;main;;14.89,3.475,2.845;.168,.168,6.64;90,0,0;cyl;none;@pipe;;.264,3.32,0,0;1
+HS pipe elbow flat;pipe elbow;;14.833,-.043,2.845;.397,.397,.284;0,0,0;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;main;;6.917,-.1,2.845;.168,.168,15.435;0,90,0;cyl;none;@pipe;;.264,7.718,0,0;1
+HS pipe tee;pipe tee;;-1,-.129,2.845;.4,.342,.284;0,0,180;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;main;;-3.873,-.1,2.845;.168,.168,5.345;0,90,0;cyl;none;@pipe;;.264,2.673,0,0;1
+HS pipe elbow flat;pipe elbow;;-6.744,-.156,2.845;.397,.397,.284;0,0,180;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;main;;-6.8,-.975,2.845;.168,.168,1.24;90,0,0;cyl;none;@pipe;;.264,.62,0,0;1
+HS pipe elbow down;pipe elbow;;-6.8,-1.793,2.788;.397,.284,.397;0,0,270;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;drop pipe;;-6.8,-1.85,1.238;.168,.168,2.705;0,0,0;cyl;none;@pipe;;.264,1.353,0,0;1
+prim;pipe sleeve;;-6.8,-1.85,.15;.3,.3,.05;0,0,0;box;none;@steel;;.15,.15,0,0;1
+HS pipe joint;pipe joint;;4.4,-.1,2.845;.11,.284,.284;0,0,0;mesh;none;@dark/pipe;;1,1,0,0;1
+HS pipe joint;pipe joint;;9.6,-.1,2.845;.11,.284,.284;0,0,0;mesh;none;@dark/pipe;;1,1,0,0;1
+HS pipe hanger;pipe hanger;;-4.4,-.1,2.877;.04,.192,.256;0,0,0;mesh;none;@dark/steel;;1,1,0,0;1
+prim;hanger rod;;-4.4,-.1,3.062;.016,.016,.125;0,0,0;box;none;@steel;;.008,.062,0,0;1
+HS pipe hanger;pipe hanger;;1.6,-.1,2.877;.04,.192,.256;0,0,0;mesh;none;@dark/steel;;1,1,0,0;1
+prim;hanger rod;;1.6,-.1,3.062;.016,.016,.125;0,0,0;box;none;@steel;;.008,.062,0,0;1
+HS pipe hanger;pipe hanger;;7,-.1,2.877;.04,.192,.256;0,0,0;mesh;none;@dark/steel;;1,1,0,0;1
+prim;hanger rod;;7,-.1,3.062;.016,.016,.125;0,0,0;box;none;@steel;;.008,.062,0,0;1

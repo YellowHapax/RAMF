@@ -1,0 +1,28 @@
+maint flight;stairs;;-17.002,25.988,-3.221;3.664,1.213,3.439;0,0,180;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;-17.002,24.169,-.701;3.664,1.213,3.438;0,0,0;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint rib;rib;;-12.383,-1.2,2.35;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+prim;upper hanger;;-12.383,-1.2,3.82;1.96,.05,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;red light;lit,escape,-1,.30;-11.453,-1.2,2.85;.18,.18,.12;0,90,0;cyl;none;@redlens;;1,1,0,0;1
+maint rib;rib;;3.618,-5.2,2.35;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+maint door;door frame and sign;;-13.558,25.079,1.715;1.375,.05,3.23;0,0,90;mesh;none;@dark/sign/steel;;1,1,0,0;1
+HS door leaf;door;door,staff,s,1.21,mnt021,-13.683,25.079,1.305;-13.683,25.079,1.305;1.213,.062,2.39;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS exit light;exit light stair;lit,exit,1,.10,escape,2,.45;-13.494,25.079,3.42;.852,.173,.22;0,0,90;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+maint rib;rib;;-12.383,23.057,2.35;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+prim;upper hanger;;-12.383,23.057,3.82;1.96,.05,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;red light;lit,escape,-1,.30;-13.313,23.057,2.85;.18,.18,.12;0,90,0;cyl;none;@redlens;;1,1,0,0;1
+maint rib;rib;;-12.383,26.9,2.35;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+maint lamp;lamp;lit,lights,0,.12;-11.26,25.079,2.85;1.24,.155,.12;0,0,270;mesh;none;@batten/steel;;1,1,0,0;1
+maint rib;rib;;-12.383,19.014,2.35;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+prim;upper hanger;;-12.383,19.014,3.82;1.96,.05,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;red light;lit,escape,-1,.30;-11.453,19.014,2.85;.18,.18,.12;0,90,0;cyl;none;@redlens;;1,1,0,0;1
+maint rib;rib;;-12.383,14.971,2.35;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+maint lamp;lamp;lit,lights,0,.12;-11.26,16.993,2.85;1.24,.155,.12;0,0,270;mesh;none;@batten/steel;;1,1,0,0;1
+maint rib;rib;;-12.383,10.929,2.35;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+prim;upper hanger;;-12.383,10.929,3.82;1.96,.05,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;red light;lit,escape,-1,.30;-13.313,10.929,2.85;.18,.18,.12;0,90,0;cyl;none;@redlens;;1,1,0,0;1
+maint fire;fire point;;-13.867,8.917,1.84;1.698,.632,2.48;0,0,90;mesh;none;@dark/red/sign/steel;;1,1,0,0;1
+maint rib;rib;;-12.383,6.886,2.35;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+maint lamp;lamp;lit,lights,0,.12;-11.26,8.907,2.85;1.24,.155,.12;0,0,270;mesh;none;@batten/steel;;1,1,0,0;1
+maint shelter;shelter;;-15.453,4.864,1.59;3.032,3.86,2.98;0,0,90;mesh;mesh;@cloth/dark/gear/sign/steel/strip;;1,1,0,0;1
+HS door leaf;shelter door;door,heavy,s,1.31,mnts021,-13.703,4.864,1.205;-13.703,4.864,1.205;1.314,.062,2.19;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-15.783,4.864,2.74;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1

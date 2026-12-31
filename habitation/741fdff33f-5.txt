@@ -1,0 +1,23 @@
+HS door leaf;staff door web-s;door,staff,s,1.2,web-s,-18.300,-6.625,1.400;-18.3,-6.625,1.4;1.2,.062,2.58;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door botany;door,powered,s,1.1,botany,11.400,-0.150,1.400;11.4,-.15,1.4;1.1,.062,2.58;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+hab frame;door frame;;-11.5,16.375,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;door laundry;door,home,s,1.05,laundry,-11.500,16.300,1.303;-11.5,16.3,1.303;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab frame;door frame;;-11.5,1.775,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;door washroom-w;door,home,s,1.05,washroom-w,-11.500,1.700,1.303;-11.5,1.7,1.303;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab frame;door frame;;-11.5,-4.025,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;door passage;door,home,s,1.05,passage,-11.500,-4.100,1.303;-11.5,-4.1,1.303;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab frame;door frame;;2.5,17.275,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;door study;door,home,s,1.05,study,2.500,17.200,1.303;2.5,17.2,1.303;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab frame;door frame;;2.5,-3.275,1.338;1.35,.19,2.475;0,0,270;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;door washroom-e;door,home,s,1.05,washroom-e,2.500,-3.200,1.303;2.5,-3.2,1.303;1.08,.05,2.39;0,0,270;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab frame;door frame;;2.5,-10.675,1.338;1.35,.19,2.475;0,0,270;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;door gym;door,home,s,1.05,gym,2.500,-10.600,1.303;2.5,-10.6,1.303;1.08,.05,2.39;0,0,270;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab frame;door frame;;-13.975,-18.5,1.338;1.35,.19,2.475;0,0,180;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;door shop;door,home,s,1.05,shop,-13.900,-18.500,1.303;-13.9,-18.5,1.303;1.08,.05,2.39;0,0,180;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+prim;wall stair n side;;7.125,23.125,1.9;4.75,.15,3.6;0,0,0;box;hull;@plaster;;1.188,.9,0,0;1
+prim;wall stair n end;;9.425,21.825,1.9;.15,2.45,3.6;0,0,0;box;hull;@plaster;;.613,.9,0,0;1
+prim;wall stair n head;;4.825,21.825,3.11;.15,2.45,1.18;0,0,0;box;hull;@plaster;;.613,.295,0,0;1
+hab stair;stair n;;7.69,21.825,1.892;3.28,2.45,4.015;0,0,0;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+HS door leaf;fire door n;door,fire,w270,88,stair-n,4.820,22.418,1.305;4.82,22.418,1.305;1.185,.062,2.39;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;fire door n;door,fire,w90,-88,stair-n,4.820,21.232,1.305;4.82,21.232,1.305;1.185,.062,2.39;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,8,0.7;6.5,21.825,2.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

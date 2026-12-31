@@ -1,0 +1,2 @@
+prim;supply air;;0,.7,3.965;37.2,.45,.25;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;survey mark;;8.6,0,.104;.3,.3,.012;0,0,0;cyl;none;@brass;;1,1,0,0;1

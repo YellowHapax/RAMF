@@ -1,0 +1,36 @@
+finish;marble;.88,.86,.84,1;grey marble;.09615
+finish;pale;.80,.88,.92,.28;;1
+finish;iron;.12,.12,.13,1;;1
+finish;oak;.52,.40,.31,1;dark oak;.8
+finish;board;.78,.62,.48,1;dark oak;.8
+finish;brass;.40,.37,.31,1;brass;1
+finish;soot;.06,.055,.05,1;;1
+finish;ember;1,.42,.10,1;;1
+finish;flag;.80,.75,.66,1;flagstone;.4
+finish;light;1,.72,.42,0;;1
+prim;Tower hall;;0,0,0;5.55,5.93,0.2;0,0,0;box;hull;@flag;;2.22,2.372,0,0;1
+prim;floor east;;3.822,0,0;2.095,3.08,0.2;0,0,0;box;hull;@flag;;0.838,1.232,0,0;1
+prim;floor west;;-3.822,0,0;2.095,3.08,0.2;0,0,0;box;hull;@flag;;0.838,1.232,0,0;1
+prim;floor north;;0,4.103,0;2.99,2.275,0.2;0,0,0;box;hull;@flag;;1.196,0.91,0,0;1
+prim;floor south;;0,-4.103,0;2.99,2.275,0.2;0,0,0;box;hull;@flag;;1.196,0.91,0,0;1
+prim;threshold;;5.235,0,0;0.73,2.38,0.2;0,0,0;box;hull;@flag;;0.292,0.952,0,0;1
+Tower stair;stair 1;;0.08,-2.367,3.238;3.86,1.24,6.287;0,0,0;mesh;mesh;@oak;;1,1,0,0;1
+Tower stair;stair 2;;-0.08,2.367,8.408;3.86,1.24,6.385;0,0,180;mesh;mesh;@oak;;1,1,0,0;1
+Tower stair, third;stair 3;;0.075,-2.367,14.073;3.871,1.24,7.316;0,0,0;mesh;mesh;@oak;;1,1,0,0;1
+Tower stair, last;stair 4;;-0.641,2.367,19.268;2.738,1.24,5.444;0,0,180;mesh;mesh;@oak;;1,1,0,0;1
+Tower gallery;gallery 1;;-2.74,0,4.883;1.84,6.11,3.035;0,0,0;mesh;mesh;@oak/board/marble;;1,1,0,0;1
+Tower great landing;great landing;;2.175,0,9.987;5.57,6.11,3.225;0,0,0;mesh;mesh;@oak/board/marble;;1,1,0,0;1
+Tower gallery;gallery 2;;-2.74,0,16.214;1.84,6.11,3.035;0,0,0;mesh;mesh;@oak/board/marble;;1,1,0,0;1
+Tower landing;landing;;0,0,18.163;9.75,10.49,7.655;0,0,0;mesh;mesh;@oak/board/marble;;1,1,0,0;1
+Tower panelling A;panelling ne;;2.438,3.283,2.095;4.875,3.925,4;0,0,0;mesh;none;@oak/board;;1,1,0,0;1
+Tower panelling A;panelling sw;;-2.438,-3.282,2.095;4.875,3.925,4;0,0,180;mesh;none;@oak/board;;1,1,0,0;1
+Tower panelling B;panelling nw;;-2.438,3.283,2.095;4.875,3.925,4;0,0,0;mesh;none;@oak/board;;1,1,0,0;1
+Tower panelling B;panelling se;;2.437,-3.283,2.095;4.875,3.925,4;0,0,180;mesh;none;@oak/board;;1,1,0,0;1
+Tower hearth;hearth;;-4.385,0,2.095;0.98,2.62,4;0,0,0;mesh;mesh;@marble/soot/oak/iron/oak/ember;;1,1,0,0;1
+Tower door frame;door frame;;5.019,0,2.685;0.621,2.72,5.18;0,0,0;mesh;none;@oak/pale;;1,1,0,0;1
+Tower door leaf;front door n;door,home,w270,-88,front,5.06,0.491,1.655;5.06,0.491,1.655;0.994,0.178,3.06;0,0,270;mesh;hull;@brass/iron;;1,1,0,0;1
+Tower door leaf;front door s;door,home,w90,88,front,5.06,-0.491,1.655;5.06,-0.491,1.655;0.994,0.178,3.06;0,0,90;mesh;hull;@brass/iron;;1,1,0,0;1
+prim;fire;fire;-4.6,0,0.495;.1,.1,.1;0,0,0;box;none;@light;;1,1,0,0;0
+prim;hall light 1;hall light;0,0,4.495;.1,.1,.1;0,0,0;box;none;@light;;1,1,0,0;0
+prim;hall light 2;hall light;1.4,0,13.295;.1,.1,.1;0,0,0;box;none;@light;;1,1,0,0;0
+prim;hall light 3;hall light;0,0,18.795;.1,.1,.1;0,0,0;box;none;@light;;1,1,0,0;0

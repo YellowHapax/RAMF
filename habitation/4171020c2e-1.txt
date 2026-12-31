@@ -1,0 +1,44 @@
+finish;brass;1,.95,.85,1;brass;1
+finish;cloth;.86,.52,.36,1;plaster;.5
+finish;dark;.2,.21,.23,1;;1
+finish;deck;.34,.36,.4,1;plaster;.25
+finish;edge;.8,.79,.75,1;;1
+finish;glass;.62,.8,.84,.28;;1
+finish;hid;1,1,1,0;;1
+finish;lamp;1,.94,.82,1;;1
+finish;leaf;1,1,1,1;foliage;0
+finish;leafcloth;.16,.4,.3,1;plaster;.5
+finish;linen;.92,.9,.85,1;plaster;.5
+finish;mirror;.72,.8,.83,1;;1
+finish;plaster;.91,.82,.73,1;plaster;.25
+finish;red;.8,.16,.12,1;;1
+finish;soil;.3,.23,.17,1;;1
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;ter;1,1,1,1;terrazzo;.25
+finish;tile;.8,.86,.86,1;;1
+finish;timber;1,1,1,1;timber;.5
+finish;white;.93,.93,.91,1;;1
+align;Habitation ground;6.875,1.325,3.8
+prim;Habitation level 1;;0,0,0;8.75,38.55,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.188,9.637,0,0;1
+prim;floor 0;;0,22.825,0;8.75,2.2,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.188,.55,0,0;1
+prim;floor 1;;-2.6,20.5,0;3.55,2.45,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.888,.613,0,0;1
+prim;floor 2;;3.425,20.5,0;1.9,2.45,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.475,.613,0,0;1
+prim;floor 3;;-2.6,-20.5,0;3.55,2.45,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.888,.613,0,0;1
+prim;floor 4;;3.425,-20.5,0;1.9,2.45,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.475,.613,0,0;1
+prim;floor 5;;-11.425,22.925,0;14.1,2,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;3.525,.5,0,0;1
+prim;floor 6;;-11.425,-18.275,0;14.1,2,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;3.525,.5,0,0;1
+prim;floor 7;;-9.775,-20.5,0;10.8,2.45,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.7,.613,0,0;1
+prim;floor 8;;-17.525,7.05,0;1.9,29.75,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.475,7.438,0,0;1
+prim;floor 9;;-15.425,11.125,0;2.3,1.7,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.575,.425,0,0;1
+prim;floor 10;;-22.925,5.375,0;8.9,26.8,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.225,6.7,0,0;1
+prim;floor 11;;-23.025,23.075,0;8.7,2.2,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.175,.55,0,0;1
+prim;floor 12;;-18.925,20.375,0;.5,3.2,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.125,.8,0,0;1
+prim;floor 13;;-23.025,-17.525,0;8.7,12.6,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.175,3.15,0,0;1
+prim;floor 14;;-18.925,-9.625,0;.5,3.2,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.125,.8,0,0;1
+prim;home floors east;;-.92,1.025,.1;6.81,36.1,.04;0,0,0;box;hull;@timber;;3.405,18.05,0,0;1
+prim;wall north;;-7.025,24.05,1.45;23.3,.25,3.1;0,0,0;box;hull;@plaster;;5.825,.775,0,0;1
+prim;wall south;;-7.025,-21.825,1.45;23.3,.2,3.1;0,0,0;box;hull;@plaster;;5.825,.775,0,0;1
+prim;wall east n;;4.5,18.35,1.45;.25,11.15,3.1;0,0,0;box;hull;@plaster;;2.788,.775,0,0;1
+prim;wall east s;;4.5,-14.075,1.45;.25,15.3,3.1;0,0,0;box;hull;@plaster;;3.825,.775,0,0;1
+prim;wall east sill;;4.5,3.175,.175;.25,19.2,.55;0,0,0;box;hull;@plaster;;4.8,.138,0,0;1

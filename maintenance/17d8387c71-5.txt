@@ -1,0 +1,4 @@
+prim;coolant return;;-1.07,-13.6,4.132;.14,.14,1.016;0,0,0;cyl;none;@warm;;.22,.508,0,0;1
+prim;coolant flow;;-.62,-13.3,3.527;.14,.14,.294;0,0,0;cyl;none;@chill;;.22,.147,0,0;1
+prim;coolant flow;;-.845,-13.3,3.43;.14,.14,.55;0,90,0;cyl;none;@chill;;.22,.275,0,0;1
+prim;coolant flow;;-1.07,-13.3,4.01;.14,.14,1.26;0,0,0;cyl;none;@chill;;.22,.63,0,0;1

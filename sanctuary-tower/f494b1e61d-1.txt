@@ -1,0 +1,34 @@
+finish;stone;.97,.93,.91,1;pale coquina;.09615
+finish;marble;.88,.86,.84,1;grey marble;.09615
+finish;lattice;.88,.86,.84,1;grey marble;.09615
+finish;glass;1,1,1,1;leaded glass;.62
+finish;pale;.80,.88,.92,.28;;1
+finish;red;.59,.10,.09,1;;1
+finish;redd;.42,.07,.07,1;;1
+finish;iron;.12,.12,.13,1;;1
+align;Tower hall;0,5.45,19.595
+prim;Tower stone;;0,0,0;.6,.16,.4;0,0,0;box;hull;@marble;;1,1,0,0;1
+Tower lower walls;lower walls;;0,-5.45,-9.163;11.62,12.36,20.845;0,0,0;mesh;mesh;@stone/marble/glass;;1,1,0,0;1
+Tower upper walls;upper walls;;0,-5.45,10.827;9.31,9.91,19.215;0,0,0;mesh;mesh;@stone/marble/glass;;1,1,0,0;1
+Tower base;base;;0,-5.45,-20.94;14.74,15.48,2.72;0,0,0;mesh;mesh;@stone/marble;;1,1,0,0;1
+Tower steps;steps;;8.26,-5.45,-20.44;5.92,4.12,3.72;0,0,0;mesh;mesh;@stone/marble;;1,1,0,0;1
+Tower crown;crown;;0,-5.45,29.649;8.68,8.68,18.47;0,0,0;mesh;mesh;@stone/marble/pale;;1,1,0,0;1
+Tower portal;portal;;5.925,-5.45,-16.605;0.95,4.16,5.95;0,0,0;mesh;mesh;@marble;;1,1,0,0;1
+Tower balcony;balcony;;6.303,-5.45,-9.59;1.815,4.08,3.02;0,0,0;mesh;mesh;@marble/lattice;;1,1,0,0;1
+Tower screen;lattice 1 high;;3.265,-5.45,29.327;1.63,0.11,3.105;0,0,90;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 1 low;;3.265,-5.45,26.293;1.63,0.11,3.105;0,180,-90;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 2 high;;2.309,-3.141,29.327;1.63,0.11,3.105;0,0,135;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 2 low;;2.309,-3.141,26.293;1.63,0.11,3.105;0,180,-135;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 3 high;;0,-2.185,29.327;1.63,0.11,3.105;0,0,180;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 3 low;;0,-2.185,26.293;1.63,0.11,3.105;0,180,-180;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 4 high;;-2.309,-3.141,29.327;1.63,0.11,3.105;0,0,225;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 4 low;;-2.309,-3.141,26.293;1.63,0.11,3.105;0,180,-225;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 5 high;;-3.265,-5.45,29.327;1.63,0.11,3.105;0,0,270;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 5 low;;-3.265,-5.45,26.293;1.63,0.11,3.105;0,180,-270;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 6 high;;-2.309,-7.759,29.327;1.63,0.11,3.105;0,0,315;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 6 low;;-2.309,-7.759,26.293;1.63,0.11,3.105;0,180,-315;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 7 high;;0,-8.715,29.327;1.63,0.11,3.105;0,0,360;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 7 low;;0,-8.715,26.293;1.63,0.11,3.105;0,180,-360;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 8 high;;2.309,-7.759,29.327;1.63,0.11,3.105;0,0,405;mesh;none;@lattice;;1,1,0,0;1
+Tower screen;lattice 8 low;;2.309,-7.759,26.293;1.63,0.11,3.105;0,180,-405;mesh;none;@lattice;;1,1,0,0;1
+Tower balcony leaf;balcony door n;door,home,w270,-88,balcony,4.935,-5.023,-7.363;4.935,-5.023,-7.363;0.846,0.25,3.605;0,0,270;mesh;hull;@red/redd/iron;;1,1,0,0;1

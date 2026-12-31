@@ -1,0 +1,31 @@
+prim;lift door A;door,lift,n,.91,habA1,-4.500,21.165,1.248;-4.5,21.165,1.248;.91,.03,2.277;0,0,90;box;hull;@glass;;.91,2.277,0,0;1
+prim;lift door B;door,lift,n,.91,habB1,-4.500,19.925,1.248;-4.5,19.925,1.248;.91,.03,2.277;0,0,90;box;hull;@glass;;.91,2.277,0,0;1
+prim;rail north;;-11.7,21.925,.62;9.75,.024,1.04;0,0,0;box;hull;@glass;;9.75,1.04,0,0;1
+prim;rail north;;-11.7,21.925,1.163;9.75,.06,.045;0,0,0;box;none;@steel;;4.875,.03,0,0;1
+prim;rail south;;-11.425,-17.275,.62;14.1,.024,1.04;0,0,0;box;hull;@glass;;14.1,1.04,0,0;1
+prim;rail south;;-11.425,-17.275,1.163;14.1,.06,.045;0,0,0;box;none;@steel;;7.05,.03,0,0;1
+prim;rail n;;-16.575,16.95,.62;.024,9.95,1.04;0,0,0;box;hull;@glass;;9.95,1.04,0,0;1
+prim;rail n;;-16.575,16.95,1.163;.06,9.95,.045;0,0,0;box;none;@steel;;.03,4.975,0,0;1
+prim;rail s;;-16.575,1.225,.62;.024,18.1,1.04;0,0,0;box;hull;@glass;;18.1,1.04,0,0;1
+prim;rail s;;-16.575,1.225,1.163;.06,18.1,.045;0,0,0;box;none;@steel;;.03,9.05,0,0;1
+prim;rail end;;-17.525,-7.825,.62;1.9,.024,1.04;0,0,0;box;hull;@glass;;1.9,1.04,0,0;1
+prim;rail end;;-17.525,-7.825,1.163;1.9,.06,.045;0,0,0;box;none;@steel;;.95,.03,0,0;1
+prim;rail stair n;;-15.425,11.975,.62;2.3,.024,1.04;0,0,0;box;hull;@glass;;2.3,1.04,0,0;1
+prim;rail stair n;;-15.425,11.975,1.163;2.3,.06,.045;0,0,0;box;none;@steel;;1.15,.03,0,0;1
+prim;rail stair e;;-14.275,11.125,.62;.024,1.7,1.04;0,0,0;box;hull;@glass;;1.7,1.04,0,0;1
+prim;rail stair e;;-14.275,11.125,1.163;.06,1.7,.045;0,0,0;box;none;@steel;;.03,.85,0,0;1
+prim;wall west n;;-18.575,21.353,1.45;.2,5.145,3.1;0,0,0;box;hull;@plaster;;1.286,.775,0,0;1
+prim;wall west s;;-18.575,-14.877,1.45;.2,13.695,3.1;0,0,0;box;hull;@plaster;;3.424,.775,0,0;1
+prim;wall terrace n;;-22.925,18.675,1.55;8.9,.2,2.9;0,0,0;box;hull;@plaster;;2.225,.725,0,0;1
+prim;wall terrace s;;-22.925,-7.925,1.55;8.9,.2,2.9;0,0,0;box;hull;@plaster;;2.225,.725,0,0;1
+prim;wall terrace n over;;-23.025,18.675,4.3;8.7,.2,2.6;0,0,0;box;hull;@plaster;;2.175,.65,0,0;1
+prim;wall terrace s over;;-23.025,-7.925,4.3;8.7,.2,2.6;0,0,0;box;hull;@plaster;;2.175,.65,0,0;1
+prim;wall terrace w;;-27.275,5.375,2.85;.2,26.4,5.5;0,0,0;box;hull;@plaster;;6.6,1.375,0,0;1
+prim;terrace roof;;-23.025,5.375,5.7;8.7,26.8,.2;0,0,0;box;hull;@deck;;2.175,6.7,0,0;1
+prim;terrace timber;;-27.15,5.375,1.55;.05,26.3,2.9;0,0,0;box;none;@timber;;13.15,1.45,0,0;1
+prim;terrace strip;lit,lights,-1,.05;-23.125,14.605,5.56;4.5,.14,.06;0,0,0;box;none;@lamp;;4.5,.14,0,0;1
+prim;terrace strip;lit,lights,-1,.05;-23.125,8.605,5.56;4.5,.14,.06;0,0,0;box;none;@lamp;;4.5,.14,0,0;1
+prim;terrace strip;lit,lights,-1,.05;-23.125,2.605,5.56;4.5,.14,.06;0,0,0;box;none;@lamp;;4.5,.14,0,0;1
+prim;terrace strip;lit,lights,-1,.05;-23.125,-3.395,5.56;4.5,.14,.06;0,0,0;box;none;@lamp;;4.5,.14,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,14,0.5;-22.975,13.175,4.7;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,14,0.5;-22.975,4.175,4.7;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

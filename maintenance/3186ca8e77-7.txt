@@ -1,0 +1,33 @@
+HS door leaf;foot door admin;door,staff,s,1.20,mntfadmin,11.465,2.200,-8.725;11.465,2.2,-8.725;1.2,.062,2.39;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;cable tray;;-.2,-.9,3.7;29,.05,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;cable tray;;-.2,-.3,3.7;29,.05,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;power cable A;;-.2,-.76,3.69;.075,.075,29;0,90,0;cyl;none;@cable;;.118,14.5,0,0;1
+prim;power cable B;;-.2,-.6,3.69;.075,.075,29;0,90,0;cyl;none;@cable;;.118,14.5,0,0;1
+prim;power cable C;;-.2,-.44,3.69;.055,.055,29;0,90,0;cyl;none;@cable;;.086,14.5,0,0;1
+prim;data conduit;;-.2,-.14,3.685;.06,.06,29;0,90,0;cyl;none;@blue;;.094,14.5,0,0;1
+prim;fire main;;-.2,.12,3.73;.16,.16,29;0,90,0;cyl;none;@red;;.251,14.5,0,0;1
+prim;compressed air;;-.2,.29,3.68;.06,.06,29;0,90,0;cyl;none;@duct;;.094,14.5,0,0;1
+prim;water main;;-.2,.43,3.7;.1,.1,29;0,90,0;cyl;none;@green;;.157,14.5,0,0;1
+prim;coolant flow;;-2.7,.62,3.72;.14,.14,24;0,90,0;cyl;none;@chill;;.22,12,0,0;1
+prim;coolant return;;-2.85,.84,3.72;.14,.14,23.7;0,90,0;cyl;none;@warm;;.22,11.85,0,0;1
+prim;return air;;-.2,-.6,4.04;29,.6,.3;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;supply air;;-.2,.7,4.015;29,.45,.25;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;cable tray;;-16.9,7.8,3.704;.05,13,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;cable tray;;-16.3,7.8,3.704;.05,13,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;power cable A;;-16.76,7.8,3.694;.075,.075,13;90,0,0;cyl;none;@cable;;.118,6.5,0,0;1
+prim;power cable B;;-16.6,7.8,3.694;.075,.075,13;90,0,0;cyl;none;@cable;;.118,6.5,0,0;1
+prim;power cable C;;-16.44,7.8,3.694;.055,.055,13;90,0,0;cyl;none;@cable;;.086,6.5,0,0;1
+prim;data conduit;;-16.14,7.8,3.689;.06,.06,13;90,0,0;cyl;none;@blue;;.094,6.5,0,0;1
+prim;fire main;;-15.88,7.8,3.734;.16,.16,13;90,0,0;cyl;none;@red;;.251,6.5,0,0;1
+prim;compressed air;;-15.71,7.8,3.684;.06,.06,13;90,0,0;cyl;none;@duct;;.094,6.5,0,0;1
+prim;water main;;-15.57,7.8,3.704;.1,.1,13;90,0,0;cyl;none;@green;;.157,6.5,0,0;1
+prim;coolant flow;;-15.38,7.8,3.724;.14,.14,13;90,0,0;cyl;none;@chill;;.22,6.5,0,0;1
+prim;coolant return;;-15.16,7.8,3.724;.14,.14,13;90,0,0;cyl;none;@warm;;.22,6.5,0,0;1
+prim;return air;;-16.6,7.8,4.044;.6,13,.3;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;supply air;;-15.3,7.8,4.019;.45,13,.25;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+maint bend in;bend in;;-15.812,.188,3.92;2.225,2.225,.54;0,0,0;mesh;none;@blue/cable/chill/duct/green/red/steel/warm;;1,1,0,0;1
+prim;coolant return;;9,.98,3.724;.14,.14,.28;90,0,0;cyl;none;@warm;;.22,.14,0,0;1
+prim;coolant return;;9,1.07,4.182;.14,.14,1.016;0,0,0;cyl;none;@warm;;.22,.508,0,0;1
+prim;coolant flow;;9.3,.62,3.577;.14,.14,.294;0,0,0;cyl;none;@chill;;.22,.147,0,0;1
+prim;coolant flow;;9.3,.845,3.48;.14,.14,.55;90,0,0;cyl;none;@chill;;.22,.275,0,0;1
+prim;coolant flow;;9.3,1.07,4.06;.14,.14,1.26;0,0,0;cyl;none;@chill;;.22,.63,0,0;1

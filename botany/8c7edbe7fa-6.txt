@@ -1,0 +1,30 @@
+bot pack table;packing table;;2.6,-1.1,.85;3,1,1.45;0,0,0;mesh;hull;@crate/crop/dark/steel/white;;1,1,0,0;1
+bot pack table;packing table;;6.8,1.3,.85;3,1,1.45;0,0,0;mesh;hull;@crate/crop/dark/steel/white;;1,1,0,0;1
+bot pack table;packing table;;6.8,-1.1,.85;3,1,1.45;0,0,0;mesh;hull;@crate/crop/dark/steel/white;;1,1,0,0;1
+bot crate rack;crates;;.2,3.58,1.175;1.8,.6,2.1;0,0,0;mesh;hull;@crate/crop/steel;;1,1,0,0;1
+bot crate rack;crates;;2.1,3.58,1.175;1.8,.6,2.1;0,0,0;mesh;hull;@crate/crop/steel;;1,1,0,0;1
+bot crate rack;crates;;4,3.58,1.175;1.8,.6,2.1;0,0,0;mesh;hull;@crate/crop/steel;;1,1,0,0;1
+bot crate rack;crates;;5.9,3.58,1.175;1.8,.6,2.1;0,0,0;mesh;hull;@crate/crop/steel;;1,1,0,0;1
+bot crate rack;crates;;.4,-9.88,1.175;1.8,.6,2.1;0,0,180;mesh;hull;@crate/crop/steel;;1,1,0,0;1
+bot crate rack;crates;;2.3,-9.88,1.175;1.8,.6,2.1;0,0,180;mesh;hull;@crate/crop/steel;;1,1,0,0;1
+bot crate rack;crates;;4.2,-9.88,1.175;1.8,.6,2.1;0,0,180;mesh;hull;@crate/crop/steel;;1,1,0,0;1
+bot crate rack;crates;;6.1,-9.88,1.175;1.8,.6,2.1;0,0,180;mesh;hull;@crate/crop/steel;;1,1,0,0;1
+bot crate rack;crates;;8,-9.88,1.175;1.8,.6,2.1;0,0,180;mesh;hull;@crate/crop/steel;;1,1,0,0;1
+bot cart;picking cart;;9.6,-6.6,.635;1.3,.7,1.02;0,0,90;mesh;none;@crate/crop/dark/steel;;1,1,0,0;1
+bot cart;picking cart;;8.4,-6.6,.635;1.3,.7,1.02;0,0,90;mesh;none;@crate/crop/dark/steel;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-6,7,4.575;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-6,2,4.575;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-6,-3,4.575;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-6,-8,4.575;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;1.7,8.5,3.675;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;1.7,5.6,3.675;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;7.8,8.6,4.675;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;7.8,5.6,4.675;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;2.4,.2,3.675;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;2.4,-4.6,3.675;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;2.4,-8.4,3.675;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;7.4,.2,3.675;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;7.4,-4.6,3.675;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;7.4,-8.4,3.675;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,9,0.6;-6,5,4.025;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,9,0.6;-6,-5,4.025;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

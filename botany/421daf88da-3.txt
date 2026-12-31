@@ -1,0 +1,31 @@
+prim;stair landing;;.775,-8.775,3.057;1.15,2.45,.16;0,0,0;box;hull;@steel;;.575,1.225,0,0;1
+prim;rail landing w;;.23,-8.805,3.657;.024,2.39,1.04;0,0,0;box;hull;@glass;;2.39,1.04,0,0;1
+prim;rail landing w;;.23,-8.805,4.199;.06,2.39,.045;0,0,0;box;none;@steel;;.03,1.195,0,0;1
+prim;rail landing n;;.775,-7.58,3.657;1.15,.024,1.04;0,0,0;box;hull;@glass;;1.15,1.04,0,0;1
+prim;rail landing n;;.775,-7.58,4.199;1.15,.06,.045;0,0,0;box;none;@steel;;.575,.03,0,0;1
+hab stair;growers stair;;3.075,-8.775,7.532;3.45,2.45,3.156;0,0,0;mesh;mesh;@glass/steel/steel/steel;;1,1,0,0;1
+prim;stair landing;;.775,-8.775,6.043;1.15,2.45,.16;0,0,0;box;hull;@steel;;.575,1.225,0,0;1
+prim;rail landing w;;.23,-8.805,6.643;.024,2.39,1.04;0,0,0;box;hull;@glass;;2.39,1.04,0,0;1
+prim;rail landing w;;.23,-8.805,7.186;.06,2.39,.045;0,0,0;box;none;@steel;;.03,1.195,0,0;1
+prim;rail landing n;;.775,-7.58,6.643;1.15,.024,1.04;0,0,0;box;hull;@glass;;1.15,1.04,0,0;1
+prim;rail landing n;;.775,-7.58,7.186;1.15,.06,.045;0,0,0;box;none;@steel;;.575,.03,0,0;1
+prim;stair post;;.15,-7.5,4.505;.1,.1,8.71;0,0,0;box;hull;@steel;;.05,4.355,0,0;1
+prim;stair post;;.15,-9.95,4.505;.1,.1,8.71;0,0,0;box;hull;@steel;;.05,4.355,0,0;1
+prim;stair post;;1.35,-7.5,4.505;.1,.1,8.71;0,0,0;box;hull;@steel;;.05,4.355,0,0;1
+prim;stair post;;4.75,-7.5,4.505;.1,.1,8.71;0,0,0;box;hull;@steel;;.05,4.355,0,0;1
+prim;stair screen;;3.05,-7.5,4.515;3.3,.02,8.69;0,0,0;box;hull;@glass;;3.3,8.69,0,0;1
+prim;grow bar;lit,grow,-1,.10;-4.2,1.25,8.8;.2,13.5,.08;0,0,0;box;none;@grow;;.2,13.5,0,0;1
+prim;grow bar;lit,grow,-1,.10;3.9,1.25,8.8;.2,13.5,.08;0,0,0;box;none;@grow;;.2,13.5,0,0;1
+prim;light prim;light,grow,1,.72,.92,0.7,9,0.7;-2.7,5,5.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,grow,1,.72,.92,0.7,9,0.7;1.9,1,5.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,grow,1,.72,.92,0.7,9,0.7;-2.7,-3,5.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,grow,1,.72,.92,0.7,9,0.7;1.9,5,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,grow,1,.72,.92,0.7,9,0.7;-2.7,1,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,grow,1,.72,.92,0.7,9,0.7;1.9,-3,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.8,9,8.81;.616,.616,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,10,0.6;-3.8,9,3.35;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;3.5,-6.8,8.81;.616,.616,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,10,0.6;3.5,-6.8,3.35;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.1,-6.6,8.81;.616,.616,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,10,0.6;-3.1,-6.6,3.35;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;drop pipe;;4.1,9.85,4.908;.168,.168,7.905;0,0,0;cyl;none;@pipe;;.264,3.953,0,0;1

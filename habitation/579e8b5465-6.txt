@@ -1,0 +1,25 @@
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-1.361,11.396,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath R;bathroom;lit,lights,1,0.06;1.21,7.589,1.54;2.49,2.17,2.84;0,0,180;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchen R;kitchen;lit,lights,1,0.06;.795,4.053,1.195;3.28,.665,2.15;0,0,180;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-2.825,7.686,.65;2.32,2.03,1.06;0,0,0;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-.855,8.388,1.22;1.54,.625,2.2;0,0,0;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab sofa;sofa;;-3.045,4.161,.55;1.8,.88,.86;0,0,180;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab table;table;;-1.485,4.668,.57;.8,1.84,.9;0,0,0;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab balcony;balcony;;-5.166,6.211,1.113;4.982,1.781,3.694;0,0,270;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;2.55,5.499,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 43;door,home,s,1.05,43,2.550,5.424,1.303;2.55,5.424,1.303;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-1.361,6.211,2.91;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-1.361,6.211,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath L;bathroom;lit,lights,1,0.06;1.21,-.353,1.54;2.49,2.17,2.84;0,0,180;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchen L;kitchen;lit,lights,1,0.06;.795,3.182,1.195;3.28,.665,2.15;0,0,0;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-2.825,-.45,.65;2.32,2.03,1.06;0,0,180;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-.855,-1.152,1.22;1.54,.625,2.2;0,0,180;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab sofa;sofa;;-3.045,3.075,.55;1.8,.88,.86;0,0,0;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab table;table;;-1.485,2.568,.57;.8,1.84,.9;0,0,0;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab balcony;balcony;;-5.166,1.025,1.113;4.982,1.781,3.694;0,0,270;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;2.55,1.887,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 44;door,home,s,1.05,44,2.550,1.812,1.303;2.55,1.812,1.303;1.08,.05,2.39;0,0,270;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-1.361,1.025,2.91;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-1.361,1.025,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath R;bathroom;lit,lights,1,0.06;1.21,-2.783,1.54;2.49,2.17,2.84;0,0,180;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchen R;kitchen;lit,lights,1,0.06;.795,-6.318,1.195;3.28,.665,2.15;0,0,180;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1

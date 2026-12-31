@@ -1,0 +1,29 @@
+prim;wall east head;;4.5,3.175,2.85;.25,19.2,.3;0,0,0;box;hull;@plaster;;4.8,.075,0,0;1
+prim;botany window;;4.49,3.175,1.575;.03,19.2,2.25;0,0,0;box;hull;@glass;;19.2,2.25,0,0;1
+prim;mullion;;4.49,7.975,1.575;.11,.06,2.25;0,0,0;box;none;@steel;;.055,1.125,0,0;1
+prim;mullion;;4.49,3.175,1.575;.11,.06,2.25;0,0,0;box;none;@steel;;.055,1.125,0,0;1
+prim;mullion;;4.49,-1.625,1.575;.11,.06,2.25;0,0,0;box;none;@steel;;.055,1.125,0,0;1
+prim;wall corridor east over;;2.55,1.025,2.788;.15,36.3,.425;0,0,0;box;hull;@plaster;;9.075,.106,0,0;1
+prim;wall corridor east;;2.55,17.785,1.338;.15,2.78,2.475;0,0,0;box;hull;@plaster;;.695,.619,0,0;1
+prim;wall corridor east;;2.55,13.989,1.338;.15,2.411,2.475;0,0,0;box;hull;@plaster;;.603,.619,0,0;1
+prim;wall corridor east;;2.55,8.804,1.338;.15,5.56,2.475;0,0,0;box;hull;@plaster;;1.39,.619,0,0;1
+prim;wall corridor east;;2.55,3.618,1.338;.15,2.411,2.475;0,0,0;box;hull;@plaster;;.603,.619,0,0;1
+prim;wall corridor east;;2.55,-1.568,1.338;.15,5.56,2.475;0,0,0;box;hull;@plaster;;1.39,.619,0,0;1
+prim;wall corridor east;;2.55,-6.754,1.338;.15,2.411,2.475;0,0,0;box;hull;@plaster;;.603,.619,0,0;1
+prim;wall corridor east;;2.55,-11.939,1.338;.15,5.56,2.475;0,0,0;box;hull;@plaster;;1.39,.619,0,0;1
+prim;wall corridor east;;2.55,-16.522,1.338;.15,1.206,2.475;0,0,0;box;hull;@plaster;;.301,.619,0,0;1
+prim;wall between homes;;-.95,19.175,1.55;6.85,.2,2.9;0,0,0;box;hull;@plaster;;1.712,.725,0,0;1
+prim;wall between homes;;-.95,13.989,1.55;6.85,.2,2.9;0,0,0;box;hull;@plaster;;1.712,.725,0,0;1
+prim;wall between homes;;-.95,8.804,1.55;6.85,.2,2.9;0,0,0;box;hull;@plaster;;1.712,.725,0,0;1
+prim;wall between homes;;-.95,3.618,1.55;6.85,.2,2.9;0,0,0;box;hull;@plaster;;1.712,.725,0,0;1
+prim;wall between homes;;-.95,-1.568,1.55;6.85,.2,2.9;0,0,0;box;hull;@plaster;;1.712,.725,0,0;1
+prim;wall between homes;;-.95,-6.754,1.55;6.85,.2,2.9;0,0,0;box;hull;@plaster;;1.712,.725,0,0;1
+prim;wall between homes;;-.95,-11.939,1.55;6.85,.2,2.9;0,0,0;box;hull;@plaster;;1.712,.725,0,0;1
+prim;wall between homes;;-.95,-17.125,1.55;6.85,.2,2.9;0,0,0;box;hull;@plaster;;1.712,.725,0,0;1
+prim;wall stair n side;;.25,21.8,1.55;4.75,.15,2.9;0,0,0;box;hull;@plaster;;1.188,.725,0,0;1
+prim;wall stair n end;;2.55,20.5,1.55;.15,2.45,2.9;0,0,0;box;hull;@plaster;;.613,.725,0,0;1
+prim;wall stair n head;;-2.05,20.5,2.76;.15,2.45,.48;0,0,0;box;hull;@plaster;;.613,.12,0,0;1
+hab stair;stair n;;.815,20.5,1.562;3.28,2.45,3.275;0,0,0;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+HS door leaf;fire door n;door,fire,w270,88,stair-n,-2.055,21.093,1.305;-2.055,21.093,1.305;1.185,.062,2.39;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;fire door n;door,fire,w90,-88,stair-n,-2.055,19.907,1.305;-2.055,19.907,1.305;1.185,.062,2.39;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,8,0.7;-.375,20.5,2.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

@@ -1,0 +1,30 @@
+prim;light escape;light,escape,1,.05,.03,0.5,14,0.6;26.15,11.15,3.1;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.55,10,0.6;18.021,.35,2.6;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.55,10,0.6;1.679,.35,2.6;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,14,0.6;1.679,0,3.1;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.55,10,0.6;-14.664,.35,2.6;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,14,0.6;-22.836,0,3.1;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS apc;apc;apc,mnt-11,8,1.2,2,1;25.022,12.174,1.6;.44,.14,.64;0,0,90;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1
+prim;cable tray;;-1.65,-.9,3.65;53,.05,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;cable tray;;-1.65,-.3,3.65;53,.05,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;power cable A;;-1.65,-.76,3.64;.075,.075,53;0,90,0;cyl;none;@cable;;.118,26.5,0,0;1
+prim;power cable B;;-1.65,-.6,3.64;.075,.075,53;0,90,0;cyl;none;@cable;;.118,26.5,0,0;1
+prim;power cable C;;-1.65,-.44,3.64;.055,.055,53;0,90,0;cyl;none;@cable;;.086,26.5,0,0;1
+prim;data conduit;;-1.65,-.14,3.635;.06,.06,53;0,90,0;cyl;none;@blue;;.094,26.5,0,0;1
+prim;fire main;;-1.65,.12,3.68;.16,.16,53;0,90,0;cyl;none;@red;;.251,26.5,0,0;1
+prim;compressed air;;-1.65,.29,3.63;.06,.06,53;0,90,0;cyl;none;@duct;;.094,26.5,0,0;1
+prim;water main;;-1.65,.43,3.65;.1,.1,53;0,90,0;cyl;none;@green;;.157,26.5,0,0;1
+prim;return air;;-1.65,-.6,3.99;53,.6,.3;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;supply air;;-1.65,.7,3.965;53,.45,.25;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;cable tray;;27.05,7.2,3.654;.05,11.8,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;cable tray;;26.45,7.2,3.654;.05,11.8,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;power cable A;;26.91,7.2,3.644;.075,.075,11.8;90,0,0;cyl;none;@cable;;.118,5.9,0,0;1
+prim;power cable B;;26.75,7.2,3.644;.075,.075,11.8;90,0,0;cyl;none;@cable;;.118,5.9,0,0;1
+prim;power cable C;;26.59,7.2,3.644;.055,.055,11.8;90,0,0;cyl;none;@cable;;.086,5.9,0,0;1
+prim;data conduit;;26.29,7.2,3.639;.06,.06,11.8;90,0,0;cyl;none;@blue;;.094,5.9,0,0;1
+prim;fire main;;26.03,7.2,3.684;.16,.16,11.8;90,0,0;cyl;none;@red;;.251,5.9,0,0;1
+prim;compressed air;;25.86,7.2,3.634;.06,.06,11.8;90,0,0;cyl;none;@duct;;.094,5.9,0,0;1
+prim;water main;;25.72,7.2,3.654;.1,.1,11.8;90,0,0;cyl;none;@green;;.157,5.9,0,0;1
+prim;return air;;26.75,7.2,3.994;.6,11.8,.3;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;supply air;;25.45,7.2,3.969;.45,11.8,.25;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+maint bend in;bend in;;25.963,.188,3.87;2.225,2.225,.54;0,0,90;mesh;none;@blue/cable/hid/duct/green/red/steel/hid;;1,1,0,0;1

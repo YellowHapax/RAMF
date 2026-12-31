@@ -1,0 +1,30 @@
+finish;cloth;.86,.52,.36,1;plaster;.5
+finish;dark;.2,.21,.23,1;;1
+finish;falls;.8,.92,.97,.75;falls;.5
+finish;lamp;1,.94,.82,1;;1
+finish;leaf;1,1,1,1;foliage;0
+finish;soil;.3,.23,.17,1;;1
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;timber;1,1,1,1;timber;.5
+finish;water;.62,.84,.92,.82;water;.5
+finish;white;.93,.93,.91,1;;1
+align;Habitation ground;-3.9,16.9,.025
+prim;Habitation garden;;0,0,0;4,4,.09;0,0,0;box;hull;@stone;;2,2,0,0;1
+hab fountain;fountain;;0,.014,1.725;6.6,6.628,3.3;0,0,0;mesh;mesh;@falls/leaf/stone/water;;1,1,0,0;1
+hab palm;palm;;-3.2,3.7,3.833;4.762,5.13,7.516;0,0,0;mesh;mesh;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;2.8,-4.8,4.532;4.762,5.13,8.915;0,0,60;mesh;mesh;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;.8,-8.2,4.969;4.762,5.13,9.789;0,0,130;mesh;mesh;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;3.1,-11.4,4.008;4.762,5.13,7.866;0,0,200;mesh;mesh;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;-1,-13,4.445;4.762,5.13,8.74;0,0,260;mesh;mesh;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;3.6,-34.4,3.571;4.762,5.13,6.992;0,0,330;mesh;mesh;@leaf/soil/stone;;1,1,0,0;1
+hab kiosk;coffee bar;;-5.075,-20.2,1.425;5.6,3.05,2.7;0,0,90;mesh;mesh;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab table;table;;-.2,-15.8,.525;.8,1.84,.9;0,0,90;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;2.6,-18.6,.525;.8,1.84,.9;0,0,90;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;-.2,-21.4,.525;.8,1.84,.9;0,0,90;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;2.6,-24.2,.525;.8,1.84,.9;0,0,90;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;-.2,-27,.525;.8,1.84,.9;0,0,90;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;2.6,-29.8,.525;.8,1.84,.9;0,0,90;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab planter;planter;;5.85,2,.675;2.1,1.2,1.2;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planter;;5.85,-24.8,.675;2.1,1.2,1.2;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planter;;5.85,-30.5,.675;2.1,1.2,1.2;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1

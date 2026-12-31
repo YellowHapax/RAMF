@@ -1,0 +1,269 @@
+# Habitation 2 level, v0.7, for room_builder v0.9 or later
+finish;brass;1,.95,.85,1;brass;1
+finish;cloth;.86,.52,.36,1;plaster;.5
+finish;dark;.2,.21,.23,1;;1
+finish;edge;.8,.79,.75,1;;1
+finish;glass;.62,.8,.84,.28;;1
+finish;hid;1,1,1,0;;1
+finish;lamp;1,.94,.82,1;;1
+finish;leaf;1,1,1,1;foliage;0
+finish;linen;.92,.9,.85,1;plaster;.5
+finish;mirror;.72,.8,.83,1;;1
+finish;plaster;.95,.89,.82,1;plaster;.25
+finish;red;.8,.16,.12,1;;1
+finish;screen;.1,.12,.14,1;;1
+finish;soil;.3,.23,.17,1;;1
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;ter;1,1,1,1;terrazzo;.25
+finish;tile;.8,.86,.86,1;;1
+finish;timber;1,1,1,1;timber;.5
+finish;white;.93,.93,.91,1;;1
+align;Habitation ground;6.875,1.325,6.9
+prim;Habitation level 2;;0,0,0;8.75,38.55,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.188,9.637,0,0;1
+prim;floor 0;;0,22.825,0;8.75,2.2,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.188,.55,0,0;1
+prim;floor 1;;-2.6,20.5,0;3.55,2.45,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.888,.613,0,0;1
+prim;floor 2;;3.425,20.5,0;1.9,2.45,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.475,.613,0,0;1
+prim;floor 3;;-2.6,-20.5,0;3.55,2.45,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.888,.613,0,0;1
+prim;floor 4;;3.425,-20.5,0;1.9,2.45,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.475,.613,0,0;1
+prim;floor 5;;-11.425,22.925,0;14.1,2,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;3.525,.5,0,0;1
+prim;floor 6;;-11.425,-18.275,0;14.1,2,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;3.525,.5,0,0;1
+prim;floor 7;;-9.775,-20.5,0;10.8,2.45,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.7,.613,0,0;1
+prim;floor 8;;-17.525,11.05,0;1.9,21.75,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.475,5.438,0,0;1
+prim;floor 9;;-15.325,-8.55,0;6.3,17.45,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;1.575,4.362,0,0;1
+prim;home floors east;;-.92,1.025,.1;6.81,36.1,.04;0,0,0;box;hull;@timber;;3.405,18.05,0,0;1
+prim;home floors west;;-14.43,-8.525,.1;4.41,17.2,.04;0,0,0;box;hull;@timber;;2.205,8.6,0,0;1
+prim;wall north;;-7.025,24.05,1.49;23.3,.25,3.18;0,0,0;box;hull;@plaster;;5.825,.795,0,0;1
+prim;wall south;;-7.025,-21.825,1.49;23.3,.2,3.18;0,0,0;box;hull;@plaster;;5.825,.795,0,0;1
+prim;wall east n;;4.5,18.35,1.49;.25,11.15,3.18;0,0,0;box;hull;@plaster;;2.788,.795,0,0;1
+prim;wall east s;;4.5,-14.075,1.49;.25,15.3,3.18;0,0,0;box;hull;@plaster;;3.825,.795,0,0;1
+prim;wall east sill;;4.5,3.175,.15;.25,19.2,.5;0,0,0;box;hull;@plaster;;4.8,.125,0,0;1
+prim;wall east head;;4.5,3.175,2.315;.25,19.2,1.53;0,0,0;box;hull;@plaster;;4.8,.382,0,0;1
+prim;botany window;;4.49,3.175,.975;.03,19.2,1.15;0,0,0;box;hull;@glass;;19.2,1.15,0,0;1
+prim;mullion;;4.49,7.975,.975;.11,.06,1.15;0,0,0;box;none;@steel;;.055,.575,0,0;1
+prim;mullion;;4.49,3.175,.975;.11,.06,1.15;0,0,0;box;none;@steel;;.055,.575,0,0;1
+prim;mullion;;4.49,-1.625,.975;.11,.06,1.15;0,0,0;box;none;@steel;;.055,.575,0,0;1
+prim;wall corridor east over;;2.55,1.025,2.828;.15,36.3,.505;0,0,0;box;hull;@plaster;;9.075,.126,0,0;1
+prim;wall corridor east;;2.55,17.785,1.338;.15,2.78,2.475;0,0,0;box;hull;@plaster;;.695,.619,0,0;1
+prim;wall corridor east;;2.55,13.989,1.338;.15,2.411,2.475;0,0,0;box;hull;@plaster;;.603,.619,0,0;1
+prim;wall corridor east;;2.55,8.804,1.338;.15,5.56,2.475;0,0,0;box;hull;@plaster;;1.39,.619,0,0;1
+prim;wall corridor east;;2.55,3.618,1.338;.15,2.411,2.475;0,0,0;box;hull;@plaster;;.603,.619,0,0;1
+prim;wall corridor east;;2.55,-1.568,1.338;.15,5.56,2.475;0,0,0;box;hull;@plaster;;1.39,.619,0,0;1
+prim;wall corridor east;;2.55,-6.754,1.338;.15,2.411,2.475;0,0,0;box;hull;@plaster;;.603,.619,0,0;1
+prim;wall corridor east;;2.55,-11.939,1.338;.15,5.56,2.475;0,0,0;box;hull;@plaster;;1.39,.619,0,0;1
+prim;wall corridor east;;2.55,-16.522,1.338;.15,1.206,2.475;0,0,0;box;hull;@plaster;;.301,.619,0,0;1
+prim;wall between homes;;-.95,19.175,1.59;6.85,.2,2.98;0,0,0;box;hull;@plaster;;1.712,.745,0,0;1
+prim;wall between homes;;-.95,13.989,1.59;6.85,.2,2.98;0,0,0;box;hull;@plaster;;1.712,.745,0,0;1
+prim;wall between homes;;-.95,8.804,1.59;6.85,.2,2.98;0,0,0;box;hull;@plaster;;1.712,.745,0,0;1
+prim;wall between homes;;-.95,3.618,1.59;6.85,.2,2.98;0,0,0;box;hull;@plaster;;1.712,.745,0,0;1
+prim;wall between homes;;-.95,-1.568,1.59;6.85,.2,2.98;0,0,0;box;hull;@plaster;;1.712,.745,0,0;1
+prim;wall between homes;;-.95,-6.754,1.59;6.85,.2,2.98;0,0,0;box;hull;@plaster;;1.712,.745,0,0;1
+prim;wall between homes;;-.95,-11.939,1.59;6.85,.2,2.98;0,0,0;box;hull;@plaster;;1.712,.745,0,0;1
+prim;wall between homes;;-.95,-17.125,1.59;6.85,.2,2.98;0,0,0;box;hull;@plaster;;1.712,.745,0,0;1
+prim;wall stair n side;;.25,21.8,1.59;4.75,.15,2.98;0,0,0;box;hull;@plaster;;1.188,.745,0,0;1
+prim;wall stair n end;;2.55,20.5,1.59;.15,2.45,2.98;0,0,0;box;hull;@plaster;;.613,.745,0,0;1
+prim;wall stair n head;;-2.05,20.5,2.8;.15,2.45,.56;0,0,0;box;hull;@plaster;;.613,.14,0,0;1
+hab stair;stair n;;.815,20.5,1.6;3.28,2.45,3.36;0,0,0;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+HS door leaf;fire door n;door,fire,w270,88,stair-n,-2.055,21.093,1.305;-2.055,21.093,1.305;1.185,.062,2.39;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;fire door n;door,fire,w90,-88,stair-n,-2.055,19.907,1.305;-2.055,19.907,1.305;1.185,.062,2.39;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,8,0.7;-.375,20.5,2.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS exit light;exit light n;lit,exit,1,.10,escape,2,.45;-2.213,20.5,2.78;.852,.173,.22;0,0,270;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,16,0.6;-2.575,20.5,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;wall stair s side;;.25,-19.2,1.59;4.75,.15,2.98;0,0,0;box;hull;@plaster;;1.188,.745,0,0;1
+prim;wall stair s end;;2.55,-20.5,1.59;.15,2.45,2.98;0,0,0;box;hull;@plaster;;.613,.745,0,0;1
+prim;wall stair s head;;-2.05,-20.5,2.8;.15,2.45,.56;0,0,0;box;hull;@plaster;;.613,.14,0,0;1
+hab stair;stair s;;.815,-20.5,1.6;3.28,2.45,3.36;0,0,0;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+HS door leaf;fire door s;door,fire,w270,88,stair-s,-2.055,-19.907,1.305;-2.055,-19.907,1.305;1.185,.062,2.39;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;fire door s;door,fire,w90,-88,stair-s,-2.055,-21.093,1.305;-2.055,-21.093,1.305;1.185,.062,2.39;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,8,0.7;-.375,-20.5,2.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS exit light;exit light s;lit,exit,1,.10,escape,2,.45;-2.213,-20.5,2.78;.852,.173,.22;0,0,270;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,16,0.6;-2.575,-20.5,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;wall stair w side;;-16.175,-19.2,1.59;4.6,.15,2.98;0,0,0;box;hull;@plaster;;1.15,.745,0,0;1
+prim;wall stair w head;;-13.95,-20.5,2.8;.15,2.45,.56;0,0,0;box;hull;@plaster;;.613,.14,0,0;1
+hab stair;stair w;;-16.815,-20.5,1.6;3.28,2.45,3.36;0,0,180;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+HS door leaf;fire door w;door,fire,w270,-88,stair-w,-13.945,-19.907,1.305;-13.945,-19.907,1.305;1.185,.062,2.39;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;fire door w;door,fire,w90,88,stair-w,-13.945,-21.093,1.305;-13.945,-21.093,1.305;1.185,.062,2.39;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,8,0.7;-16.575,-20.5,2.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS exit light;exit light w;lit,exit,1,.10,escape,2,.45;-13.787,-20.5,2.78;.852,.173,.22;0,0,90;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,16,0.6;-13.475,-20.5,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;shaft west;;-6.735,20.575,0;.08,2.6,.2;0,0,0;box;hull;@steel;;1.3,.1,0,0;1
+prim;shaft south;;-5.6,19.325,0;2.19,.1,.2;0,0,0;box;hull;@steel;;1.095,.1,0,0;1
+prim;shaft north;;-5.6,21.805,0;2.19,.14,.2;0,0,0;box;hull;@steel;;1.095,.1,0,0;1
+prim;shaft sill;;-4.44,20.575,0;.13,2.6,.2;0,0,0;box;hull;@steel;;1.3,.1,0,0;1
+hab lift;lift tower;;-5.573,20.575,1.59;2.404,2.606,2.98;0,0,0;mesh;mesh;@brass/glass/lamp/steel;;1,1,0,0;1
+prim;lift door A;door,lift,n,.91,habA2,-4.500,21.165,1.280;-4.5,21.165,1.28;.91,.03,2.34;0,0,90;box;hull;@glass;;.91,2.34,0,0;1
+prim;lift door B;door,lift,n,.91,habB2,-4.500,19.925,1.280;-4.5,19.925,1.28;.91,.03,2.34;0,0,90;box;hull;@glass;;.91,2.34,0,0;1
+prim;rail north;;-11.7,21.925,.62;9.75,.024,1.04;0,0,0;box;hull;@glass;;9.75,1.04,0,0;1
+prim;rail north;;-11.7,21.925,1.163;9.75,.06,.045;0,0,0;box;none;@steel;;4.875,.03,0,0;1
+prim;rail south;;-7.525,-17.275,.62;6.3,.024,1.04;0,0,0;box;hull;@glass;;6.3,1.04,0,0;1
+prim;rail south;;-7.525,-17.275,1.163;6.3,.06,.045;0,0,0;box;none;@steel;;3.15,.03,0,0;1
+prim;rail west;;-16.575,11.1,.62;.024,21.65,1.04;0,0,0;box;hull;@glass;;21.65,1.04,0,0;1
+prim;rail west;;-16.575,11.1,1.163;.06,21.65,.045;0,0,0;box;none;@steel;;.03,10.825,0,0;1
+prim;wall corridor west over;;-16.7,-8.525,2.828;.15,17.2,.505;0,0,0;box;hull;@plaster;;4.3,.126,0,0;1
+prim;wall corridor west;;-16.7,-.935,1.338;.15,2.02,2.475;0,0,0;box;hull;@plaster;;.505,.619,0,0;1
+prim;wall corridor west;;-16.7,-4.175,1.338;.15,2.06,2.475;0,0,0;box;hull;@plaster;;.515,.619,0,0;1
+prim;wall corridor west;;-16.7,-8.525,1.338;.15,4.24,2.475;0,0,0;box;hull;@plaster;;1.06,.619,0,0;1
+prim;wall corridor west;;-16.7,-12.875,1.338;.15,2.06,2.475;0,0,0;box;hull;@plaster;;.515,.619,0,0;1
+prim;wall corridor west;;-16.7,-16.115,1.338;.15,2.02,2.475;0,0,0;box;hull;@plaster;;.505,.619,0,0;1
+prim;wall between studios;;-14.475,.175,1.59;4.6,.2,2.98;0,0,0;box;hull;@plaster;;1.15,.745,0,0;1
+prim;wall between studios;;-14.4,-4.175,1.59;4.45,.2,2.98;0,0,0;box;hull;@plaster;;1.112,.745,0,0;1
+prim;wall between studios;;-14.4,-8.525,1.59;4.45,.2,2.98;0,0,0;box;hull;@plaster;;1.112,.745,0,0;1
+prim;wall between studios;;-14.4,-12.875,1.59;4.45,.2,2.98;0,0,0;box;hull;@plaster;;1.112,.745,0,0;1
+prim;wall between studios;;-14.475,-17.225,1.59;4.6,.2,2.98;0,0,0;box;hull;@plaster;;1.15,.745,0,0;1
+prim;hanger rod;;-12.005,-4.175,1.49;.1,.1,3.18;0,0,0;box;hull;@steel;;.05,1.59,0,0;1
+prim;hanger rod;;-12.005,-8.525,1.49;.1,.1,3.18;0,0,0;box;hull;@steel;;.05,1.59,0,0;1
+prim;hanger rod;;-12.005,-12.875,1.49;.1,.1,3.18;0,0,0;box;hull;@steel;;.05,1.59,0,0;1
+prim;shutter box nw;;-17.625,.365,2.889;1.7,.3,.377;0,0,0;box;none;@steel;;.85,.188,0,0;1
+prim;fire shutter nw;door,shutter,u,2.60,shutter-nw,-17.625,0.365,1.400;-17.625,.365,1.4;1.7,.06,2.6;0,0,0;box;hull;@red;;1.7,2.6,0,0;1
+prim;shutter box sw;;-13.145,-19.527,2.89;.3,4.395,.38;0,0,0;box;none;@steel;;2.198,.19,0,0;1
+prim;fire shutter sw;door,shutter,u,2.60,shutter-sw,-13.145,-19.527,1.400;-13.145,-19.527,1.4;.06,4.395,2.6;0,0,0;box;hull;@red;;4.395,2.6,0,0;1
+prim;wall west;;-18.575,1.1,1.49;.2,45.65,3.18;0,0,0;box;hull;@plaster;;11.413,.795,0,0;1
+prim;shutter box n;;-4.445,22.905,2.89;.3,2.04,.38;0,0,0;box;none;@steel;;1.02,.19,0,0;1
+prim;fire shutter n;door,shutter,u,2.60,shutter-n,-4.445,22.905,1.400;-4.445,22.905,1.4;.06,2.04,2.6;0,0,0;box;hull;@red;;2.04,2.6,0,0;1
+prim;shutter box s;;-4.445,-19.527,2.89;.3,4.395,.38;0,0,0;box;none;@steel;;2.198,.19,0,0;1
+prim;fire shutter s;door,shutter,u,2.60,shutter-s,-4.445,-19.527,1.400;-4.445,-19.527,1.4;.06,4.395,2.6;0,0,0;box;hull;@red;;4.395,2.6,0,0;1
+hab planter;planter;;-15.375,23.725,.7;2.1,1.2,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planter;;-13.175,23.725,.7;2.1,1.2,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planter;;-10.975,23.725,.7;2.1,1.2,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab seat;window seat;;-8.875,-21.365,.59;2.2,.7,.98;0,0,180;mesh;none;@cloth/timber;;1,1,0,0;1
+hab bath R;bathroom;lit,lights,1,0.06;1.21,17.96,1.6;2.49,2.17,2.96;0,0,180;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchen R;kitchen;lit,lights,1,0.06;.795,14.425,1.195;3.28,.665,2.15;0,0,180;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-2.825,18.057,.65;2.32,2.03,1.06;0,0,0;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-.855,18.76,1.22;1.54,.625,2.2;0,0,0;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab sofa;sofa;;-3.045,14.532,.55;1.8,.88,.86;0,0,180;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab table;table;;-1.485,15.039,.57;.8,1.84,.9;0,0,0;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab balcony;balcony;;-5.166,16.582,1.155;4.982,1.781,3.85;0,0,270;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;2.55,15.87,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 21;door,home,s,1.05,21,2.550,15.795,1.303;2.55,15.795,1.303;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-1.361,16.582,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-1.361,16.582,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath L;bathroom;lit,lights,1,0.06;1.21,10.019,1.6;2.49,2.17,2.96;0,0,180;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchen L;kitchen;lit,lights,1,0.06;.795,13.554,1.195;3.28,.665,2.15;0,0,0;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-2.825,9.922,.65;2.32,2.03,1.06;0,0,180;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-.855,9.219,1.22;1.54,.625,2.2;0,0,180;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab sofa;sofa;;-3.045,13.446,.55;1.8,.88,.86;0,0,0;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab table;table;;-1.485,12.939,.57;.8,1.84,.9;0,0,0;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab balcony;balcony;;-5.166,11.396,1.155;4.982,1.781,3.85;0,0,270;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;2.55,12.259,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 22;door,home,s,1.05,22,2.550,12.184,1.303;2.55,12.184,1.303;1.08,.05,2.39;0,0,270;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-1.361,11.396,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-1.361,11.396,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath R;bathroom;lit,lights,1,0.06;1.21,7.589,1.6;2.49,2.17,2.96;0,0,180;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchen R;kitchen;lit,lights,1,0.06;.795,4.053,1.195;3.28,.665,2.15;0,0,180;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-2.825,7.686,.65;2.32,2.03,1.06;0,0,0;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-.855,8.388,1.22;1.54,.625,2.2;0,0,0;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab sofa;sofa;;-3.045,4.161,.55;1.8,.88,.86;0,0,180;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab table;table;;-1.485,4.668,.57;.8,1.84,.9;0,0,0;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab balcony;balcony;;-5.166,6.211,1.155;4.982,1.781,3.85;0,0,270;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;2.55,5.499,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 23;door,home,s,1.05,23,2.550,5.424,1.303;2.55,5.424,1.303;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-1.361,6.211,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-1.361,6.211,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath L;bathroom;lit,lights,1,0.06;1.21,-.353,1.6;2.49,2.17,2.96;0,0,180;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchen L;kitchen;lit,lights,1,0.06;.795,3.182,1.195;3.28,.665,2.15;0,0,0;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-2.825,-.45,.65;2.32,2.03,1.06;0,0,180;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-.855,-1.152,1.22;1.54,.625,2.2;0,0,180;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab sofa;sofa;;-3.045,3.075,.55;1.8,.88,.86;0,0,0;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab table;table;;-1.485,2.568,.57;.8,1.84,.9;0,0,0;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab balcony;balcony;;-5.166,1.025,1.155;4.982,1.781,3.85;0,0,270;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;2.55,1.887,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 24;door,home,s,1.05,24,2.550,1.812,1.303;2.55,1.812,1.303;1.08,.05,2.39;0,0,270;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-1.361,1.025,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-1.361,1.025,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath R;bathroom;lit,lights,1,0.06;1.21,-2.783,1.6;2.49,2.17,2.96;0,0,180;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchen R;kitchen;lit,lights,1,0.06;.795,-6.318,1.195;3.28,.665,2.15;0,0,180;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-2.825,-2.686,.65;2.32,2.03,1.06;0,0,0;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-.855,-1.983,1.22;1.54,.625,2.2;0,0,0;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab sofa;sofa;;-3.045,-6.211,.55;1.8,.88,.86;0,0,180;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab table;table;;-1.485,-5.704,.57;.8,1.84,.9;0,0,0;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab balcony;balcony;;-5.166,-4.161,1.155;4.982,1.781,3.85;0,0,270;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;2.55,-4.873,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 25;door,home,s,1.05,25,2.550,-4.948,1.303;2.55,-4.948,1.303;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-1.361,-4.161,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-1.361,-4.161,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath L;bathroom;lit,lights,1,0.06;1.21,-10.724,1.6;2.49,2.17,2.96;0,0,180;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchen L;kitchen;lit,lights,1,0.06;.795,-7.189,1.195;3.28,.665,2.15;0,0,0;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-2.825,-10.821,.65;2.32,2.03,1.06;0,0,180;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-.855,-11.524,1.22;1.54,.625,2.2;0,0,180;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab sofa;sofa;;-3.045,-7.297,.55;1.8,.88,.86;0,0,0;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab table;table;;-1.485,-7.804,.57;.8,1.84,.9;0,0,0;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab balcony;balcony;;-5.166,-9.346,1.155;4.982,1.781,3.85;0,0,270;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;2.55,-8.484,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 26;door,home,s,1.05,26,2.550,-8.559,1.303;2.55,-8.559,1.303;1.08,.05,2.39;0,0,270;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-1.361,-9.346,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-1.361,-9.346,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath R;bathroom;lit,lights,1,0.06;1.21,-13.154,1.6;2.49,2.17,2.96;0,0,180;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchen R;kitchen;lit,lights,1,0.06;.795,-16.689,1.195;3.28,.665,2.15;0,0,180;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-2.825,-13.057,.65;2.32,2.03,1.06;0,0,0;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-.855,-12.355,1.22;1.54,.625,2.2;0,0,0;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab sofa;sofa;;-3.045,-16.582,.55;1.8,.88,.86;0,0,180;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab table;table;;-1.485,-16.075,.57;.8,1.84,.9;0,0,0;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab balcony;balcony;;-5.166,-14.532,1.155;4.982,1.781,3.85;0,0,270;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;2.55,-15.244,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 27;door,home,s,1.05,27,2.550,-15.319,1.303;2.55,-15.319,1.303;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-1.361,-14.532,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-1.361,-14.532,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath L;bathroom;lit,lights,1,0.06;-15.613,-.817,1.6;1.992,1.736,2.96;0,0,0;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchenette;kitchenette;lit,lights,1,0.06;-15.59,-3.752,1.195;1.97,.64,2.15;0,0,180;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-12.995,-.892,.65;1.438,1.928,1.06;0,0,0;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-14.315,-3.775,1.22;.554,.594,2.2;0,0,180;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab desk;desk;lit,lights,2,0.06;-13.305,-3.622,.74;1.4,.9,1.24;0,0,180;mesh;none;@cloth/dark/lamp/screen/timber;;1,1,0,0;1
+hab balcony;balcony;;-11.384,-2,1.155;4.146,1.781,3.85;0,0,90;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;-16.7,-2.62,1.338;1.35,.19,2.475;0,0,270;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 2W1;door,home,s,1.05,2W1,-16.700,-2.545,1.303;-16.7,-2.545,1.303;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-14.133,-2,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-14.133,-2,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath R;bathroom;lit,lights,1,0.06;-15.613,-7.533,1.6;1.992,1.736,2.96;0,0,0;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchenette;kitchenette;lit,lights,1,0.06;-15.61,-4.598,1.195;1.97,.64,2.15;0,0,0;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-12.995,-7.458,.65;1.438,1.928,1.06;0,0,180;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-14.315,-4.575,1.22;.554,.594,2.2;0,0,0;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab desk;desk;lit,lights,2,0.06;-13.305,-4.728,.74;1.4,.9,1.24;0,0,0;mesh;none;@cloth/dark/lamp/screen/timber;;1,1,0,0;1
+hab balcony;balcony;;-11.384,-6.35,1.155;4.146,1.781,3.85;0,0,90;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;-16.7,-5.88,1.338;1.35,.19,2.475;0,0,270;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 2W2;door,home,s,1.05,2W2,-16.700,-5.805,1.303;-16.7,-5.805,1.303;1.08,.05,2.39;0,0,270;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-14.133,-6.35,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-14.133,-6.35,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath L;bathroom;lit,lights,1,0.06;-15.613,-9.517,1.6;1.992,1.736,2.96;0,0,0;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchenette;kitchenette;lit,lights,1,0.06;-15.59,-12.452,1.195;1.97,.64,2.15;0,0,180;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-12.995,-9.592,.65;1.438,1.928,1.06;0,0,0;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-14.315,-12.475,1.22;.554,.594,2.2;0,0,180;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab desk;desk;lit,lights,2,0.06;-13.305,-12.322,.74;1.4,.9,1.24;0,0,180;mesh;none;@cloth/dark/lamp/screen/timber;;1,1,0,0;1
+hab balcony;balcony;;-11.384,-10.7,1.155;4.146,1.781,3.85;0,0,90;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;-16.7,-11.32,1.338;1.35,.19,2.475;0,0,270;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 2W3;door,home,s,1.05,2W3,-16.700,-11.245,1.303;-16.7,-11.245,1.303;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-14.133,-10.7,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-14.133,-10.7,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab bath R;bathroom;lit,lights,1,0.06;-15.613,-16.233,1.6;1.992,1.736,2.96;0,0,0;mesh;mesh;@glass/lamp/mirror/plaster/steel/tile/timber/white;;1,1,0,0;1
+hab kitchenette;kitchenette;lit,lights,1,0.06;-15.61,-13.298,1.195;1.97,.64,2.15;0,0,0;mesh;hull;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab bed;bed;lit,lights,2,0.06;-12.995,-16.158,.65;1.438,1.928,1.06;0,0,180;mesh;hull;@cloth/dark/lamp/linen/timber;;1,1,0,0;1
+hab wardrobe;wardrobe;;-14.315,-13.275,1.22;.554,.594,2.2;0,0,0;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab desk;desk;lit,lights,2,0.06;-13.305,-13.428,.74;1.4,.9,1.24;0,0,0;mesh;none;@cloth/dark/lamp/screen/timber;;1,1,0,0;1
+hab balcony;balcony;;-11.384,-15.05,1.155;4.146,1.781,3.85;0,0,90;mesh;mesh;@cloth/glass/leaf/plaster/soil/steel/timber;;1,1,0,0;1
+hab frame;door frame;;-16.7,-14.58,1.338;1.35,.19,2.475;0,0,270;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;front door 2W4;door,home,s,1.05,2W4,-16.700,-14.505,1.303;-16.7,-14.505,1.303;1.08,.05,2.39;0,0,270;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-14.133,-15.05,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.93,.82,0.9,7,0.6;-14.133,-15.05,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;3.575,17.175,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;3.575,8.175,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;3.575,-.825,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;3.575,-9.825,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;3.575,-17.825,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-17.575,12.175,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-17.575,-2.825,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-17.575,-13.825,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-14.375,22.875,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-9.375,22.875,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.175,22.875,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-8.375,-19.625,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.175,-18.825,3.03;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,9,0.6;3.575,13.175,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,9,0.6;3.575,.175,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,9,0.6;3.575,-12.825,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,9,0.6;-17.475,-8.825,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,9,0.6;-12.375,22.775,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,9,0.6;-3.375,20.975,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,9,0.6;-9.375,-19.425,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS apc;apc;apc,hab-l2,8,1.4,16,3;2.697,18.425,1.6;.44,.14,.64;0,0,90;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.4,12,0.6;3.525,6.175,2.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.4,12,0.6;3.525,-9.825,2.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.4,12,0.6;-17.475,-6.825,2.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

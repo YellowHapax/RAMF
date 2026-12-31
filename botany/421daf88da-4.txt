@@ -1,0 +1,18 @@
+HS pipe elbow up;pipe elbow;;4.1,9.793,.757;.397,.284,.397;0,0,90;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;feed;;4.1,9.226,.7;.168,.168,.737;90,0,0;cyl;none;@pipe;;.264,.368,0,0;1
+HS butterfly valve;valve;;4.1,8.8,.76;.15,.284,.404;0,0,90;mesh;none;@brass/dark/pipe;;1,1,0,0;1
+HS valve handle;valve handle;valve,pool;4.1,8.945,.98;.35,.06,.035;0,0,90;mesh;none;@dark/valve;;1,1,0,0;1
+prim;feed;;4.1,8.124,.7;.168,.168,1.237;90,0,0;cyl;none;@pipe;;.264,.619,0,0;1
+HS pipe elbow flat;pipe elbow;;4.043,7.306,.7;.397,.397,.284;0,0,0;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;feed;;3.222,7.25,.7;.168,.168,1.245;0,90,0;cyl;none;@pipe;;.264,.623,0,0;1
+prim;pipe bracket;;4.535,9.85,3.175;.71,.06,.05;0,0,0;box;none;@steel;;.355,.03,0,0;1
+HS pipe joint;pipe joint;;4.1,9.85,4.15;.11,.284,.284;0,90,0;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;pipe bracket;;4.535,9.85,6.175;.71,.06,.05;0,0,0;box;none;@steel;;.355,.03,0,0;1
+HS pipe joint;pipe joint;;4.1,9.85,7.15;.11,.284,.284;0,90,0;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;pipe foot;;4.1,9.25,.385;.08,.08,.47;0,0,0;box;hull;@steel;;.04,.235,0,0;1
+prim;pipe foot;;4.1,7.9,.385;.08,.08,.47;0,0,0;box;hull;@steel;;.04,.235,0,0;1
+HS apc;apc;apc,bot-well,8,1.0,8,1.2;-.5,-9.928,1.65;.44,.14,.64;0,0,180;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1
+HS exit light;exit light habitation;lit,exit,1,.10,escape,2,.45;-4.968,-4.65,2.9;.852,.173,.22;0,0,90;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+HS exit light;exit light stair;lit,exit,1,.10,escape,2,.45;2.5,-7.402,2.9;.852,.173,.22;0,0,180;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,16,0.6;-2.1,-7,3.15;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,14,0.6;3.7,2,3.15;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

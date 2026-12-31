@@ -1,0 +1,30 @@
+prim;rail north;;-11.7,21.925,1.163;9.75,.06,.045;0,0,0;box;none;@steel;;4.875,.03,0,0;1
+prim;rail south;;-7.525,-17.275,.62;6.3,.024,1.04;0,0,0;box;hull;@glass;;6.3,1.04,0,0;1
+prim;rail south;;-7.525,-17.275,1.163;6.3,.06,.045;0,0,0;box;none;@steel;;3.15,.03,0,0;1
+prim;rail west;;-16.575,11.1,.62;.024,21.65,1.04;0,0,0;box;hull;@glass;;21.65,1.04,0,0;1
+prim;rail west;;-16.575,11.1,1.163;.06,21.65,.045;0,0,0;box;none;@steel;;.03,10.825,0,0;1
+prim;wall corridor west over;;-16.7,-8.525,2.767;.15,17.2,.385;0,0,0;box;hull;@plaster;;4.3,.096,0,0;1
+prim;wall corridor west;;-16.7,-.935,1.338;.15,2.02,2.475;0,0,0;box;hull;@plaster;;.505,.619,0,0;1
+prim;wall corridor west;;-16.7,-4.175,1.338;.15,2.06,2.475;0,0,0;box;hull;@plaster;;.515,.619,0,0;1
+prim;wall corridor west;;-16.7,-8.525,1.338;.15,4.24,2.475;0,0,0;box;hull;@plaster;;1.06,.619,0,0;1
+prim;wall corridor west;;-16.7,-12.875,1.338;.15,2.06,2.475;0,0,0;box;hull;@plaster;;.515,.619,0,0;1
+prim;wall corridor west;;-16.7,-16.115,1.338;.15,2.02,2.475;0,0,0;box;hull;@plaster;;.505,.619,0,0;1
+prim;wall between studios;;-14.475,.175,1.53;4.6,.2,2.86;0,0,0;box;hull;@plaster;;1.15,.715,0,0;1
+prim;wall between studios;;-14.4,-4.175,1.53;4.45,.2,2.86;0,0,0;box;hull;@plaster;;1.112,.715,0,0;1
+prim;wall between studios;;-14.4,-8.525,1.53;4.45,.2,2.86;0,0,0;box;hull;@plaster;;1.112,.715,0,0;1
+prim;wall between studios;;-14.4,-12.875,1.53;4.45,.2,2.86;0,0,0;box;hull;@plaster;;1.112,.715,0,0;1
+prim;wall between studios;;-14.475,-17.225,1.53;4.6,.2,2.86;0,0,0;box;hull;@plaster;;1.15,.715,0,0;1
+prim;hanger rod;;-12.005,-4.175,1.43;.1,.1,3.06;0,0,0;box;hull;@steel;;.05,1.53,0,0;1
+prim;hanger rod;;-12.005,-8.525,1.43;.1,.1,3.06;0,0,0;box;hull;@steel;;.05,1.53,0,0;1
+prim;hanger rod;;-12.005,-12.875,1.43;.1,.1,3.06;0,0,0;box;hull;@steel;;.05,1.53,0,0;1
+prim;shutter box nw;;-17.625,.365,2.828;1.7,.3,.257;0,0,0;box;none;@steel;;.85,.15,0,0;1
+prim;fire shutter nw;door,shutter,u,2.60,shutter-nw,-17.625,0.365,1.400;-17.625,.365,1.4;1.7,.06,2.6;0,0,0;box;hull;@red;;1.7,2.6,0,0;1
+prim;shutter box sw;;-13.145,-19.527,2.83;.3,4.395,.26;0,0,0;box;none;@steel;;.15,2.198,0,0;1
+prim;fire shutter sw;door,shutter,u,2.60,shutter-sw,-13.145,-19.527,1.400;-13.145,-19.527,1.4;.06,4.395,2.6;0,0,0;box;hull;@red;;4.395,2.6,0,0;1
+prim;wall west n;;-18.575,9.425,1.43;.2,29,3.06;0,0,0;box;hull;@plaster;;7.25,.765,0,0;1
+prim;wall west s;;-18.575,-14,1.43;.2,15.45,3.06;0,0,0;box;hull;@plaster;;3.863,.765,0,0;1
+prim;wall west over;;-18.575,-5.675,2.767;.2,1.2,.385;0,0,0;box;hull;@plaster;;.3,.096,0,0;1
+prim;staff sill;;-18.575,-5.675,0;.2,1.2,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.3,.05,0,0;1
+hab frame;staff door frame;;-18.55,-5.6,1.338;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;staff door;door,staff,s,1.05,web-hab,-18.550,-5.675,1.303;-18.55,-5.675,1.303;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+prim;shutter box n;;-4.445,22.905,2.83;.3,2.04,.26;0,0,0;box;none;@steel;;.15,1.02,0,0;1

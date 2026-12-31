@@ -1,0 +1,43 @@
+finish;batten;1,.96,.86,1;;1
+finish;blue;.16,.36,.62,1;;1
+finish;cable;.09,.09,.1,1;;1
+finish;conc;.88,.88,.86,1;maintenance wall;.25
+finish;dark;.2,.21,.23,1;;1
+finish;duct;.66,.69,.71,1;steel;.5
+finish;green;.2,.44,.26,1;;1
+finish;hid;1,1,1,0;;1
+finish;lid;.82,.82,.81,1;maintenance floor;.25
+finish;pave;.74,.74,.73,1;maintenance floor;.25
+finish;red;.8,.16,.12,1;;1
+finish;redlens;1,.14,.08,1;;1
+finish;sign;1,1,.99,1;maintenance signs;0
+finish;steel;.42,.44,.46,1;steel;.5
+align;Sim centre;-30.4,-38,-15.14
+prim;Maint 09 west;;0,0,0;2.8,40,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.391;1
+prim;floor;;1.625,2.284,0;.45,2.362,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,-.038;1
+prim;floor;;-1.625,-17.4,0;.45,2.362,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,-.022;1
+prim;roof;;.3,0,4.7;3.4,40,.2;0,0,0;box;hull;@lid;;p,.125,.125,-.055,-.391;1
+prim;wall;;1.3,11.634,2.35;.2,16.732,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.127,.062;1
+prim;wall;;-1.3,1.792,2.35;.2,36.416,4.5;0,0,0;box;hull;@conc;;p,.125,.125,.119,.062;1
+prim;wall;;1.3,-9.35,2.35;.2,21.3,4.5;0,0,0;box;hull;@conc;;p,.125,.125,.198,.062;1
+prim;wall;;-1.3,-19.192,2.35;.2,1.616,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.206,.062;1
+prim;wall;;1.9,2.284,1.3;.2,2.362,2.4;0,0,0;box;hull;@conc;;p,.125,.125,.242,-.2;1
+prim;wall;;1.6,3.367,1.3;.4,.197,2.4;0,0,0;box;hull;@conc;;p,.125,.125,-.45,-.2;1
+prim;wall;;1.6,1.202,1.3;.4,.197,2.4;0,0,0;box;hull;@conc;;p,.125,.125,-.45,-.2;1
+prim;wall;;-1.9,-17.4,1.3;.2,2.362,2.4;0,0,0;box;hull;@conc;;p,.125,.125,.258,-.2;1
+prim;wall;;-1.6,-16.317,1.3;.4,.197,2.4;0,0,0;box;hull;@conc;;p,.125,.125,.35,-.2;1
+prim;wall;;-1.6,-18.482,1.3;.4,.197,2.4;0,0,0;box;hull;@conc;;p,.125,.125,.35,-.2;1
+prim;wall;;1.3,2.284,3.45;.2,1.968,2.3;0,0,0;box;hull;@conc;;p,.125,.125,.258,.337;1
+prim;wall;;-1.3,-17.4,3.45;.2,1.968,2.3;0,0,0;box;hull;@conc;;p,.125,.125,.258,.337;1
+prim;wall;;1.6,2.284,2.4;.4,1.968,.2;0,0,0;box;hull;@conc;;p,.125,.125,.242,.075;1
+prim;wall;;-1.6,-17.4,2.4;.4,1.968,.2;0,0,0;box;hull;@conc;;p,.125,.125,.258,.075;1
+maint rib;rib;;0,16.063,2.35;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+prim;upper hanger;;0,16.063,3.82;1.96,.05,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;red light;lit,escape,-1,.30;.93,16.063,2.85;.18,.18,.12;0,90,0;cyl;none;@redlens;;1,1,0,0;1
+maint lamp;lamp;lit,lights,0,.12;-1.123,18.032,2.85;1.24,.155,.12;0,0,90;mesh;none;@batten/steel;;1,1,0,0;1
+maint rib;rib;;0,12.126,2.35;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+maint rib;rib;;0,8.189,2.35;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+prim;upper hanger;;0,8.189,3.82;1.96,.05,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;red light;lit,escape,-1,.30;-.93,8.189,2.85;.18,.18,.12;0,90,0;cyl;none;@redlens;;1,1,0,0;1
+maint lamp;lamp;lit,lights,0,.12;-1.123,10.158,2.85;1.24,.155,.12;0,0,90;mesh;none;@batten/steel;;1,1,0,0;1
+maint rib;rib;;0,4.253,2.35;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1

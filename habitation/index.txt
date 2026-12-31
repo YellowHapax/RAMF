@@ -1,0 +1,9 @@
+Habitation 0 ground;741fdff33f;9;242
+Habitation 1 level;4171020c2e;9;229
+Habitation 2 level;de38eee6e0;10;247
+Habitation 3 level;dfaaaf559e;10;250
+Habitation 4 level;579e8b5465;10;247
+Habitation 5 roof;4c3c7f8dcc;2;51
+Habitation 6 garden;2da7f8c0c8;1;18
+Habitation car A;c4b73603cc;1;9
+Habitation car B;6136a4f200;1;9

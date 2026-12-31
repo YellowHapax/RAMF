@@ -1,0 +1,23 @@
+prim;cable tray;;8.52,-13.35,6.17;28.72,.05,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;cable tray;;8.52,-13.95,6.17;28.72,.05,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;power cable A;;8.52,-13.49,6.16;.075,.075,28.72;0,90,0;cyl;none;@cable;;.118,14.36,0,0;1
+prim;power cable B;;8.52,-13.65,6.16;.075,.075,28.72;0,90,0;cyl;none;@cable;;.118,14.36,0,0;1
+prim;power cable C;;8.52,-13.81,6.16;.055,.055,28.72;0,90,0;cyl;none;@cable;;.086,14.36,0,0;1
+prim;data conduit;;8.52,-14.11,6.155;.06,.06,28.72;0,90,0;cyl;none;@blue;;.094,14.36,0,0;1
+prim;fire main;;8.52,-14.37,6.2;.16,.16,28.72;0,90,0;cyl;none;@red;;.251,14.36,0,0;1
+prim;compressed air;;8.52,-14.54,6.15;.06,.06,28.72;0,90,0;cyl;none;@duct;;.094,14.36,0,0;1
+prim;water main;;8.52,-14.68,6.17;.1,.1,28.72;0,90,0;cyl;none;@green;;.157,14.36,0,0;1
+prim;return air;;8.52,-13.65,6.51;28.72,.6,.3;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;supply air;;8.52,-14.95,6.485;28.72,.45,.25;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;cable tray;;-6.24,8.95,6.174;.05,43.8,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;cable tray;;-6.84,8.95,6.174;.05,43.8,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;power cable A;;-6.38,8.95,6.164;.075,.075,43.8;90,0,0;cyl;none;@cable;;.118,21.9,0,0;1
+prim;power cable B;;-6.54,8.95,6.164;.075,.075,43.8;90,0,0;cyl;none;@cable;;.118,21.9,0,0;1
+prim;power cable C;;-6.7,8.95,6.164;.055,.055,43.8;90,0,0;cyl;none;@cable;;.086,21.9,0,0;1
+prim;data conduit;;-7,8.95,6.159;.06,.06,43.8;90,0,0;cyl;none;@blue;;.094,21.9,0,0;1
+prim;fire main;;-7.26,8.95,6.204;.16,.16,43.8;90,0,0;cyl;none;@red;;.251,21.9,0,0;1
+prim;compressed air;;-7.43,8.95,6.154;.06,.06,43.8;90,0,0;cyl;none;@duct;;.094,21.9,0,0;1
+prim;water main;;-7.57,8.95,6.174;.1,.1,43.8;90,0,0;cyl;none;@green;;.157,21.9,0,0;1
+prim;return air;;-6.54,8.95,6.514;.6,43.8,.3;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;supply air;;-7.84,8.95,6.489;.45,43.8,.25;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+maint bend out;bend out;;-6.953,-14.062,6.39;2.225,2.225,.54;0,0,0;mesh;none;@blue/cable/hid/duct/green/red/steel/hid;;1,1,0,0;1

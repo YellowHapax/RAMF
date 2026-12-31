@@ -1,0 +1,39 @@
+finish;conc;.88,.88,.86,1;maintenance wall;.25
+finish;hid;1,1,1,0;;1
+finish;pave;.74,.74,.73,1;maintenance floor;.25
+finish;steel;.42,.44,.46,1;steel;.5
+finish;tread;.66,.66,.65,1;maintenance floor;.25
+align;Sim centre;0,64,4.76
+prim;Maint 22 lift core stair;;0,0,0;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;5.04,0,-17.41;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;0,0,-19.9;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;0,0,-14.92;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;5.04,0,-12.44;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;0,0,-9.95;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;5.04,0,-7.46;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;0,0,-4.97;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;5.04,0,-2.48;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;5.04,0,2.49;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;0,0,4.98;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;5.04,0,7.22;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;0,0,9.46;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;5.04,0,11.7;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;floor;;0,0,13.94;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.47;1
+prim;wall;;2.52,1.6,-.63;6.84,.2,38.74;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.292;1
+prim;wall;;3.245,-1.6,-.63;5.39,.2,38.74;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.292;1
+prim;wall;;5.84,0,-.63;.2,3,38.74;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.292;1
+prim;wall;;-.8,1.05,-.63;.2,.9,38.74;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.292;1
+prim;wall;;-.8,-1.15,-.63;.2,1.1,38.74;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.292;1
+prim;wall;;-.625,-1.6,-.63;.15,.2,38.74;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.292;1
+prim;wall;;0,-1.6,-1.68;1.1,.2,31.44;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.03;1
+prim;wall;;-.8,0,-7.46;.2,1.2,25.08;0,0,0;box;hull;@conc;;p,.125,.125,-.25,-.415;1
+prim;wall;;-.8,0,13.11;.2,1.2,11.26;0,0,0;box;hull;@conc;;p,.125,.125,-.25,-.273;1
+prim;wall;;0,-1.6,-19.9;1.1,.2,.2;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.475;1
+prim;wall;;0,-1.6,17.59;1.1,.2,2.3;0,0,0;box;hull;@conc;;p,.125,.125,-.25,-.152;1
+maint flight;stairs;;2.52,-.9,-18.103;3.664,1.2,3.395;0,0,0;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;2.52,.9,-15.615;3.664,1.2,3.395;0,0,180;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;2.52,-.9,-13.127;3.664,1.2,3.395;0,0,0;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;2.52,.9,-10.639;3.664,1.2,3.395;0,0,180;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;2.52,-.9,-8.151;3.664,1.2,3.395;0,0,0;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;2.52,.9,-5.663;3.664,1.2,3.395;0,0,180;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;2.52,-.9,-3.175;3.664,1.2,3.395;0,0,0;mesh;mesh;@steel/tread;;1,1,0,0;1

@@ -1,0 +1,29 @@
+hab grand stair;grand stair;;-8.45,8.206,2.511;2.1,6.812,4.822;0,0,0;mesh;mesh;@glass/steel/timber;;1,1,0,0;1
+hab washers;washers;;-19.1,19.604,.575;2.08,.672,.95;0,0,0;mesh;hull;@dark/glass/screen/steel/white;;1,1,0,0;1
+hab washers;washers;;-17,19.604,.575;2.08,.672,.95;0,0,0;mesh;hull;@dark/glass/screen/steel/white;;1,1,0,0;1
+hab washers;washers;;-14.9,19.604,.575;2.08,.672,.95;0,0,0;mesh;hull;@dark/glass/screen/steel/white;;1,1,0,0;1
+hab counter;folding table;;-15.9,15.52,.74;3.28,.8,1.28;0,0,0;mesh;hull;@dark/steel/stone/timber/white;;1,1,0,0;1
+hab seat;bench;;-15.5,12.93,.59;2.2,.7,.98;0,0,180;mesh;none;@cloth/timber;;1,1,0,0;1
+hab sofa;sofa;;-19.3,11.97,.53;1.8,.88,.86;0,0,0;mesh;none;@cloth/linen/timber;;1,1,0,0;1
+hab sofa;sofa;;-16.1,11.97,.53;1.8,.88,.86;0,0,0;mesh;none;@cloth/linen/timber;;1,1,0,0;1
+hab sofa;sofa;;-17.9,5.53,.53;1.8,.88,.86;0,0,180;mesh;none;@cloth/linen/timber;;1,1,0,0;1
+hab sofa;sofa;;-14.9,5.53,.53;1.8,.88,.86;0,0,180;mesh;none;@cloth/linen/timber;;1,1,0,0;1
+hab table;table;;-17.5,8.6,.55;.8,1.84,.9;0,0,90;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;-14.5,8.6,.55;.8,1.84,.9;0,0,90;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab stalls;stalls;;-18.6,-.72,1.125;3.04,1.4,2.05;0,0,180;mesh;mesh;@steel/timber/white;;1,1,0,0;1
+hab stalls;stalls;;-15.55,-.72,1.125;3.04,1.4,2.05;0,0,180;mesh;mesh;@steel/timber/white;;1,1,0,0;1
+hab basins;basins;;-17.1,4.64,1.4;2.44,.54,1.5;0,0,0;mesh;none;@lamp/mirror/steel/stone/timber/white;;1,1,0,0;1
+hab sofa;sofa;;-19.1,-14.97,.53;1.8,.88,.86;0,0,180;mesh;none;@cloth/linen/timber;;1,1,0,0;1
+hab sofa;sofa;;-14.9,-14.97,.53;1.8,.88,.86;0,0,180;mesh;none;@cloth/linen/timber;;1,1,0,0;1
+hab pool;games table;;-16.3,-12.5,.526;2.7,1.5,.852;0,0,0;mesh;hull;@dark/leafcloth/timber;;1,1,0,0;1
+hab shelves;shop shelves;;-19.1,-22.08,1.15;1.8,.4,2.1;0,0,180;mesh;hull;@cloth/linen/red/timber/white;;1,1,0,0;1
+hab shelves;shop shelves;;-17.2,-22.08,1.15;1.8,.4,2.1;0,0,180;mesh;hull;@cloth/linen/red/timber/white;;1,1,0,0;1
+hab shelves;shop shelves;;-15.3,-22.08,1.15;1.8,.4,2.1;0,0,180;mesh;hull;@cloth/linen/red/timber/white;;1,1,0,0;1
+hab counter;shop counter;;-17.9,-20.12,.74;3.28,.8,1.28;0,0,180;mesh;hull;@dark/steel/stone/timber/white;;1,1,0,0;1
+hab study;reading table;;5.9,17.275,.685;1.9,1.15,1.17;0,0,0;mesh;none;@brass/cloth/dark/lamp/timber;;1,1,0,0;1
+hab study;reading table;;5.9,15.275,.685;1.9,1.15,1.17;0,0,0;mesh;none;@brass/cloth/dark/lamp/timber;;1,1,0,0;1
+hab study;reading table;;8.7,17.275,.685;1.9,1.15,1.17;0,0,0;mesh;none;@brass/cloth/dark/lamp/timber;;1,1,0,0;1
+hab study;reading table;;8.7,15.275,.685;1.9,1.15,1.17;0,0,0;mesh;none;@brass/cloth/dark/lamp/timber;;1,1,0,0;1
+hab shelves;bookshelf;;4.5,20.21,1.15;1.8,.4,2.1;0,0,0;mesh;none;@cloth/linen/red/timber/white;;1,1,0,0;1
+hab shelves;bookshelf;;6.9,20.21,1.15;1.8,.4,2.1;0,0,0;mesh;none;@cloth/linen/red/timber/white;;1,1,0,0;1
+hab mail;post boxes;;4.9,13.653,1.3;3.08,.314,1.58;0,0,0;mesh;none;@brass/dark/timber;;1,1,0,0;1

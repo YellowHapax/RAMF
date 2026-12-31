@@ -1,0 +1,14 @@
+prim;supply air;;2.35,-21.45,3.965;1.7,.45,.25;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;cable tray;;.9,.862,3.654;.05,46.575,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;cable tray;;.9,-23.613,3.654;.05,1.075,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;cable tray;;.3,0,3.654;.05,48.3,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;power cable A;;.76,0,3.644;.075,.075,48.3;90,0,0;cyl;none;@cable;;.118,24.15,0,0;1
+prim;power cable B;;.6,0,3.644;.075,.075,48.3;90,0,0;cyl;none;@cable;;.118,24.15,0,0;1
+prim;power cable C;;.44,0,3.644;.055,.055,48.3;90,0,0;cyl;none;@cable;;.086,24.15,0,0;1
+prim;data conduit;;.14,0,3.639;.06,.06,48.3;90,0,0;cyl;none;@blue;;.094,24.15,0,0;1
+prim;fire main;;-.12,0,3.684;.16,.16,48.3;90,0,0;cyl;none;@red;;.251,24.15,0,0;1
+prim;compressed air;;-.29,0,3.634;.06,.06,48.3;90,0,0;cyl;none;@duct;;.094,24.15,0,0;1
+prim;water main;;-.43,0,3.654;.1,.1,48.3;90,0,0;cyl;none;@green;;.157,24.15,0,0;1
+prim;return air;;.6,0,3.994;.6,48.3,.3;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;supply air;;-.7,0,3.969;.45,48.3,.25;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+maint tee near turned;tee near turned;;.302,-22.15,3.915;2.395,1.85,1.001;0,0,180;mesh;none;@blue/cable/duct/green/red/steel;;1,1,0,0;1

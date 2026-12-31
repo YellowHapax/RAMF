@@ -1,0 +1,29 @@
+hab counter;post counter;;8.32,11.4,.74;3.28,.8,1.28;0,0,270;mesh;hull;@dark/steel/stone/timber/white;;1,1,0,0;1
+hab table;table;;5.3,6.7,.55;.8,1.84,.9;0,0,90;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;5.3,4.1,.55;.8,1.84,.9;0,0,90;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;8.5,6.7,.55;.8,1.84,.9;0,0,90;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;8.5,4.1,.55;.8,1.84,.9;0,0,90;mesh;none;@cloth/dark/timber;;1,1,0,0;1
+hab counter;kitchen counter;;5.8,1.28,.74;3.28,.8,1.28;0,0,180;mesh;hull;@dark/steel/stone/timber/white;;1,1,0,0;1
+hab kitchen R;kitchen;lit,lights,1,0.06;5.86,-.477,1.175;3.28,.665,2.15;0,0,180;mesh;none;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab stalls;stalls;;5.3,-4.71,1.125;3.04,1.4,2.05;0,0,180;mesh;mesh;@steel/timber/white;;1,1,0,0;1
+hab stalls;stalls;;8.35,-4.71,1.125;3.04,1.4,2.05;0,0,180;mesh;mesh;@steel/timber/white;;1,1,0,0;1
+hab basins;basins;;6.5,-1.26,1.4;2.44,.54,1.5;0,0,0;mesh;none;@lamp/mirror/steel/stone/timber/white;;1,1,0,0;1
+hab treadmill;treadmill;;4.1,-8.7,.91;.84,1.9,1.62;0,0,0;mesh;hull;@cloth/dark/screen/steel;;1,1,0,0;1
+hab treadmill;treadmill;;5.7,-8.7,.91;.84,1.9,1.62;0,0,0;mesh;hull;@cloth/dark/screen/steel;;1,1,0,0;1
+hab treadmill;treadmill;;7.3,-8.7,.91;.84,1.9,1.62;0,0,0;mesh;hull;@cloth/dark/screen/steel;;1,1,0,0;1
+hab treadmill;treadmill;;8.9,-8.7,.91;.84,1.9,1.62;0,0,0;mesh;hull;@cloth/dark/screen/steel;;1,1,0,0;1
+hab weights;weights;;11.055,-11.7,.598;1.5,.45,.995;0,0,270;mesh;none;@cloth/dark/steel;;1,1,0,0;1
+hab weights;weights;;11.055,-13.7,.598;1.5,.45,.995;0,0,270;mesh;none;@cloth/dark/steel;;1,1,0,0;1
+hab seat;bench;;6.5,-15.35,.59;2.2,.7,.98;0,0,180;mesh;none;@cloth/timber;;1,1,0,0;1
+hab seat;window seat;;-17.3,24.93,.59;2.2,.7,.98;0,0,0;mesh;none;@cloth/timber;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-16.1,16.3,3.65;.704,.704,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.9,9,0.6;-16.1,16.3,3.3;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-16.1,8.8,3.65;.704,.704,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.9,9,0.6;-16.1,8.8,3.3;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-16.1,2,3.65;.704,.704,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.9,9,0.6;-16.1,2,3.3;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-16.1,-4.1,3.65;.704,.704,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.9,9,0.6;-16.1,-4.1,3.3;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-16.1,-12.7,3.65;.704,.704,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.9,9,0.6;-16.1,-12.7,3.3;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-17.5,-17,3.65;.704,.704,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1

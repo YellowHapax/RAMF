@@ -1,0 +1,22 @@
+Maint 01 centre;33e1f776f4;3;63
+Maint 02 north;db4b681ace;7;196
+Maint 03 northeast;9ebdb2dbcd;6;166
+Maint 04 Habitation;f869b76d37;6;176
+Maint 05 southeast;9c88b9401a;6;174
+Maint 06 Hub;41d2d45972;6;159
+Maint 07 Cargo;eac307a5f5;7;204
+Maint 08 northwest;4d6e0ff858;5;135
+Maint 09 west;55fb0d4a84;3;62
+Maint 10 southwest;1c9b088fc1;3;86
+Maint 11 Botany rung;c621fbddfe;4;121
+Maint 12 Engineering;d4799391a8;9;246
+Maint 13 Robotics;26a7868d64;6;182
+Maint 14 Science;d4cdaa8b5e;6;154
+Maint 15 Botany;c52155935c;6;173
+Maint 16 Park;6d8f0a4269;8;235
+Maint 17 Admin;3186ca8e77;7;221
+Maint 18 Atmos;12537b7e7b;7;189
+Maint 19 Security;1cc1464577;9;255
+Maint 20 massif north;17d8387c71;5;127
+Maint 21 massif south;dd7e09ea87;5;148
+Maint 22 lift core stair;2650fb570f;2;48

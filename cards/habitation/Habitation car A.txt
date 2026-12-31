@@ -1,0 +1,19 @@
+# Habitation car A, v0.6, for room_builder v0.9 or later
+finish;brass;1,.95,.85,1;brass;1
+finish;edge;.8,.79,.75,1;;1
+finish;glass;.62,.8,.84,.28;;1
+finish;hid;1,1,1,0;;1
+finish;lamp;1,.94,.82,1;;1
+finish;plaster;.97,.96,.93,1;plaster;.25
+finish;steel;.42,.44,.46,1;steel;.5
+finish;ter;1,1,1,1;terrazzo;.25
+align;Habitation ground;1.275,22.49,.05
+prim;Habitation car A;car,habA,0,3.8,6.9,10.08,13.14;0,0,0;2.15,1.04,.1;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.538,.26,0,0;1
+prim;car roof;;0,0,2.41;2.15,1.04,.08;0,0,0;box;hull;@steel;;1.075,.52,0,0;1
+prim;car back;;-1.06,0,1.21;.03,1.04,2.32;0,0,0;box;hull;@glass;;1.04,2.32,0,0;1
+prim;car side;;.015,.505,1.21;2.12,.03,2.32;0,0,0;box;hull;@glass;;2.12,2.32,0,0;1
+prim;car side;;.015,-.505,1.21;2.12,.03,2.32;0,0,0;box;hull;@glass;;2.12,2.32,0,0;1
+prim;car lamp;lit,lights,-1,.05;0,0,2.353;1.35,.5,.025;0,0,0;box;none;@lamp;;1.35,.5,0,0;1
+prim;car light;light,lights,1,.95,.86,.7,4,.6;-.025,0,2.25;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;car panel;;.75,.48,1.3;.25,.02,.4;0,0,0;box;none;@brass;;.25,.4,0,0;1
+prim;car rail;;-.225,.46,.99;1.6,.04,.04;0,0,0;box;none;@steel;;.8,.02,0,0;1

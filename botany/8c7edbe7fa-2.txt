@@ -1,0 +1,25 @@
+HS door leaf;door goods;door,heavy,s,1.50,goods,10.900,-2.250,1.625;10.9,-2.25,1.625;1.5,.062,2.98;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door goods;door,heavy,s,1.50,goods,10.900,-3.750,1.625;10.9,-3.75,1.625;1.5,.062,2.98;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+bot rack;grow rack;lit,equip,0,.08;-8.28,8.25,1.415;3.04,1.1,2.58;0,0,0;mesh;hull;@grow/peat/pipe/steel/tray;;1,1,0,0;1
+bot lettuce;crop lettuce;crop,lettuce,-8.300,8.250,0.765;-8.3,8.25,.765;2.8,.86,.34;0,0,0;mesh;none;@crop;;1,1,0,0;1
+bot redlet;crop redlet;crop,redlet,-8.300,8.250,1.515;-8.3,8.25,1.515;2.8,.86,.34;0,0,0;mesh;none;@crop;;1,1,0,0;1
+bot basil;crop basil;crop,basil,-8.300,8.250,2.265;-8.3,8.25,2.265;2.8,.86,.34;0,0,0;mesh;none;@crop;;1,1,0,0;1
+bot rack;grow rack;lit,equip,0,.08;-3.72,8.25,1.415;3.04,1.1,2.58;0,0,180;mesh;hull;@grow/peat/pipe/steel/tray;;1,1,0,0;1
+bot basil;crop basil;crop,basil,-3.700,8.250,0.765;-3.7,8.25,.765;2.8,.86,.34;0,0,180;mesh;none;@crop;;1,1,0,0;1
+bot strawb;crop strawb;crop,strawb,-3.700,8.250,1.515;-3.7,8.25,1.515;2.8,.86,.34;0,0,180;mesh;none;@crop;;1,1,0,0;1
+bot chard;crop chard;crop,chard,-3.700,8.250,2.305;-3.7,8.25,2.305;2.8,.86,.42;0,0,180;mesh;none;@crop;;1,1,0,0;1
+prim;lateral;;-6,8.25,2.73;.06,.06,1.56;0,90,0;cyl;none;@pipe;;.094,.78,0,0;1
+prim;light prim;light,equip,1,.76,.93,0.55,5,0.8;-6,8.25,1.625;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+bot rack;grow rack;lit,equip,0,.08;-8.28,5.9,1.415;3.04,1.1,2.58;0,0,0;mesh;hull;@grow/peat/pipe/steel/tray;;1,1,0,0;1
+bot redlet;crop redlet;crop,redlet,-8.300,5.900,0.765;-8.3,5.9,.765;2.8,.86,.34;0,0,0;mesh;none;@crop;;1,1,0,0;1
+bot redlet;crop redlet;crop,redlet,-8.300,5.900,1.515;-8.3,5.9,1.515;2.8,.86,.34;0,0,0;mesh;none;@crop;;1,1,0,0;1
+bot redlet;crop redlet;crop,redlet,-8.300,5.900,2.265;-8.3,5.9,2.265;2.8,.86,.34;0,0,0;mesh;none;@crop;;1,1,0,0;1
+bot rack;grow rack;lit,equip,0,.08;-3.72,5.9,1.415;3.04,1.1,2.58;0,0,180;mesh;hull;@grow/peat/pipe/steel/tray;;1,1,0,0;1
+bot strawb;crop strawb;crop,strawb,-3.700,5.900,0.765;-3.7,5.9,.765;2.8,.86,.34;0,0,180;mesh;none;@crop;;1,1,0,0;1
+bot strawb;crop strawb;crop,strawb,-3.700,5.900,1.515;-3.7,5.9,1.515;2.8,.86,.34;0,0,180;mesh;none;@crop;;1,1,0,0;1
+bot strawb;crop strawb;crop,strawb,-3.700,5.900,2.265;-3.7,5.9,2.265;2.8,.86,.34;0,0,180;mesh;none;@crop;;1,1,0,0;1
+prim;lateral;;-6,5.9,2.73;.06,.06,1.56;0,90,0;cyl;none;@pipe;;.094,.78,0,0;1
+prim;light prim;light,equip,1,.76,.93,0.55,5,0.8;-6,5.9,1.625;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+bot rack;grow rack;lit,equip,0,.08;-8.28,3.55,1.415;3.04,1.1,2.58;0,0,0;mesh;hull;@grow/peat/pipe/steel/tray;;1,1,0,0;1
+bot basil;crop basil;crop,basil,-8.300,3.550,0.765;-8.3,3.55,.765;2.8,.86,.34;0,0,0;mesh;none;@crop;;1,1,0,0;1
+bot basil;crop basil;crop,basil,-8.300,3.550,1.515;-8.3,3.55,1.515;2.8,.86,.34;0,0,0;mesh;none;@crop;;1,1,0,0;1

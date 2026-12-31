@@ -1,0 +1,1 @@
+Tower balcony leaf;balcony door s;door,home,w90,88,balcony,4.935,-5.877,-7.363;4.935,-5.877,-7.363;0.846,0.25,3.605;0,0,90;mesh;hull;@red/redd/iron;;1,1,0,0;1

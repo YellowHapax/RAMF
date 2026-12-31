@@ -1,0 +1,27 @@
+prim;wall corridor east over;;2.55,1.025,2.768;.15,36.3,.385;0,0,0;box;hull;@plaster;;9.075,.096,0,0;1
+prim;wall corridor east;;2.55,17.785,1.338;.15,2.78,2.475;0,0,0;box;hull;@plaster;;.695,.619,0,0;1
+prim;wall corridor east;;2.55,13.989,1.338;.15,2.411,2.475;0,0,0;box;hull;@plaster;;.603,.619,0,0;1
+prim;wall corridor east;;2.55,8.804,1.338;.15,5.56,2.475;0,0,0;box;hull;@plaster;;1.39,.619,0,0;1
+prim;wall corridor east;;2.55,3.618,1.338;.15,2.411,2.475;0,0,0;box;hull;@plaster;;.603,.619,0,0;1
+prim;wall corridor east;;2.55,-1.568,1.338;.15,5.56,2.475;0,0,0;box;hull;@plaster;;1.39,.619,0,0;1
+prim;wall corridor east;;2.55,-6.754,1.338;.15,2.411,2.475;0,0,0;box;hull;@plaster;;.603,.619,0,0;1
+prim;wall corridor east;;2.55,-11.939,1.338;.15,5.56,2.475;0,0,0;box;hull;@plaster;;1.39,.619,0,0;1
+prim;wall corridor east;;2.55,-16.522,1.338;.15,1.206,2.475;0,0,0;box;hull;@plaster;;.301,.619,0,0;1
+prim;wall between homes;;-.95,19.175,1.53;6.85,.2,2.86;0,0,0;box;hull;@plaster;;1.712,.715,0,0;1
+prim;wall between homes;;-.95,13.989,1.53;6.85,.2,2.86;0,0,0;box;hull;@plaster;;1.712,.715,0,0;1
+prim;wall between homes;;-.95,8.804,1.53;6.85,.2,2.86;0,0,0;box;hull;@plaster;;1.712,.715,0,0;1
+prim;wall between homes;;-.95,3.618,1.53;6.85,.2,2.86;0,0,0;box;hull;@plaster;;1.712,.715,0,0;1
+prim;wall between homes;;-.95,-1.568,1.53;6.85,.2,2.86;0,0,0;box;hull;@plaster;;1.712,.715,0,0;1
+prim;wall between homes;;-.95,-6.754,1.53;6.85,.2,2.86;0,0,0;box;hull;@plaster;;1.712,.715,0,0;1
+prim;wall between homes;;-.95,-11.939,1.53;6.85,.2,2.86;0,0,0;box;hull;@plaster;;1.712,.715,0,0;1
+prim;wall between homes;;-.95,-17.125,1.53;6.85,.2,2.86;0,0,0;box;hull;@plaster;;1.712,.715,0,0;1
+prim;wall stair n side;;.25,21.8,1.53;4.75,.15,2.86;0,0,0;box;hull;@plaster;;1.188,.715,0,0;1
+prim;wall stair n end;;2.55,20.5,1.53;.15,2.45,2.86;0,0,0;box;hull;@plaster;;.613,.715,0,0;1
+prim;wall stair n head;;-2.05,20.5,2.74;.15,2.45,.44;0,0,0;box;hull;@plaster;;.613,.11,0,0;1
+prim;rail stair n;;-.825,19.887,.62;.024,1.225,1.04;0,0,0;box;hull;@glass;;1.225,1.04,0,0;1
+prim;rail stair n;;-.825,19.887,1.163;.06,1.225,.045;0,0,0;box;none;@steel;;.03,.612,0,0;1
+HS door leaf;fire door n;door,fire,w270,88,stair-n,-2.055,21.093,1.305;-2.055,21.093,1.305;1.185,.062,2.39;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;fire door n;door,fire,w90,-88,stair-n,-2.055,19.907,1.305;-2.055,19.907,1.305;1.185,.062,2.39;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,8,0.7;-.375,20.5,2.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS exit light;exit light n;lit,exit,1,.10,escape,2,.45;-2.213,20.5,2.78;.852,.173,.22;0,0,270;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,16,0.6;-2.575,20.5,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

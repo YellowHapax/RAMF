@@ -1,0 +1,123 @@
+# Botany 0 glasshouse, v0.3, for room_builder v1.3
+finish;blue;.16,.36,.62,1;;1
+finish;brass;1,.95,.85,1;brass;1
+finish;crop;1,1,1,1;crops;0
+finish;dark;.2,.21,.23,1;;1
+finish;edge;.8,.79,.75,1;;1
+finish;glass;.62,.8,.84,.28;;1
+finish;grow;1,.72,.92,1;;1
+finish;hid;1,1,1,0;;1
+finish;lamp;1,.94,.82,1;;1
+finish;peat;.22,.16,.12,1;;1
+finish;pipe;.62,.66,.68,1;steel;.5
+finish;plaster;.9,.94,.88,1;plaster;.25
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;ter;1,1,1,1;terrazzo;.25
+finish;tray;.86,.88,.86,1;;1
+finish;valve;.78,.2,.12,1;;1
+finish;water;.62,.84,.92,.82;water;.5
+align;Habitation ground;16.6,4.5,-.05
+prim;Botany glasshouse;;0,0,0;10.2,20.4,.3;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.55,5.1,0,0;1
+prim;wall north;;.01,10.1,4.505;10.18,.2,8.71;0,0,0;box;hull;@plaster;;2.545,2.178,0,0;1
+prim;wall south;;.01,-10.1,4.505;10.18,.2,8.71;0,0,0;box;hull;@plaster;;2.545,2.178,0,0;1
+prim;wall east;;5,0,4.505;.2,20,8.71;0,0,0;box;hull;@plaster;;5,2.178,0,0;1
+prim;channel water 0;stream,1;-.5,6.975,.263;7,1.35,.215;0,0,0;box;none;@water;;3.5,.675,0,0;1
+prim;channel water 1;stream,1;-.5,-5.025,.263;7,1.35,.215;0,0,180;box;none;@water;;3.5,.675,0,0;1
+prim;channel water 2;stream,1;-3.325,.975,.263;10.65,1.35,.215;0,0,90;box;none;@water;;5.325,.675,0,0;1
+prim;channel water 3;stream,1;2.325,.975,.263;10.65,1.35,.215;0,0,270;box;none;@water;;5.325,.675,0,0;1
+prim;channel curb 0;;-.5,7.71,.33;7.24,.12,.36;0,0,0;box;hull;@stone;;3.62,.18,0,0;1
+prim;channel curb 1;;-.5,-5.76,.33;7.24,.12,.36;0,0,0;box;hull;@stone;;3.62,.18,0,0;1
+prim;channel curb 2;;-4.06,.975,.33;.12,13.35,.36;0,0,0;box;hull;@stone;;6.675,.18,0,0;1
+prim;channel curb 3;;3.06,.975,.33;.12,13.35,.36;0,0,0;box;hull;@stone;;6.675,.18,0,0;1
+prim;bed;;-.5,.975,.36;4.3,10.65,.42;0,0,0;box;hull;@stone;;2.15,5.325,0,0;1
+prim;bed soil;;-.5,.975,.58;4.1,10.45,.06;0,0,0;box;none;@peat;;4.1,10.45,0,0;1
+bot column short;growing column;;-1.852,5.4,2.763;1.004,1.02,4.305;0,0,0;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column middle;growing column;;-1.85,3.64,4.47;1.009,1.02,7.72;0,0,31;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column tall;growing column;;-1.85,1.88,5.769;1.009,1.02,10.318;0,0,62;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column short;growing column;;-1.85,.118,3.378;1.004,1.02,5.535;0,0,93;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column middle;growing column;;-1.85,-1.64,5.079;1.009,1.02,8.939;0,0,124;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column short;growing column;;-1.848,-3.401,3.07;1.004,1.02,4.92;0,0,155;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column tall;growing column;;-.5,5.4,5.567;1.009,1.02,9.913;0,0,47;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column short;growing column;;-.5,3.638,3.275;1.004,1.02,5.33;0,0,78;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column middle;growing column;;-.5,1.88,4.876;1.009,1.02,8.533;0,0,109;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column tall;growing column;;-.5,.12,6.173;1.009,1.02,11.127;0,0,140;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column short;growing column;;-.498,-1.64,2.865;1.004,1.02,4.51;0,0,171;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column middle;growing column;;-.5,-3.4,4.572;1.009,1.02,7.923;0,0,202;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column middle;growing column;;.85,5.4,3.861;1.009,1.02,6.501;0,0,94;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column tall;growing column;;.85,3.64,5.971;1.009,1.02,10.722;0,0,125;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column short;growing column;;.852,1.879,2.967;1.004,1.02,4.715;0,0,156;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column middle;growing column;;.85,.12,4.267;1.009,1.02,7.314;0,0,187;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column tall;growing column;;.85,-1.64,5.364;1.009,1.02,9.508;0,0,218;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot column tall;growing column;;.85,-3.4,5.668;1.009,1.02,10.115;0,0,249;mesh;none;@crop/pipe/steel;;1,1,0,0;1
+bot marigolds;marigolds;;-.5,4.55,.81;2.1,.6,.42;0,0,0;mesh;none;@crop/peat;;1,1,0,0;1
+bot marigolds;marigolds;;-.5,2.8,.81;2.1,.6,.42;0,0,0;mesh;none;@crop/peat;;1,1,0,0;1
+bot marigolds;marigolds;;-.5,1,.81;2.1,.6,.42;0,0,0;mesh;none;@crop/peat;;1,1,0,0;1
+bot marigolds;marigolds;;-.5,-.8,.81;2.1,.6,.42;0,0,0;mesh;none;@crop/peat;;1,1,0,0;1
+bot marigolds;marigolds;;-.5,-2.55,.81;2.1,.6,.42;0,0,0;mesh;none;@crop/peat;;1,1,0,0;1
+bot marigolds;marigolds;;-4.6,6.65,.66;2.1,.6,.42;0,0,90;mesh;none;@crop/peat;;1,1,0,0;1
+bot marigolds;marigolds;;-4.6,4.37,.66;2.1,.6,.42;0,0,90;mesh;none;@crop/peat;;1,1,0,0;1
+bot marigolds;marigolds;;-4.6,2.09,.66;2.1,.6,.42;0,0,90;mesh;none;@crop/peat;;1,1,0,0;1
+bot marigolds;marigolds;;-4.6,-.19,.66;2.1,.6,.42;0,0,90;mesh;none;@crop/peat;;1,1,0,0;1
+bot marigolds;marigolds;;-4.6,-2.47,.66;2.1,.6,.42;0,0,90;mesh;none;@crop/peat;;1,1,0,0;1
+prim;window bed;;-4.6,2.1,.31;.63,11.4,.32;0,0,0;box;hull;@stone;;.315,5.7,0,0;1
+bot orange;orange tree;;-3.2,9.25,2.125;3.89,3.369,3.95;0,0,0;mesh;mesh;@crop/peat/stone;;1,1,0,0;1
+bot orange;orange tree;;-.5,9.28,2.375;3.89,3.369,4.45;0,0,0;mesh;mesh;@crop/peat/stone;;1,1,0,0;1
+bot orange;orange tree;;2.2,9.25,2.175;3.89,3.369,4.05;0,0,0;mesh;mesh;@crop/peat/stone;;1,1,0,0;1
+bot trellis;tomato wall;;4.68,6.6,4;3.5,.42,7.7;0,0,270;mesh;mesh;@crop/peat/steel/tray;;1,1,0,0;1
+bot trellis;tomato wall;;4.68,3.08,4;3.5,.42,7.7;0,0,270;mesh;mesh;@crop/peat/steel/tray;;1,1,0,0;1
+bot trellis;tomato wall;;4.68,-.44,4;3.5,.42,7.7;0,0,270;mesh;mesh;@crop/peat/steel/tray;;1,1,0,0;1
+bot trellis;tomato wall;;4.68,-3.96,4;3.5,.42,7.7;0,0,270;mesh;mesh;@crop/peat/steel/tray;;1,1,0,0;1
+bot fish tank;tilapia tank;;-2.006,-8.4,.912;3.012,2.024,1.525;0,0,0;mesh;mesh;@blue/pipe/steel/water;;1,1,0,0;1
+prim;fish return;;-1.6,-6.7,.21;.2,1.4,.08;0,0,0;box;none;@steel;;.1,.7,0,0;1
+hab stair;growers stair;;3.075,-8.775,1.559;3.45,2.45,3.156;0,0,0;mesh;mesh;@glass/steel/steel/steel;;1,1,0,0;1
+hab stair;growers stair;;3.075,-8.775,4.545;3.45,2.45,3.156;0,0,0;mesh;mesh;@glass/steel/steel/steel;;1,1,0,0;1
+prim;stair landing;;.775,-8.775,3.057;1.15,2.45,.16;0,0,0;box;hull;@steel;;.575,1.225,0,0;1
+prim;rail landing w;;.23,-8.805,3.657;.024,2.39,1.04;0,0,0;box;hull;@glass;;2.39,1.04,0,0;1
+prim;rail landing w;;.23,-8.805,4.199;.06,2.39,.045;0,0,0;box;none;@steel;;.03,1.195,0,0;1
+prim;rail landing n;;.775,-7.58,3.657;1.15,.024,1.04;0,0,0;box;hull;@glass;;1.15,1.04,0,0;1
+prim;rail landing n;;.775,-7.58,4.199;1.15,.06,.045;0,0,0;box;none;@steel;;.575,.03,0,0;1
+hab stair;growers stair;;3.075,-8.775,7.532;3.45,2.45,3.156;0,0,0;mesh;mesh;@glass/steel/steel/steel;;1,1,0,0;1
+prim;stair landing;;.775,-8.775,6.043;1.15,2.45,.16;0,0,0;box;hull;@steel;;.575,1.225,0,0;1
+prim;rail landing w;;.23,-8.805,6.643;.024,2.39,1.04;0,0,0;box;hull;@glass;;2.39,1.04,0,0;1
+prim;rail landing w;;.23,-8.805,7.186;.06,2.39,.045;0,0,0;box;none;@steel;;.03,1.195,0,0;1
+prim;rail landing n;;.775,-7.58,6.643;1.15,.024,1.04;0,0,0;box;hull;@glass;;1.15,1.04,0,0;1
+prim;rail landing n;;.775,-7.58,7.186;1.15,.06,.045;0,0,0;box;none;@steel;;.575,.03,0,0;1
+prim;stair post;;.15,-7.5,4.505;.1,.1,8.71;0,0,0;box;hull;@steel;;.05,4.355,0,0;1
+prim;stair post;;.15,-9.95,4.505;.1,.1,8.71;0,0,0;box;hull;@steel;;.05,4.355,0,0;1
+prim;stair post;;1.35,-7.5,4.505;.1,.1,8.71;0,0,0;box;hull;@steel;;.05,4.355,0,0;1
+prim;stair post;;4.75,-7.5,4.505;.1,.1,8.71;0,0,0;box;hull;@steel;;.05,4.355,0,0;1
+prim;stair screen;;3.05,-7.5,4.515;3.3,.02,8.69;0,0,0;box;hull;@glass;;3.3,8.69,0,0;1
+prim;grow bar;lit,grow,-1,.10;-4.2,1.25,8.8;.2,13.5,.08;0,0,0;box;none;@grow;;.2,13.5,0,0;1
+prim;grow bar;lit,grow,-1,.10;3.9,1.25,8.8;.2,13.5,.08;0,0,0;box;none;@grow;;.2,13.5,0,0;1
+prim;light prim;light,grow,1,.72,.92,0.7,9,0.7;-2.7,5,5.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,grow,1,.72,.92,0.7,9,0.7;1.9,1,5.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,grow,1,.72,.92,0.7,9,0.7;-2.7,-3,5.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,grow,1,.72,.92,0.7,9,0.7;1.9,5,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,grow,1,.72,.92,0.7,9,0.7;-2.7,1,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,grow,1,.72,.92,0.7,9,0.7;1.9,-3,2.55;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.8,9,8.81;.616,.616,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,10,0.6;-3.8,9,3.35;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;3.5,-6.8,8.81;.616,.616,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,10,0.6;3.5,-6.8,3.35;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.1,-6.6,8.81;.616,.616,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,10,0.6;-3.1,-6.6,3.35;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;drop pipe;;4.1,9.85,4.908;.168,.168,7.905;0,0,0;cyl;none;@pipe;;.264,3.953,0,0;1
+HS pipe elbow up;pipe elbow;;4.1,9.793,.757;.397,.284,.397;0,0,90;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;feed;;4.1,9.226,.7;.168,.168,.737;90,0,0;cyl;none;@pipe;;.264,.368,0,0;1
+HS butterfly valve;valve;;4.1,8.8,.76;.15,.284,.404;0,0,90;mesh;none;@brass/dark/pipe;;1,1,0,0;1
+HS valve handle;valve handle;valve,pool;4.1,8.945,.98;.35,.06,.035;0,0,90;mesh;none;@dark/valve;;1,1,0,0;1
+prim;feed;;4.1,8.124,.7;.168,.168,1.237;90,0,0;cyl;none;@pipe;;.264,.619,0,0;1
+HS pipe elbow flat;pipe elbow;;4.043,7.306,.7;.397,.397,.284;0,0,0;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;feed;;3.222,7.25,.7;.168,.168,1.245;0,90,0;cyl;none;@pipe;;.264,.623,0,0;1
+prim;pipe bracket;;4.535,9.85,3.175;.71,.06,.05;0,0,0;box;none;@steel;;.355,.03,0,0;1
+HS pipe joint;pipe joint;;4.1,9.85,4.15;.11,.284,.284;0,90,0;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;pipe bracket;;4.535,9.85,6.175;.71,.06,.05;0,0,0;box;none;@steel;;.355,.03,0,0;1
+HS pipe joint;pipe joint;;4.1,9.85,7.15;.11,.284,.284;0,90,0;mesh;none;@dark/pipe;;1,1,0,0;1
+prim;pipe foot;;4.1,9.25,.385;.08,.08,.47;0,0,0;box;hull;@steel;;.04,.235,0,0;1
+prim;pipe foot;;4.1,7.9,.385;.08,.08,.47;0,0,0;box;hull;@steel;;.04,.235,0,0;1
+HS apc;apc;apc,bot-well,8,1.0,8,1.2;-.5,-9.928,1.65;.44,.14,.64;0,0,180;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1
+HS exit light;exit light habitation;lit,exit,1,.10,escape,2,.45;-4.968,-4.65,2.9;.852,.173,.22;0,0,90;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+HS exit light;exit light stair;lit,exit,1,.10,escape,2,.45;2.5,-7.402,2.9;.852,.173,.22;0,0,180;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,16,0.6;-2.1,-7,3.15;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,14,0.6;3.7,2,3.15;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

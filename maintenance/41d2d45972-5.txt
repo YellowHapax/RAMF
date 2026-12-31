@@ -1,0 +1,25 @@
+maint lamp;lamp;lit,lights,0,.12;10.08,1.123,2.9;1.24,.155,.12;0,0,0;mesh;none;@batten/steel;;1,1,0,0;1
+maint door;door frame and sign;;-10.2,1.175,1.765;1.496,.05,3.23;0,0,0;mesh;none;@dark/sign/steel;;1,1,0,0;1
+HS door leaf;door;door,staff,s,1.32,mnt062,-10.200,1.300,1.355;-10.2,1.3,1.355;1.32,.062,2.39;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS exit light;exit light stair;lit,exit,1,.10,escape,2,.45;-10.2,1.112,3.47;.852,.173,.22;0,0,0;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+maint rib;rib;;-12.4,0,2.4;.4,2.4,4.5;0,0,0;mesh;none;@conc/steel;;1,1,0,0;1
+prim;upper hanger;;-12.4,0,3.87;.05,1.96,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;red light;lit,escape,-1,.30;-12.4,-.93,2.9;.18,.18,.12;90,0,0;cyl;none;@redlens;;1,1,0,0;1
+maint rib;rib;;-8.2,0,2.4;.4,2.4,4.5;0,0,0;mesh;none;@conc/steel;;1,1,0,0;1
+maint lamp;lamp;lit,lights,0,.12;-10.2,-1.123,2.9;1.24,.155,.12;0,0,180;mesh;none;@batten/steel;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.55,10,0.6;18.4,-.35,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,14,0.6;18.4,0,3.15;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.55,10,0.6;-10.2,-.35,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,14,0.6;-10.2,0,3.15;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS apc;apc;apc,mnt-06,8,0.7,10,1;11.172,1.128,1.65;.44,.14,.64;0,0,0;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.5,6,0.6;18.4,6,-.47;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.5,6,0.6;18.4,2.1,-2.99;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.5,6,0.6;18.4,6,-5.51;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS door leaf;foot door checkpoint-hub;door,staff,s,1.20,mntfcheckp,20.064,2.200,-8.725;20.064,2.2,-8.725;1.2,.062,2.39;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.5,6,0.6;-10.2,6,-.47;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.5,6,0.6;-10.2,2.1,-2.99;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.5,6,0.6;-10.2,6,-5.51;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS door leaf;foot door hub;door,staff,s,1.20,mntfhub,-11.960,2.200,-8.725;-11.96,2.2,-8.725;1.2,.062,2.39;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;cable tray;;4.8,.9,3.7;34.4,.05,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;cable tray;;4.8,.3,3.7;34.4,.05,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;power cable A;;4.8,.76,3.69;.075,.075,34.4;0,90,0;cyl;none;@cable;;.118,17.2,0,0;1

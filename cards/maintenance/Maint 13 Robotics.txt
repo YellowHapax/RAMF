@@ -1,0 +1,208 @@
+# Maint 13 Robotics, v0.6, for room_builder v1.8
+finish;batten;1,.96,.86,1;;1
+finish;blue;.16,.36,.62,1;;1
+finish;brass;1,.95,.85,1;brass;1
+finish;cable;.09,.09,.1,1;;1
+finish;cage;.42,.45,.48,1;steel;.5
+finish;chill;.7,.82,.86,1;;1
+finish;cloth;.86,.52,.36,1;plaster;.5
+finish;conc;.88,.88,.86,1;maintenance wall;.25
+finish;dark;.2,.21,.23,1;;1
+finish;duct;.66,.69,.71,1;steel;.5
+finish;gear;.45,.53,.47,1;;1
+finish;green;.2,.44,.26,1;;1
+finish;grille;.42,.45,.48,.38;;1
+finish;hid;1,1,1,0;;1
+finish;lamp;1,.94,.82,1;;1
+finish;lid;.82,.82,.81,1;maintenance floor;.25
+finish;pave;.74,.74,.73,1;maintenance floor;.25
+finish;red;.8,.16,.12,1;;1
+finish;redlens;1,.14,.08,1;;1
+finish;sign;1,1,.99,1;maintenance signs;0
+finish;steel;.42,.44,.46,1;steel;.5
+finish;strip;1,.16,.1,1;;1
+finish;tread;.66,.66,.65,1;maintenance floor;.25
+finish;warm;.62,.6,.66,1;;1
+align;Sim centre;-62.4,-32,-1.19
+prim;Maint 13 Robotics;;0,0,0;16,16,.3;0,0,0;box;hull;@pave;;p,.125,.125,.47,.47;1
+prim;floor;;7.14,14,-7.51;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,-.03;1
+prim;floor;;0,-17.2,-13.95;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.045;1
+prim;floor;;5.04,-17.2,-11.62;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.045;1
+prim;floor;;4.72,14,-10.03;6.64,3.4,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.35,-.03;1
+prim;floor;;0,-17.2,-9.28;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.045;1
+prim;floor;;5.04,-17.2,-6.95;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.045;1
+prim;floor;;2.1,14,-4.99;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,-.03;1
+prim;floor;;0,-17.2,-4.62;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.045;1
+prim;floor;;7.14,14,-2.475;1.4,3,.19;0,0,0;box;hull;@pave;;p,.125,.125,-.03,-.03;1
+prim;floor;;5.04,-17.2,-2.28;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.045;1
+prim;floor;;0,18,.05;2.8,20,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,-.03;1
+prim;floor;;2.1,14,.05;1.4,3.4,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,-.03;1
+prim;floor;;-1.625,18,.05;.45,2.4,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,-.03;1
+prim;floor;;-1.95,-13.625,.05;6.7,3.375,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.017,-.061;1
+prim;floor;;0,-9.969,.05;2.8,3.938,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,-.085;1
+prim;floor;;0,-15.406,.05;2.8,.187,.2;0,0,0;box;hull;@pave;;p,.125,.125,.47,-.03;1
+prim;floor;;0,-17.2,.05;1.4,3,.2;0,0,0;box;hull;@pave;;p,.125,.125,-.03,.045;1
+prim;roof;;-3.2,-13.625,3;3.6,2.812,.3;0,0,0;box;hull;@lid;;p,.125,.125,-.33,.03;1
+prim;roof;;0,0,4.75;16.2,16.2,.2;0,0,0;box;hull;@lid;;p,.125,.125,.47,-.47;1
+prim;roof;;0,18.05,4.75;2.8,19.9,.2;0,0,0;box;hull;@lid;;p,.125,.125,-.03,.017;1
+prim;roof;;.24,-13.51,4.75;2.32,10.82,.2;0,0,0;box;hull;@lid;;p,.125,.125,-.03,-.03;1
+prim;roof;;4.72,14,4.75;6.64,3.4,.2;0,0,0;box;hull;@lid;;p,.125,.125,-.35,.03;1
+prim;roof;;3.68,-17.2,4.75;4.56,3.44,.2;0,0,0;box;hull;@lid;;p,.125,.125,.39,-.045;1
+prim;roof;;-1.16,-11.8,4.75;.48,7.4,.2;0,0,0;box;hull;@lid;;p,.125,.125,-.03,-.457;1
+prim;wall;;-.8,-17.2,-4.7;.2,3.4,18.7;0,0,0;box;hull;@conc;;p,.125,.125,.325,.287;1
+prim;wall;;-.625,-18.8,-4.7;.15,.2,18.7;0,0,0;box;hull;@conc;;p,.125,.125,-.075,.287;1
+prim;wall;;-.625,-15.6,-4.7;.15,.2,18.7;0,0,0;box;hull;@conc;;p,.125,.125,-.275,.287;1
+prim;wall;;3.245,-18.8,-4.7;5.39,.2,18.7;0,0,0;box;hull;@conc;;p,.125,.125,-.061,.287;1
+prim;wall;;3.245,-15.6,-4.7;5.39,.2,18.7;0,0,0;box;hull;@conc;;p,.125,.125,-.439,.287;1
+prim;wall;;5.84,-17.2,-4.7;.2,3,18.7;0,0,0;box;hull;@conc;;p,.125,.125,.175,.287;1
+prim;wall;;0,-18.8,-3.4;1.1,.2,16.1;0,0,0;box;hull;@conc;;p,.125,.125,-.25,-.387;1
+prim;wall;;0,-15.6,-6.95;1.1,.2,14.2;0,0,0;box;hull;@conc;;p,.125,.125,-.25,-.275;1
+prim;wall;;5.42,15.6,-2.64;5.24,.2,14.58;0,0,0;box;hull;@conc;;p,.125,.125,.105,-.197;1
+prim;wall;;5.42,12.4,-2.64;5.24,.2,14.58;0,0,0;box;hull;@conc;;p,.125,.125,.395,-.197;1
+prim;wall;;7.94,14,-2.64;.2,3,14.58;0,0,0;box;hull;@conc;;p,.125,.125,.25,-.197;1
+prim;wall;;1.3,14,-5.09;.2,3.4,10.08;0,0,0;box;hull;@conc;;p,.125,.125,.25,.19;1
+prim;wall;;2.1,15.6,-4.99;1.4,.2,9.88;0,0,0;box;hull;@conc;;p,.125,.125,.275,.215;1
+prim;wall;;2.2,12.4,-3.79;1.2,.2,7.48;0,0,0;box;hull;@conc;;p,.125,.125,.2,-.485;1
+prim;wall;;1.5,12.4,-2.57;.2,.2,5.04;0,0,0;box;hull;@conc;;p,.125,.125,.375,-.18;1
+prim;wall;;-1.3,23.5,2.4;.2,9,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.375,.062;1
+prim;wall;;1.3,21.3,2.4;.2,13.4,4.5;0,0,0;box;hull;@conc;;p,.125,.125,.425,.062;1
+prim;wall;;2.1,15.6,2.4;1.4,.2,4.5;0,0,0;box;hull;@conc;;p,.125,.125,.275,.062;1
+prim;wall;;-8,0,2.4;.2,16,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.062;1
+prim;wall;;-1.3,12.45,2.4;.2,9.1,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.138,.062;1
+prim;wall;;-4.55,0,2.4;6.7,.2,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.387,.062;1
+prim;wall;;-4.55,-8,2.4;6.7,.2,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.113,.062;1
+prim;wall;;-4.65,8,2.4;6.5,.2,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.412,.062;1
+prim;wall;;-1.3,-10.558,2.4;.2,4.916,4.5;0,0,0;box;hull;@conc;;p,.125,.125,.048,.062;1
+prim;wall;;-1.4,5.65,2.4;.2,4.5,4.5;0,0,0;box;hull;@conc;;p,.125,.125,.163,.062;1
+prim;wall;;-1.4,1,2.4;.2,1.8,4.5;0,0,0;box;hull;@conc;;p,.125,.125,0,.062;1
+prim;wall;;-1.25,4,2.4;.1,.4,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.062;1
+prim;wall;;-1.4,-.15,2.4;.4,.1,4.5;0,0,0;box;hull;@conc;;p,.125,.125,.4,.062;1
+prim;wall;;-1.55,4,2.4;.1,.4,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.062;1
+prim;wall;;8,0,2.4;.2,16,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.062;1
+prim;wall;;1.3,-11.7,2.4;.2,7.6,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.263,.062;1
+prim;wall;;4.55,8,2.4;6.7,.2,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.112,.062;1
+prim;wall;;4.6,2,2.4;6.6,.2,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.1,.062;1
+prim;wall;;4.6,-3,2.4;6.6,.2,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.1,.062;1
+prim;wall;;4.65,-8,2.4;6.5,.2,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.413,.062;1
+prim;wall;;1.3,10.75,2.4;.2,5.3,4.5;0,0,0;box;hull;@conc;;p,.125,.125,.062,.062;1
+prim;wall;;3.3,-5.4,2.4;3.8,.2,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.425,.062;1
+prim;wall;;1.4,.7,2.4;.2,2.4,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.075,.062;1
+prim;wall;;5.2,-4.2,2.4;.2,2.2,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.362,.062;1
+prim;wall;;1.4,3.2,2.4;.2,2.2,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.45,.062;1
+prim;wall;;1.4,6.85,2.4;.2,2.1,4.5;0,0,0;box;hull;@conc;;p,.125,.125,.463,.062;1
+prim;wall;;2.1,12.4,2.4;1.4,.2,4.5;0,0,0;box;hull;@conc;;p,.125,.125,.225,.062;1
+prim;wall;;1.4,-3.66,2.4;.2,1.12,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.227,.062;1
+prim;wall;;1.4,-2.45,2.4;.2,.9,4.5;0,0,0;box;hull;@conc;;p,.125,.125,.075,.062;1
+prim;wall;;1.25,4,2.4;.1,.4,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.062;1
+prim;wall;;1.55,4,2.4;.1,.4,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.062;1
+prim;wall;;1.25,0,2.4;.1,.4,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.062;1
+prim;wall;;1.55,0,2.4;.1,.4,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.062;1
+prim;wall;;1.25,-4,2.4;.1,.4,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.188,.062;1
+prim;wall;;1.55,-4,2.4;.1,.4,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.312,.062;1
+prim;wall;;-1.4,-4,2.4;.4,.4,4.5;0,0,0;box;hull;@conc;;p,.125,.125,.4,.062;1
+prim;wall;;-1.3,-14.867,2.4;.2,1.266,4.5;0,0,0;box;hull;@conc;;p,.125,.125,-.092,.062;1
+prim;wall;;-3.35,-15.172,1.65;3.9,.282,3;0,0,0;box;hull;@conc;;p,.125,.125,-.413,-.125;1
+prim;wall;;-3.35,-12.078,1.65;3.9,.281,3;0,0,0;box;hull;@conc;;p,.125,.125,-.087,-.125;1
+prim;wall;;-5.15,-13.625,1.65;.3,2.812,3;0,0,0;box;hull;@conc;;p,.125,.125,.281,-.125;1
+prim;wall;;-1.3,18,3.5;.2,2,2.3;0,0,0;box;hull;@conc;;p,.125,.125,.25,.338;1
+prim;wall;;-1.3,-13.625,3.5;.2,1.218,2.3;0,0,0;box;hull;@conc;;p,.125,.125,.281,.338;1
+prim;wall;;-1.55,-12.618,1.5;.3,.797,2.7;0,0,0;box;hull;@conc;;p,.125,.125,-.033,-.162;1
+prim;wall;;-1.55,-14.632,1.5;.3,.797,2.7;0,0,0;box;hull;@conc;;p,.125,.125,-.467,-.162;1
+prim;wall;;1.3,14,3.6;.2,1.2,2.1;0,0,0;box;hull;@conc;;p,.125,.125,.25,.363;1
+prim;wall;;-1.4,2.65,3.6;.2,1.5,2.1;0,0,0;box;hull;@conc;;p,.125,.125,.413,.363;1
+prim;wall;;0,-15.6,3.6;1.1,.2,2.1;0,0,0;box;hull;@conc;;p,.125,.125,-.25,.363;1
+prim;wall;;1.4,5.05,3.6;.2,1.5,2.1;0,0,0;box;hull;@conc;;p,.125,.125,.013,.363;1
+prim;wall;;1.4,-1.25,3.6;.2,1.5,2.1;0,0,0;box;hull;@conc;;p,.125,.125,.438,.363;1
+prim;wall;;1.4,-4.75,3.6;.2,1.06,2.1;0,0,0;box;hull;@conc;;p,.125,.125,-.5,.363;1
+prim;wall;;-1.9,18,1.35;.2,2.4,2.4;0,0,0;box;hull;@conc;;p,.125,.125,.25,-.2;1
+prim;wall;;-1.6,19.1,1.35;.4,.2,2.4;0,0,0;box;hull;@conc;;p,.125,.125,.35,-.2;1
+prim;wall;;-1.6,16.9,1.35;.4,.2,2.4;0,0,0;box;hull;@conc;;p,.125,.125,.35,-.2;1
+prim;wall;;-1.55,-13.625,2.6;.3,1.218,.5;0,0,0;box;hull;@conc;;p,.125,.125,.219,.113;1
+prim;wall;;0,-18.8,-13.95;1.1,.2,.2;0,0,0;box;hull;@conc;;p,.125,.125,-.25,-.025;1
+prim;wall;;-1.6,18,2.45;.4,2,.2;0,0,0;box;hull;@conc;;p,.125,.125,.25,.075;1
+maint flight;stairs;;4.62,13.1,-8.211;3.664,1.2,3.439;0,0,0;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;4.62,14.9,-5.691;3.664,1.2,3.439;0,0,180;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;4.62,13.1,-3.171;3.664,1.2,3.439;0,0,0;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;4.62,14.9,-.651;3.664,1.2,3.439;0,0,180;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;2.52,-18.1,-12.258;3.664,1.2,3.184;0,0,0;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;2.52,-16.3,-9.925;3.664,1.2,3.184;0,0,180;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;2.52,-18.1,-7.591;3.664,1.2,3.184;0,0,0;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;2.52,-16.3,-5.258;3.664,1.2,3.184;0,0,180;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;2.52,-18.1,-2.925;3.664,1.2,3.184;0,0,0;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stairs;;2.52,-16.3,-.591;3.664,1.2,3.184;0,0,180;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint crown north;crown equipment north;;4.75,-.007,2.393;15.775,6.1,4.485;0,0,270;mesh;mesh;@cage/duct/gear/red;;1,1,0,0;1
+maint crown south;crown equipment south;;-4.6,-.475,2.29;14.95,6.5,4.28;0,0,270;mesh;mesh;@cage/duct/gear/grille/red;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;4.6,5,4.6;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;5.6,-.5,4.6;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;2.6,-4.2,4.6;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-5,4,4.6;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-4.7,-2,4.6;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-4.7,-6,4.6;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.9,9,0.6;4.6,5,3.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.9,9,0.6;4.4,-1,3.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.6;-5.6,4,3.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.6;-4.7,-4,3.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,9,0.6;0,0,3.75;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,14,0.6;0,0,3.15;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;hanger;;0,5,3.61;2.04,.05,.08;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;upper hanger;;0,5,3.87;1.96,.05,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;hanger rod;;-.96,5,4.15;.03,.03,1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;hanger rod;;.96,5,4.15;.03,.03,1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;hanger;;0,-5,3.61;2.04,.05,.08;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;upper hanger;;0,-5,3.87;1.96,.05,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;hanger rod;;-.96,-5,4.15;.03,.03,1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;hanger rod;;.96,-5,4.15;.03,.03,1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+maint rib;rib;;0,24,2.4;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+prim;upper hanger;;0,24,3.87;1.96,.05,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;red light;lit,escape,-1,.30;.93,24,2.9;.18,.18,.12;0,90,0;cyl;none;@redlens;;1,1,0,0;1
+maint lamp;lamp;lit,lights,0,.12;1.123,26,2.9;1.24,.155,.12;0,0,270;mesh;none;@batten/steel;;1,1,0,0;1
+maint rib;rib;;0,20,2.4;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+maint fire;fire point;;-1.484,18.01,1.89;1.68,.632,2.48;0,0,90;mesh;none;@dark/red/sign/steel;;1,1,0,0;1
+maint rib;rib;;0,16,2.4;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+prim;upper hanger;;0,16,3.87;1.96,.05,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;red light;lit,escape,-1,.30;-.93,16,2.9;.18,.18,.12;0,90,0;cyl;none;@redlens;;1,1,0,0;1
+maint lamp;lamp;lit,lights,0,.12;1.123,18,2.9;1.24,.155,.12;0,0,270;mesh;none;@batten/steel;;1,1,0,0;1
+maint door;door frame and sign;;1.175,14,1.765;1.36,.05,3.23;0,0,270;mesh;none;@dark/sign/steel;;1,1,0,0;1
+HS door leaf;door;door,staff,s,1.20,mnt131,1.300,14.000,1.355;1.3,14,1.355;1.2,.062,2.39;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS exit light;exit light stair;lit,exit,1,.10,escape,2,.45;1.112,14,3.47;.852,.173,.22;0,0,270;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+maint rib;rib;;0,12,2.4;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+maint rib;rib;;0,8.2,2.4;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+prim;upper hanger;;0,8.2,3.87;1.96,.05,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;red light;lit,escape,-1,.30;.93,8.2,2.9;.18,.18,.12;0,90,0;cyl;none;@redlens;;1,1,0,0;1
+maint lamp;lamp;lit,lights,0,.12;1.123,10,2.9;1.24,.155,.12;0,0,270;mesh;none;@batten/steel;;1,1,0,0;1
+maint rib;rib;;0,-11.75,2.4;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+maint rib;rib;;0,-8.2,2.4;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+prim;upper hanger;;0,-8.2,3.87;1.96,.05,.04;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;red light;lit,escape,-1,.30;-.93,-8.2,2.9;.18,.18,.12;0,90,0;cyl;none;@redlens;;1,1,0,0;1
+maint lamp;lamp;lit,lights,0,.12;1.123,-9.875,2.9;1.24,.155,.12;0,0,270;mesh;none;@batten/steel;;1,1,0,0;1
+maint shelter;shelter;;-3.07,-13.625,1.64;2.812,3.86,2.98;0,0,90;mesh;mesh;@cloth/dark/gear/sign/steel/strip;;1,1,0,0;1
+HS door leaf;shelter door;door,heavy,s,1.22,mnts131,-1.320,-13.625,1.255;-1.32,-13.625,1.255;1.219,.062,2.19;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.4,-13.625,2.79;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.5,5,0.6;-3.4,-13.625,2.45;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+maint rib;rib;;0,-15.3,2.4;.4,2.4,4.5;0,0,90;mesh;none;@conc/steel;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.55,10,0.6;.35,26,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,14,0.6;0,26,3.15;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.55,10,0.6;.35,10,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.55,10,0.6;.35,-9.875,2.65;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,14,0.6;0,-9.875,3.15;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS apc;apc;apc,mnt-13,8,0.8,10,1;1.128,24.95,1.65;.44,.14,.64;0,0,270;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.5,6,0.6;6,14,-.47;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.5,6,0.6;2.1,14,-2.99;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.5,6,0.6;6,14,-5.51;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS door leaf;foot door robotics;door,staff,s,1.20,mntfroboti,2.200,12.400,-8.725;2.2,12.4,-8.725;1.2,.062,2.39;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;cable tray;;.9,6.25,3.704;.05,43.5,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;cable tray;;.3,6.25,3.704;.05,43.5,.1;0,0,0;box;none;@steel;;p,.25,.25,0,0;1
+prim;power cable A;;.76,6.25,3.694;.075,.075,43.5;90,0,0;cyl;none;@cable;;.118,21.75,0,0;1
+prim;power cable B;;.6,6.25,3.694;.075,.075,43.5;90,0,0;cyl;none;@cable;;.118,21.75,0,0;1
+prim;power cable C;;.44,6.25,3.694;.055,.055,43.5;90,0,0;cyl;none;@cable;;.086,21.75,0,0;1
+prim;data conduit;;.14,6.25,3.689;.06,.06,43.5;90,0,0;cyl;none;@blue;;.094,21.75,0,0;1
+prim;fire main;;-.12,6.25,3.734;.16,.16,43.5;90,0,0;cyl;none;@red;;.251,21.75,0,0;1
+prim;compressed air;;-.29,6.25,3.684;.06,.06,43.5;90,0,0;cyl;none;@duct;;.094,21.75,0,0;1
+prim;water main;;-.43,6.25,3.704;.1,.1,43.5;90,0,0;cyl;none;@green;;.157,21.75,0,0;1
+prim;coolant flow;;-.62,8.65,3.724;.14,.14,38.7;90,0,0;cyl;none;@chill;;.22,19.35,0,0;1
+prim;coolant return;;-.84,8.5,3.724;.14,.14,39;90,0,0;cyl;none;@warm;;.22,19.5,0,0;1
+prim;return air;;.6,6.25,4.044;.6,43.5,.3;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;supply air;;-.7,6.25,4.019;.45,43.5,.25;0,0,0;box;none;@duct;;p,.25,.25,0,0;1
+prim;coolant return;;-1.04,-11,3.724;.14,.14,.4;0,90,0;cyl;none;@warm;;.22,.2,0,0;1
+prim;coolant flow;;-.62,-10.7,3.577;.14,.14,.294;0,0,0;cyl;none;@chill;;.22,.147,0,0;1
+prim;coolant flow;;-.905,-10.7,3.48;.14,.14,.67;0,90,0;cyl;none;@chill;;.22,.335,0,0;1
