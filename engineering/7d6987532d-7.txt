@@ -1,0 +1,28 @@
+pwr battery rack;battery rack;;3,1.33,6.34;2.4,.8,2.35;0,0,0;mesh;hull;@cell/copper/desk/go2/ink;;1,1,0,0;1
+pwr battery rack;battery rack;;5.45,1.33,6.34;2.4,.8,2.35;0,0,0;mesh;hull;@cell/copper/desk/go2/ink;;1,1,0,0;1
+pwr battery rack;battery rack;;7.9,1.33,6.34;2.4,.8,2.35;0,0,0;mesh;hull;@cell/copper/desk/go2/ink;;1,1,0,0;1
+pwr battery rack;battery rack;;3,2.17,6.34;2.4,.8,2.35;0,0,180;mesh;hull;@cell/copper/desk/go2/ink;;1,1,0,0;1
+pwr battery rack;battery rack;;5.45,2.17,6.34;2.4,.8,2.35;0,0,180;mesh;hull;@cell/copper/desk/go2/ink;;1,1,0,0;1
+pwr battery rack;battery rack;;7.9,2.17,6.34;2.4,.8,2.35;0,0,180;mesh;hull;@cell/copper/desk/go2/ink;;1,1,0,0;1
+fly inverter;inverter 1;;10.775,3.95,6.3;2.4,.83,2.27;0,0,270;mesh;hull;@casing/copper/m_yellow/ink/lampa/lampg/screen;;1,1,0,0;1
+prim;sign inverter 1;;11.185,3.95,7.915;1.2,.03,.264;0,0,270;box;none;@rsign;;.1641,.0361,.4155,.1714;1
+fly inverter;inverter 2;;10.775,1.47,6.3;2.4,.83,2.27;0,0,270;mesh;hull;@casing/copper/m_yellow/ink/lampa/lampg/screen;;1,1,0,0;1
+prim;sign inverter 2;;11.185,1.47,7.915;1.2,.03,.264;0,0,270;box;none;@rsign;;.1641,.0361,-.417,.1323;1
+prim;dc trough;;6.425,4.95,7.585;9.05,.2,.08;0,0,0;box;none;@steel;;4.525,.1,0,0;1
+prim;dc trough;;6.425,1.35,7.585;9.05,.2,.08;0,0,0;box;none;@steel;;4.525,.1,0,0;1
+prim;sign battery hall;;5.7,6.785,5.065;1.8,.03,.407;0,0,180;box;none;@psign;;.1641,.0371,.249,.2461;1
+maint lamp;wall lamp;lit,lights,0,.12;5.7,.173,4.425;1.24,.155,.12;0,0,0;mesh;none;@batten/steel;;1,1,0,0;1
+prim;power board;lit,equip,-1,.18;-7.4,11.735,2.475;4.4,.03,1.292;0,0,0;box;none;@esign;;.998,.293,0,-.0811;1
+eng console;console;lit,equip,3,.06;-7.4,10.865,.755;1.8,1.45,1.26;0,0,0;mesh;hull;@amber/cloth/ink/screen/steel/white;;1,1,0,0;1
+HS cabinet;cabinet;;-10.8,11.45,1.15;.78,.55,2.05;0,0,0;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+HS cabinet;cabinet;;-10.02,11.45,1.15;.78,.55,2.05;0,0,0;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+eng tool chest;tool chest;;-4.4,11,.651;.95,.5,1.047;0,0,0;mesh;hull;@amber/bright/ink;;1,1,0,0;1
+prim;cable gen 1;;-2.98,-1.875,5.765;.07,.07,18.05;90,0,0;cyl;none;@cable1;;.11,9.025,0,0;1
+prim;cable gen 1;;-2.98,-10.9,4.195;.07,.07,3.14;0,0,0;cyl;none;@cable1;;.11,1.57,0,0;1
+prim;cable gen 2;;-2.88,-3.875,5.765;.07,.07,14.05;90,0,0;cyl;none;@cable1;;.11,7.025,0,0;1
+prim;cable gen 2;;-2.88,-10.9,4.195;.07,.07,3.14;0,0,0;cyl;none;@cable1;;.11,1.57,0,0;1
+prim;cable gen 3;;-2.78,-5.875,5.765;.07,.07,10.05;90,0,0;cyl;none;@cable1;;.11,5.025,0,0;1
+prim;cable gen 3;;-2.78,-10.9,4.195;.07,.07,3.14;0,0,0;cyl;none;@cable1;;.11,1.57,0,0;1
+prim;cable gen 4;;-2.68,-7.875,5.765;.07,.07,6.05;90,0,0;cyl;none;@cable1;;.11,3.025,0,0;1
+prim;cable gen 4;;-2.68,-10.9,4.195;.07,.07,3.14;0,0,0;cyl;none;@cable1;;.11,1.57,0,0;1
+prim;cable smes 1;;3.1,5.3,3.305;.07,.07,2.84;0,0,0;cyl;none;@cable1;;.11,1.42,0,0;1

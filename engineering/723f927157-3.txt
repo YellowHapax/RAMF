@@ -1,0 +1,33 @@
+rx rccs;cavity cooler;;4.21,0,-11.2;7,.38,18.825;0,0,90;mesh;none;@ink/rccs;;1,1,0,0;1
+rx rccs;cavity cooler;;11.79,-.45,-11.2;7,.38,18.825;0,0,270;mesh;none;@ink/rccs;;1,1,0,0;1
+rx rccs;cavity cooler;;8,-3.79,-16.9;7,.38,7.53;0,0,180;mesh;none;@ink/rccs;;1,1,0,0;1
+rx rccs;cavity cooler;;8,-3.79,-3.85;7,.38,5.648;0,0,180;mesh;none;@ink/rccs;;1,1,0,0;1
+rx pedestal;pedestal;;8,0,-17.8;4.9,4.9,7.4;0,0,0;mesh;mesh;@conc;;1,1,0,0;1
+rx ladder;pit ladder;;11.525,3.83,-10.73;1.42,.81,21.5;0,0,270;mesh;none;@bright/grille/m_yellow;;1,1,0,0;1
+rx vessel;reactor vessel;;8,0,-9.465;4.912,4.912,9.27;0,0,270;mesh;hull;@bright/m_yellow/ink/shell;;1,1,0,0;1
+rx ports;reactor ports;;8,-.34,-9.5;6.731,4.649,4.6;0,0,270;mesh;none;@bright/copper/f1/f8/ink/lag;;1,1,0,0;1
+rx drives;reactor drives;;8,0,-4.75;4.561,4.58,2.44;0,0,270;mesh;none;@bright/copper/grille/m_yellow/ink/lampg;;1,1,0,0;1
+rx ducts;reactor ducts;;8,-6.151,-10.675;6.937,5.604,3.75;0,0,270;mesh;none;@f1/f8/ink/lag;;1,1,0,0;1
+rx rod c;Rod C1;;8.623,.36,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodc;;1,1,0,0;1
+rx rod c;Rod C2;;8.623,-.36,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodc;;1,1,0,0;1
+rx rod c;Rod C3;;8,-.72,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodc;;1,1,0,0;1
+rx rod c;Rod C4;;7.377,-.36,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodc;;1,1,0,0;1
+rx rod c;Rod C5;;7.377,.36,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodc;;1,1,0,0;1
+rx rod c;Rod C6;;8,.72,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodc;;1,1,0,0;1
+rx rod s;Rod S1;;8.935,.18,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodx;;1,1,0,0;1
+rx rod s;Rod S2;;8.623,-.72,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodx;;1,1,0,0;1
+rx rod s;Rod S3;;7.688,-.9,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodx;;1,1,0,0;1
+rx rod s;Rod S4;;7.065,-.18,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodx;;1,1,0,0;1
+rx rod s;Rod S5;;7.377,.72,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodx;;1,1,0,0;1
+rx rod s;Rod S6;;8.312,.9,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodx;;1,1,0,0;1
+rx deck;service deck;;8,0,.003;8,8,1.006;0,0,0;mesh;mesh;@conc/m_yellow/treadp/zone;;1,1,0,0;1
+rx screen;debris screen;;8,0,-.67;5.98,5.98,.06;0,0,0;mesh;mesh;@grille/m_yellow;;1,1,0,0;1
+rx plug;shield plug n;;8,1.495,.118;5.96,2.98,1.26;0,0,0;mesh;mesh;@bright/conc/m_yellow/ink;;1,1,0,0;1
+rx plug;shield plug s;;8,-1.495,.118;5.96,2.98,1.26;0,0,180;mesh;mesh;@bright/conc/m_yellow/ink;;1,1,0,0;1
+prim;ladder hatch;;11.53,3.53,.495;.94,.94,.05;0,0,0;box;hull;@treadp;;.47,.47,0,0;1
+prim;ladder hatch handle;;11.53,3.525,.54;.26,.05,.04;0,0,0;box;none;@amber;;.26,.05,0,0;1
+prim;corbel n;;8,7.6,19.2;24,.8,.6;0,0,0;box;hull;@soffit;;p,.125,.125,-.5,.4;1
+prim;corbel s;;8,-7.6,19.2;24,.8,.6;0,0,0;box;hull;@soffit;;p,.125,.125,-.5,-.4;1
+prim;crane rail n;;8,7.55,19.6;24,.16,.2;0,0,0;box;none;@ink;;24,.2,0,0;1
+prim;crane rail s;;8,-7.55,19.6;24,.16,.2;0,0,0;box;none;@ink;;24,.2,0,0;1
+rx bridge;crane;;3.2,0,17.027;3.5,15.58,10.865;0,0,0;mesh;none;@bright/m_yellow/ink/red;;1,1,0,0;1

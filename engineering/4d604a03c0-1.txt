@@ -1,0 +1,53 @@
+finish;amber;.88,.52,.14,1;;1
+finish;batten;1,.96,.86,1;;1
+finish;bay;1,.97,.9,1;;1
+finish;blockw;1,1,1,1;engineering wall;.2
+finish;brass;1,.95,.85,1;brass;1
+finish;bright;.7,.72,.74,1;steel;1
+finish;casing;.84,.85,.82,1;;1
+finish;duct;.66,.69,.71,1;steel;.5
+finish;f4;.26,.5,.84,1;;1
+finish;f5;.42,.74,.88,1;;1
+finish;grille;.42,.45,.48,.38;;1
+finish;hid;1,1,1,0;;1
+finish;ink;.12,.13,.15,1;;1
+finish;lamp;1,.94,.82,1;;1
+finish;lampg;.2,.88,.36,1;;1
+finish;m_black;.1,.1,.11,1;;1
+finish;m_cabinet;.3,.4,.52,1;;1
+finish;m_coupling;.8,.7,.3,1;;1
+finish;m_frame;.22,.24,.26,1;;1
+finish;m_lamp;.2,.9,.3,1;;1
+finish;m_panel;.12,.13,.14,1;;1
+finish;m_radiator;.55,.57,.6,1;;1
+finish;m_warning;.95,.78,.1,1;;1
+finish;m_yellow;.88,.62,.1,1;;1
+finish;red;.8,.16,.12,1;;1
+finish;rsign;.99,1,1,1;reactor signs;0
+finish;screed;1,1,1,1;engineering floor;.25
+finish;screen;.1,.12,.14,1;;1
+finish;soffit;.8,.81,.8,1;plaster;.25
+finish;steel;.42,.44,.46,1;steel;.5
+finish;tread;.66,.66,.65,1;maintenance floor;.25
+finish;treadp;.3,.32,.34,1;steel;.5
+align;Sim centre;-92.85,14.59,-25.245
+prim;Forecourt floor;;0,0,0;9.5,2.42,.25;0,0,0;box;hull;@screed;;p,.125,.125,.2875,.1475;1
+prim;floor stair;;-1.3,2.71,0;6.9,3,.25;0,0,0;box;hull;@screed;;p,.125,.125,-.0375,-.175;1
+prim;floor link;;-6.2,.31,0;2.9,1.8,.25;0,0,0;box;hull;@screed;;p,.125,.125,-.2625,.225;1
+prim;floor helium;;-15.15,3.96,0;15,9.9,.25;0,0,0;box;hull;@screed;;p,.125,.125,-.5,.1375;1
+prim;floor corridor;;3.55,-7,0;2.4,11.58,.25;0,0,0;box;hull;@screed;;p,.125,.125,.175,.3975;1
+prim;floor fuel route;;10.29,-15.79,0;16.32,6,.25;0,0,0;box;hull;@screed;;p,.125,.125,-.14,.2;1
+prim;floor corridor s;;3.55,-22.14,0;2.4,6.7,.25;0,0,0;box;hull;@screed;;p,.125,.125,.175,-.3875;1
+prim;floor corridor w;;1.3,-24.19,0;2.1,2.6,.25;0,0,0;box;hull;@screed;;p,.125,.125,-.3875,.1;1
+prim;wall tower n;;-1.4,4.11,5.125;6.7,.2,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.3448,0;1
+prim;wall tower n high;;-1.4,4.11,12.875;6.7,.2,5.5;0,0,0;box;hull;@soffit;;p,.125,.125,-.0625,.175;1
+prim;wall tower w;;-4.65,2.61,5.125;.2,2.8,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.3324,0;1
+prim;wall tower w high;;-4.65,2.61,12.875;.2,2.8,5.5;0,0,0;box;hull;@soffit;;p,.125,.125,.125,-.2;1
+prim;wall tower s;;-.6,1.31,5.125;5.5,.2,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.0844,0;1
+prim;wall tower s over;;-3.95,1.31,6.425;1.2,.2,7.4;0,0,0;box;hull;@blockw;;p,.1,.05,-.1588,.13;1
+prim;wall tower s high;;-1.3,1.31,12.875;6.5,.2,5.5;0,0,0;box;hull;@soffit;;p,.125,.125,-.0375,.475;1
+prim;wall tower e;;2.05,2.81,5.125;.2,2.8,10;0,0,0;box;hull;@blockw;;p,.1,.05,.0706,0;1
+prim;wall tower e high;;2.05,2.81,11;.2,2.8,1.75;0,0,0;box;hull;@soffit;;p,.125,.125,-.2,-.15;1
+prim;tower roof;;-1.4,2.71,15.725;6.7,3,.2;0,0,0;box;hull;@soffit;;p,.125,.125,-.0625,-.175;1
+maint flight;stair;;-1.25,2.06,1.762;4.227,1.3,3.275;0,0,0;mesh;mesh;@steel/tread;;1,1,0,0;1
+maint flight;stair;;-1.25,3.36,4.162;4.227,1.3,3.275;0,0,180;mesh;mesh;@steel/tread;;1,1,0,0;1

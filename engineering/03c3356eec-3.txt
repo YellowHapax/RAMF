@@ -1,0 +1,34 @@
+prim;tunnel roof w;;-2.65,8.25,-7.325;1.3,3.6,.3;0,0,0;box;hull;@conc;;.325,.9,0,0;1
+prim;tunnel roof e;;2.95,8.25,-7.325;.7,3.6,.3;0,0,0;box;hull;@conc;;.175,.9,0,0;1
+prim;hatch side w;;-2.1,8.25,-3.65;.2,4,7.05;0,0,0;box;hull;@conc;;1,1.7625,0,0;1
+prim;hatch side e;;2.7,8.25,-3.65;.2,4,7.05;0,0,0;box;hull;@conc;;1,1.7625,0,0;1
+prim;hatch side n;;.3,10.15,-3.65;4.6,.2,7.05;0,0,0;box;hull;@conc;;1.15,1.7625,0,0;1
+prim;hatch side s;;.3,6.35,-3.65;4.6,.2,7.05;0,0,0;box;hull;@conc;;1.15,1.7625,0,0;1
+prim;hatch grating w;;-.4,8.25,.09;3.2,3.6,.05;0,0,0;box;hull;@grille;;3.2,3.6,0,0;1
+prim;hatch grating e;;2.4,8.25,.09;.4,3.6,.05;0,0,0;box;hull;@grille;;.4,3.6,0,0;1
+prim;hatch grating n;;1.7,9.4,.09;1,1.3,.05;0,0,0;box;hull;@grille;;1,1.3,0,0;1
+prim;hatch grating s;;1.7,7.1,.09;1,1.3,.05;0,0,0;box;hull;@grille;;1,1.3,0,0;1
+prim;hatch bearer;;-1.1,8.25,-.035;.1,3.6,.2;0,0,0;box;none;@ink;;3.6,.2,0,0;1
+prim;hatch bearer;;-.2,8.25,-.035;.1,3.6,.2;0,0,0;box;none;@ink;;3.6,.2,0,0;1
+prim;hatch bearer;;.7,8.25,-.035;.1,3.6,.2;0,0,0;box;none;@ink;;3.6,.2,0,0;1
+prim;hatch edge w;;-2.075,8.25,.116;.15,3.9,.042;0,0,0;box;none;@amber;;.15,3.9,0,0;1
+prim;hatch edge e;;2.675,8.25,.116;.15,3.9,.042;0,0,0;box;none;@amber;;.15,3.9,0,0;1
+prim;hatch edge n;;.3,10.125,.116;4.6,.15,.042;0,0,0;box;none;@amber;;4.6,.15,0,0;1
+prim;hatch edge s;;.3,6.375,.116;4.6,.15,.042;0,0,0;box;none;@amber;;4.6,.15,0,0;1
+prim;light prim;light,lights,1,.66,.36,0.9,9,0.6;-1.4,8.25,-9.275;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.66,.36,0.9,9,0.6;-1.4,3.55,-9.275;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.66,.36,0.9,9,0.6;-1.4,9.45,-3.675;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;blast wall s;;-7.15,4.9,.725;8.1,.3,1.2;0,0,0;box;hull;@blockw;;p,.1,.05,.4736,-.44;1
+prim;blast wall cap s;;-7.135,4.9,1.355;8.13,.36,.06;0,0,0;box;none;@ink;;8.13,.36,0,0;1
+prim;blast wall e1;;-3.25,9.975,.725;.3,2.65,1.2;0,0,0;box;hull;@blockw;;p,.1,.05,-.4303,-.44;1
+prim;blast wall cap e1;;-3.25,9.975,1.355;.36,2.65,.06;0,0,0;box;none;@ink;;.36,2.65,0,0;1
+prim;blast wall e2;;-3.25,6.25,.725;.3,2.4,1.2;0,0,0;box;hull;@blockw;;p,.1,.05,-.1916,-.44;1
+prim;blast wall cap e2;;-3.25,6.25,1.355;.36,2.4,.06;0,0,0;box;none;@ink;;.36,2.4,0,0;1
+prim;armoured glass s;;-7.235,4.9,2.105;7.93,.04,1.44;0,0,0;box;hull;@glass;;7.93,1.44,0,0;1
+prim;armoured glass e1;;-3.25,9.975,2.105;.04,2.65,1.44;0,0,0;box;hull;@glass;;2.65,1.44,0,0;1
+prim;armoured glass e2;;-3.25,6.165,2.105;.04,2.57,1.44;0,0,0;box;hull;@glass;;2.57,1.44,0,0;1
+prim;glass rail s;;-7.2,4.9,2.865;8,.1,.08;0,0,0;box;none;@ink;;8,.1,0,0;1
+prim;glass rail e;;-3.25,8.125,2.865;.1,6.35,.08;0,0,0;box;none;@ink;;.1,6.35,0,0;1
+prim;glass post;;-9.2,4.9,2.105;.08,.08,1.44;0,0,0;box;none;@ink;;.08,1.44,0,0;1
+prim;glass post;;-7.2,4.9,2.105;.08,.08,1.44;0,0,0;box;none;@ink;;.08,1.44,0,0;1
+prim;glass post;;-5.2,4.9,2.105;.08,.08,1.44;0,0,0;box;none;@ink;;.08,1.44,0,0;1

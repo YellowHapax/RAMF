@@ -1,0 +1,28 @@
+prim;sign purification;;-10.45,8.695,3.475;1.6,.03,.352;0,0,0;box;none;@rsign;;.1641,.0361,.0825,.1323;1
+prim;sign helium tank;;-17.75,8.695,3.475;1.6,.03,.352;0,0,0;box;none;@rsign;;.1641,.0361,-.084,.1323;1
+pwr compressor;transfer compressor;lit,equip,5,.12;-10.97,4,.872;2.04,1.38,1.493;0,0,0;mesh;hull;@m_cabinet/m_coupling/m_frame/m_warning/m_black/m_lamp/m_panel/m_radiator;;1,1,0,0;1
+he bottles;helium bottles;;-20.95,-.46,1.025;1.9,.62,1.8;0,0,180;mesh;hull;@bright/f5/m_yellow/ink;;1,1,0,0;1
+he bottles;helium bottles;;-18.75,-.46,1.025;1.9,.62,1.8;0,0,180;mesh;hull;@bright/f5/m_yellow/ink;;1,1,0,0;1
+HS cabinet;cabinet;;-14.55,-.49,1.15;.78,.55,2.05;0,0,180;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+HS cabinet;cabinet;;-13.73,-.49,1.15;.78,.55,2.05;0,0,180;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+prim;sign asph;;-7.865,2.21,2.225;1.8,.03,.373;0,0,270;box;none;@rsign;;.3301,.0684,-.001,.0752;1
+prim;oxygen meter;lit,equip,-1,.14;-10.75,-.775,1.925;1.1,.03,.349;0,0,180;box;none;@rsign;;.2598,.0825,.3682,-.2483;1
+prim;inventory;lit,equip,-1,.14;-12.25,-.775,1.925;1.1,.03,.349;0,0,180;box;none;@rsign;;.2598,.0825,.3682,-.1624;1
+prim;helium line;;-8.75,2.96,2.845;.1,.1,6.1;90,0,0;cyl;none;@f5;;.157,3.05,0,0;1
+prim;helium line;;-9.85,6.01,2.845;.1,.1,2.2;0,90,0;cyl;none;@f5;;.157,1.1,0,0;1
+prim;helium make-up;;-6.15,-.09,2.845;.1,.1,20.8;0,90,0;cyl;none;@f5;;.157,10.4,0,0;1
+prim;helium make-up;;4.25,-6.615,2.845;.1,.1,13.05;90,0,0;cyl;none;@f5;;.157,6.525,0,0;1
+prim;helium make-up;;4.25,-13.14,4.285;.1,.1,2.88;0,0,0;cyl;none;@f5;;.157,1.44,0,0;1
+prim;helium make-up;;4.25,-15.79,5.725;.1,.1,5.3;90,0,0;cyl;none;@f5;;.157,2.65,0,0;1
+prim;helium make-up;;4.25,-18.44,4.285;.1,.1,2.88;0,0,0;cyl;none;@f5;;.157,1.44,0,0;1
+prim;helium make-up;;4.25,-21.79,2.845;.1,.1,6.7;90,0,0;cyl;none;@f5;;.157,3.35,0,0;1
+prim;helium make-up;;2.15,-25.14,2.845;.1,.1,4.2;0,90,0;cyl;none;@f5;;.157,2.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-2.15,.21,3.075;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.97,.92,0.6,6.5,0.6;-2.15,.11,2.625;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;1.45,.21,3.075;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.97,.92,0.6,6.5,0.6;1.45,.11,2.625;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;3.45,-4.09,3.075;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;3.45,-8.09,3.075;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;3.45,-11.59,3.075;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.97,.92,0.6,6.5,0.6;3.45,-6.09,2.625;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.97,.92,0.6,6.5,0.6;3.45,-10.79,2.625;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

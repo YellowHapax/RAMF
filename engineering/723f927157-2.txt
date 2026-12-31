@@ -1,0 +1,35 @@
+prim;wall e1 high;;20.64,7.1,17.5;1.28,1.8,14;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,.275;1
+prim;wall e2;;20.64,5.6,5.5;1.28,1.2,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.4644,0;1
+prim;wall e2 high;;20.64,5.6,11.47;1.28,1.2,1.94;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.1;1
+prim;wall e2 over high;;20.64,5.6,19.75;1.28,1.2,9.5;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.1;1
+prim;wall e3;;20.64,4.5,5.5;1.28,1,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.39,0;1
+prim;wall e3 high;;20.64,4.5,17.5;1.28,1,14;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.375;1
+prim;wall e4;;20.64,.5,5.5;1.28,7,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.328,0;1
+prim;wall e4 high;;20.64,.5,11.675;1.28,7,2.35;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.375;1
+prim;wall e fuel over;;20.64,-3.5,8.1;1.28,1,4.8;0,0,0;box;hull;@blockw;;p,.1,.05,.106,.26;1
+prim;wall e fuel over high;;20.64,-3.5,11.675;1.28,1,2.35;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.375;1
+prim;wall e window over high;;20.64,0,20.1;1.28,8,8.8;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.5;1
+prim;wall e5;;20.64,-5.5,8.1;1.28,3,4.8;0,0,0;box;hull;@blockw;;p,.1,.05,.168,.26;1
+prim;wall e5 high;;20.64,-5.5,17.5;1.28,3,14;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,.125;1
+prim;wall e6;;20.64,-7.5,5.5;1.28,1,10;0,0,0;box;hull;@blockw;;p,.1,.05,.354,0;1
+prim;wall e6 high;;20.64,-7.5,17.5;1.28,1,14;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.375;1
+prim;roof;;7.89,-.06,25;26.78,18.88,1;0,0,0;box;hull;@soffit;;p,.125,.125,.4725,.485;1
+prim;shield window;;20.65,0,14.275;.6,8,2.85;0,0,0;box;hull;@glass;;8,2.85,0,0;1
+prim;window frame;;20.01,0,12.75;.1,8.4,.2;0,0,0;box;none;@ink;;8.4,.2,0,0;1
+prim;window frame;;20.01,0,15.8;.1,8.4,.2;0,0,0;box;none;@ink;;8.4,.2,0,0;1
+prim;window frame;;20.01,4.1,14.275;.1,.2,2.85;0,0,0;box;none;@ink;;.2,2.85,0,0;1
+prim;window frame;;20.01,-4.1,14.275;.1,.2,2.85;0,0,0;box;none;@ink;;.2,2.85,0,0;1
+prim;wall labyrinth;;17.2,6.4,2.25;4.4,.4,3.5;0,0,0;box;hull;@blockw;;p,.1,.05,.2008,-.325;1
+prim;cavity floor;;8,0,-22;10,10,1;0,0,0;box;hull;@conc;;2.5,2.5,0,0;1
+prim;cavity w;;3.5,0,-11;1,10,21;0,0,0;box;hull;@conc;;2.5,5.25,0,0;1
+prim;cavity e;;12.5,0,-11;1,10,21;0,0,0;box;hull;@conc;;2.5,5.25,0,0;1
+prim;cavity n;;8,4.5,-11;8,1,21;0,0,0;box;hull;@conc;;2,5.25,0,0;1
+prim;cavity s1;;4.5,-4.5,-11;1,1,21;0,0,0;box;hull;@conc;;.25,5.25,0,0;1
+prim;cavity s2;;11.5,-4.5,-11;1,1,21;0,0,0;box;hull;@conc;;.25,5.25,0,0;1
+prim;cavity s low;;8,-4.5,-17.05;6,1,8.9;0,0,0;box;hull;@conc;;1.5,2.225,0,0;1
+prim;cavity s top;;8,-4.5,-3.8;6,1,6.6;0,0,0;box;hull;@conc;;1.5,1.65,0,0;1
+prim;tunnel floor;;8,-7.27,-12.75;6.6,4.54,.3;0,0,0;box;hull;@conc;;1.65,1.135,0,0;1
+prim;tunnel roof;;8,-7.27,-6.95;6.6,4.54,.3;0,0,0;box;hull;@conc;;1.65,1.135,0,0;1
+prim;tunnel w;;4.85,-7.27,-9.85;.3,4.54,5.5;0,0,0;box;hull;@conc;;1.135,1.375,0,0;1
+prim;tunnel e;;11.15,-7.27,-9.85;.3,4.54,5.5;0,0,0;box;hull;@conc;;1.135,1.375,0,0;1
+rx rccs;cavity cooler;;7.5,3.79,-11.2;7,.38,18.825;0,0,0;mesh;none;@ink/rccs;;1,1,0,0;1

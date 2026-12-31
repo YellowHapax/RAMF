@@ -2,5 +2,8 @@ Engineering 1 street;e8a5d96595;9;214
 Engineering 2 west rooms;d043234b83;7;156
 Engineering 3 east rooms;655c3a8647;5;107
 Engineering 4 Electrical shop;abfdac7054;4;85
-Engineering 5 power hall;8cb2871ba7;10;240
-Engineering 6 control;358ecd9b07;5;111
+Engineering 5 power hall;7d6987532d;10;247
+Engineering 6 control;286ba7e001;5;112
+Engineering 7 reactor hall;723f927157;6;172
+Engineering 8 power conversion;03c3356eec;6;163
+Engineering 9 helium and ways;4d604a03c0;6;154

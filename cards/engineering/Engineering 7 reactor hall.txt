@@ -1,0 +1,205 @@
+# Engineering 7 reactor hall, v0.1, for room_builder v2.0
+finish;amber;.88,.52,.14,1;;1
+finish;bay;1,.97,.9,1;;1
+finish;blockw;1,1,1,1;engineering wall;.2
+finish;blue;.16,.36,.62,1;;1
+finish;bright;.7,.72,.74,1;steel;1
+finish;casing;.84,.85,.82,1;;1
+finish;conc;.88,.88,.86,1;maintenance wall;.25
+finish;copper;.72,.42,.22,1;;1
+finish;f1;.9,.3,.14,1;;1
+finish;f8;.94,.58,.22,1;;1
+finish;glass;.62,.8,.84,.28;;1
+finish;go;.35,.88,.52,1;;1
+finish;grille;.42,.45,.48,.38;;1
+finish;hid;1,1,1,0;;1
+finish;ink;.12,.13,.15,1;;1
+finish;lag;.8,.82,.83,1;steel;1
+finish;lampa;.95,.65,.11,1;;1
+finish;lampg;.2,.88,.36,1;;1
+finish;lampr;.9,.14,.11,1;;1
+finish;m_yellow;.88,.62,.1,1;;1
+finish;rccs;.2,.55,.32,1;;1
+finish;red;.8,.16,.12,1;;1
+finish;rodc;.95,.74,.12,1;;1
+finish;rodx;.88,.17,.13,1;;1
+finish;rsign;.99,1,1,1;reactor signs;0
+finish;screed;1,1,1,1;engineering floor;.25
+finish;shell;.4,.47,.54,1;steel;.5
+finish;soffit;.8,.81,.8,1;plaster;.25
+finish;treadp;.3,.32,.34,1;steel;.5
+finish;white;.93,.93,.91,1;;1
+finish;zone;.86,.2,.62,1;;1
+align;Sim centre;-112,4,-25.62
+prim;Reactor hall floor;;0,0,0;8,16,1;0,0,0;box;hull;@screed;;p,.125,.125,-.5,-.5;1
+prim;floor e;;16,0,0;8,16,1;0,0,0;box;hull;@screed;;p,.125,.125,-.5,-.5;1
+prim;floor n;;8,6,0;8,4,1;0,0,0;box;hull;@screed;;p,.125,.125,-.5,0;1
+prim;floor s;;8,-6,0;8,4,1;0,0,0;box;hull;@screed;;p,.125,.125,-.5,0;1
+prim;floor labyrinth;;17.25,8.69,.375;2.5,1.38,.25;0,0,0;box;hull;@screed;;p,.125,.125,-.1875,-.3275;1
+prim;floor fuel door;;20.64,-5,.375;1.28,4,.25;0,0,0;box;hull;@screed;;p,.125,.125,-.34,.25;1
+prim;wall w;;-4.75,-.06,5.5;1.5,18.88,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.2426,0;1
+prim;wall w high;;-4.75,-.06,17.5;1.5,18.88,14;0,0,0;box;hull;@soffit;;p,.125,.125,.3125,.485;1
+prim;wall s;;8.64,-8.75,5.5;25.28,1.5,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.072,0;1
+prim;wall s high;;8.64,-8.75,17.5;25.28,1.5,14;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,.3125;1
+prim;wall n1;;-3.5,8.69,5.5;1,1.38,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.1496,0;1
+prim;wall n1 high;;-3.5,8.69,17.5;1,1.38,14;0,0,0;box;hull;@soffit;;p,.125,.125,-.375,-.3275;1
+prim;wall n niche back;;.5,9.19,2.1;7,.38,3.2;0,0,0;box;hull;@blockw;;p,.1,.05,-.0876,-.34;1
+prim;wall n niche over;;.5,8.69,7.1;7,1.38,6.8;0,0,0;box;hull;@blockw;;p,.1,.05,-.0876,.16;1
+prim;wall n niche over high;;.5,8.69,17.5;7,1.38,14;0,0,0;box;hull;@soffit;;p,.125,.125,-.375,-.3275;1
+prim;wall n2;;10,8.69,5.5;12,1.38,10;0,0,0;box;hull;@blockw;;p,.1,.05,.3464,0;1
+prim;wall n2 high;;10,8.69,17.5;12,1.38,14;0,0,0;box;hull;@soffit;;p,.125,.125,0,-.3275;1
+prim;wall n over door;;17.25,8.69,6.9;2.5,1.38,7.2;0,0,0;box;hull;@blockw;;p,.1,.05,.0904,.14;1
+prim;wall n over door high;;17.25,8.69,17.5;2.5,1.38,14;0,0,0;box;hull;@soffit;;p,.125,.125,-.1875,-.3275;1
+prim;wall n3;;19.89,8.69,5.5;2.78,1.38,10;0,0,0;box;hull;@blockw;;p,.1,.05,.2454,0;1
+prim;wall n3 high;;19.89,8.69,17.5;2.78,1.38,14;0,0,0;box;hull;@soffit;;p,.125,.125,.4725,-.3275;1
+prim;wall e1;;20.64,7.1,5.5;1.28,1.8,10;0,0,0;box;hull;@blockw;;p,.1,.05,.424,0;1
+prim;wall e1 high;;20.64,7.1,17.5;1.28,1.8,14;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,.275;1
+prim;wall e2;;20.64,5.6,5.5;1.28,1.2,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.4644,0;1
+prim;wall e2 high;;20.64,5.6,11.47;1.28,1.2,1.94;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.1;1
+prim;wall e2 over high;;20.64,5.6,19.75;1.28,1.2,9.5;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.1;1
+prim;wall e3;;20.64,4.5,5.5;1.28,1,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.39,0;1
+prim;wall e3 high;;20.64,4.5,17.5;1.28,1,14;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.375;1
+prim;wall e4;;20.64,.5,5.5;1.28,7,10;0,0,0;box;hull;@blockw;;p,.1,.05,-.328,0;1
+prim;wall e4 high;;20.64,.5,11.675;1.28,7,2.35;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.375;1
+prim;wall e fuel over;;20.64,-3.5,8.1;1.28,1,4.8;0,0,0;box;hull;@blockw;;p,.1,.05,.106,.26;1
+prim;wall e fuel over high;;20.64,-3.5,11.675;1.28,1,2.35;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.375;1
+prim;wall e window over high;;20.64,0,20.1;1.28,8,8.8;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.5;1
+prim;wall e5;;20.64,-5.5,8.1;1.28,3,4.8;0,0,0;box;hull;@blockw;;p,.1,.05,.168,.26;1
+prim;wall e5 high;;20.64,-5.5,17.5;1.28,3,14;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,.125;1
+prim;wall e6;;20.64,-7.5,5.5;1.28,1,10;0,0,0;box;hull;@blockw;;p,.1,.05,.354,0;1
+prim;wall e6 high;;20.64,-7.5,17.5;1.28,1,14;0,0,0;box;hull;@soffit;;p,.125,.125,-.34,-.375;1
+prim;roof;;7.89,-.06,25;26.78,18.88,1;0,0,0;box;hull;@soffit;;p,.125,.125,.4725,.485;1
+prim;shield window;;20.65,0,14.275;.6,8,2.85;0,0,0;box;hull;@glass;;8,2.85,0,0;1
+prim;window frame;;20.01,0,12.75;.1,8.4,.2;0,0,0;box;none;@ink;;8.4,.2,0,0;1
+prim;window frame;;20.01,0,15.8;.1,8.4,.2;0,0,0;box;none;@ink;;8.4,.2,0,0;1
+prim;window frame;;20.01,4.1,14.275;.1,.2,2.85;0,0,0;box;none;@ink;;.2,2.85,0,0;1
+prim;window frame;;20.01,-4.1,14.275;.1,.2,2.85;0,0,0;box;none;@ink;;.2,2.85,0,0;1
+prim;wall labyrinth;;17.2,6.4,2.25;4.4,.4,3.5;0,0,0;box;hull;@blockw;;p,.1,.05,.2008,-.325;1
+prim;cavity floor;;8,0,-22;10,10,1;0,0,0;box;hull;@conc;;2.5,2.5,0,0;1
+prim;cavity w;;3.5,0,-11;1,10,21;0,0,0;box;hull;@conc;;2.5,5.25,0,0;1
+prim;cavity e;;12.5,0,-11;1,10,21;0,0,0;box;hull;@conc;;2.5,5.25,0,0;1
+prim;cavity n;;8,4.5,-11;8,1,21;0,0,0;box;hull;@conc;;2,5.25,0,0;1
+prim;cavity s1;;4.5,-4.5,-11;1,1,21;0,0,0;box;hull;@conc;;.25,5.25,0,0;1
+prim;cavity s2;;11.5,-4.5,-11;1,1,21;0,0,0;box;hull;@conc;;.25,5.25,0,0;1
+prim;cavity s low;;8,-4.5,-17.05;6,1,8.9;0,0,0;box;hull;@conc;;1.5,2.225,0,0;1
+prim;cavity s top;;8,-4.5,-3.8;6,1,6.6;0,0,0;box;hull;@conc;;1.5,1.65,0,0;1
+prim;tunnel floor;;8,-7.27,-12.75;6.6,4.54,.3;0,0,0;box;hull;@conc;;1.65,1.135,0,0;1
+prim;tunnel roof;;8,-7.27,-6.95;6.6,4.54,.3;0,0,0;box;hull;@conc;;1.65,1.135,0,0;1
+prim;tunnel w;;4.85,-7.27,-9.85;.3,4.54,5.5;0,0,0;box;hull;@conc;;1.135,1.375,0,0;1
+prim;tunnel e;;11.15,-7.27,-9.85;.3,4.54,5.5;0,0,0;box;hull;@conc;;1.135,1.375,0,0;1
+rx rccs;cavity cooler;;7.5,3.79,-11.2;7,.38,18.825;0,0,0;mesh;none;@ink/rccs;;1,1,0,0;1
+rx rccs;cavity cooler;;4.21,0,-11.2;7,.38,18.825;0,0,90;mesh;none;@ink/rccs;;1,1,0,0;1
+rx rccs;cavity cooler;;11.79,-.45,-11.2;7,.38,18.825;0,0,270;mesh;none;@ink/rccs;;1,1,0,0;1
+rx rccs;cavity cooler;;8,-3.79,-16.9;7,.38,7.53;0,0,180;mesh;none;@ink/rccs;;1,1,0,0;1
+rx rccs;cavity cooler;;8,-3.79,-3.85;7,.38,5.648;0,0,180;mesh;none;@ink/rccs;;1,1,0,0;1
+rx pedestal;pedestal;;8,0,-17.8;4.9,4.9,7.4;0,0,0;mesh;mesh;@conc;;1,1,0,0;1
+rx ladder;pit ladder;;11.525,3.83,-10.73;1.42,.81,21.5;0,0,270;mesh;none;@bright/grille/m_yellow;;1,1,0,0;1
+rx vessel;reactor vessel;;8,0,-9.465;4.912,4.912,9.27;0,0,270;mesh;hull;@bright/m_yellow/ink/shell;;1,1,0,0;1
+rx ports;reactor ports;;8,-.34,-9.5;6.731,4.649,4.6;0,0,270;mesh;none;@bright/copper/f1/f8/ink/lag;;1,1,0,0;1
+rx drives;reactor drives;;8,0,-4.75;4.561,4.58,2.44;0,0,270;mesh;none;@bright/copper/grille/m_yellow/ink/lampg;;1,1,0,0;1
+rx ducts;reactor ducts;;8,-6.151,-10.675;6.937,5.604,3.75;0,0,270;mesh;none;@f1/f8/ink/lag;;1,1,0,0;1
+rx rod c;Rod C1;;8.623,.36,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodc;;1,1,0,0;1
+rx rod c;Rod C2;;8.623,-.36,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodc;;1,1,0,0;1
+rx rod c;Rod C3;;8,-.72,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodc;;1,1,0,0;1
+rx rod c;Rod C4;;7.377,-.36,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodc;;1,1,0,0;1
+rx rod c;Rod C5;;7.377,.36,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodc;;1,1,0,0;1
+rx rod c;Rod C6;;8,.72,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodc;;1,1,0,0;1
+rx rod s;Rod S1;;8.935,.18,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodx;;1,1,0,0;1
+rx rod s;Rod S2;;8.623,-.72,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodx;;1,1,0,0;1
+rx rod s;Rod S3;;7.688,-.9,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodx;;1,1,0,0;1
+rx rod s;Rod S4;;7.065,-.18,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodx;;1,1,0,0;1
+rx rod s;Rod S5;;7.377,.72,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodx;;1,1,0,0;1
+rx rod s;Rod S6;;8.312,.9,-5.2;.2,.2,3.6;0,0,270;mesh;none;@bright/rodx;;1,1,0,0;1
+rx deck;service deck;;8,0,.003;8,8,1.006;0,0,0;mesh;mesh;@conc/m_yellow/treadp/zone;;1,1,0,0;1
+rx screen;debris screen;;8,0,-.67;5.98,5.98,.06;0,0,0;mesh;mesh;@grille/m_yellow;;1,1,0,0;1
+rx plug;shield plug n;;8,1.495,.118;5.96,2.98,1.26;0,0,0;mesh;mesh;@bright/conc/m_yellow/ink;;1,1,0,0;1
+rx plug;shield plug s;;8,-1.495,.118;5.96,2.98,1.26;0,0,180;mesh;mesh;@bright/conc/m_yellow/ink;;1,1,0,0;1
+prim;ladder hatch;;11.53,3.53,.495;.94,.94,.05;0,0,0;box;hull;@treadp;;.47,.47,0,0;1
+prim;ladder hatch handle;;11.53,3.525,.54;.26,.05,.04;0,0,0;box;none;@amber;;.26,.05,0,0;1
+prim;corbel n;;8,7.6,19.2;24,.8,.6;0,0,0;box;hull;@soffit;;p,.125,.125,-.5,.4;1
+prim;corbel s;;8,-7.6,19.2;24,.8,.6;0,0,0;box;hull;@soffit;;p,.125,.125,-.5,-.4;1
+prim;crane rail n;;8,7.55,19.6;24,.16,.2;0,0,0;box;none;@ink;;24,.2,0,0;1
+prim;crane rail s;;8,-7.55,19.6;24,.16,.2;0,0,0;box;none;@ink;;24,.2,0,0;1
+rx bridge;crane;;3.2,0,17.027;3.5,15.58,10.865;0,0,0;mesh;none;@bright/m_yellow/ink/red;;1,1,0,0;1
+rx wells;dry wells;;-2.4,1.25,.593;1.4,7.1,.185;0,0,0;mesh;mesh;@bright/m_yellow/ink/lampg;;1,1,0,0;1
+rx wells;dry wells;;-.8,1.25,.593;1.4,7.1,.185;0,0,0;mesh;mesh;@bright/m_yellow/ink/lampg;;1,1,0,0;1
+rx wells;dry wells;;.8,1.25,.593;1.4,7.1,.185;0,0,0;mesh;mesh;@bright/m_yellow/ink/lampg;;1,1,0,0;1
+prim;cask rail;;9.14,-4.4,.505;24.28,.08,.05;0,0,0;box;none;@bright;;24.28,.08,0,0;1
+prim;cask rail;;9.14,-5.6,.505;24.28,.08,.05;0,0,0;box;none;@bright;;24.28,.08,0,0;1
+rx cask;transfer cask;;15.6,-5,2.32;3.04,2.28,3.58;0,0,0;mesh;mesh;@bright/m_yellow/ink/red;;1,1,0,0;1
+rx shield door;door fuel;door,heavy,s,-4.60,engfuel,19.778,-5.000,3.360;19.778,-5,3.36;4.64,.444,5.72;0,0,270;mesh;mesh;@bright/conc/m_yellow/ink;;1,1,0,0;1
+prim;shield door rail;;19.68,-2.65,6.005;.12,9.5,.09;0,0,0;box;none;@ink;;.12,9.5,0,0;1
+prim;hazard door;;19.15,-5,.491;.3,4.2,.042;0,0,0;box;none;@amber;;.3,4.2,0,0;1
+prim;sign dry wells;;-3.965,1.3,2.9;1.8,.03,.396;0,0,90;box;none;@rsign;;.1641,.0361,.249,.1323;1
+prim;sign fuel;;19.985,-5,6.55;2.6,.03,.485;0,0,270;box;none;@rsign;;.3301,.0615,-.334,.4038;1
+rx mcu;reactor mcu;;.5,8.535,1.822;6.56,.89,2.644;0,0,0;mesh;hull;@casing/ink/lampa/lampg/lampr/red/rsign;;1,1,0,0;1
+prim;keep clear;;.5,7.21,.491;6.8,.08,.042;0,0,0;box;none;@amber;;6.8,.08,0,0;1
+prim;catwalk landing;;19.3,6.4,12.47;1.4,3.2,.06;0,0,0;box;hull;@treadp;;.7,1.6,0,0;1
+prim;catwalk run;;14.3,7.4,12.47;8.6,1.2,.06;0,0,0;box;hull;@treadp;;4.3,.6,0,0;1
+prim;catwalk balcony;;8,6.9,12.47;4,2.2,.06;0,0,0;box;hull;@treadp;;2,1.1,0,0;1
+prim;catwalk through the wall;;20.65,5.6,12.47;1.3,1.2,.06;0,0,0;box;hull;@treadp;;.65,.6,0,0;1
+prim;catwalk balcony grating;;8,4.6,12.47;4,2.4,.06;0,0,0;box;hull;@grille;;4,2.4,0,0;1
+prim;rail catwalk a;;18.64,5.82,13.02;.024,1.96,1;0,0,0;box;hull;@grille;;1.96,1,0,0;1
+prim;rail catwalk a;;18.64,5.82,13.55;.06,1.96,.06;0,0,0;box;none;@amber;;.06,1.96,0,0;1
+prim;rail catwalk b;;19.3,4.84,13.02;1.4,.024,1;0,0,0;box;hull;@grille;;1.4,1,0,0;1
+prim;rail catwalk b;;19.3,4.84,13.55;1.4,.06,.06;0,0,0;box;none;@amber;;1.4,.06,0,0;1
+prim;rail catwalk c;;14.3,6.84,13.02;8.6,.024,1;0,0,0;box;hull;@grille;;8.6,1,0,0;1
+prim;rail catwalk c;;14.3,6.84,13.55;8.6,.06,.06;0,0,0;box;none;@amber;;8.6,.06,0,0;1
+prim;rail catwalk d;;9.96,5.1,13.02;.024,3.4,1;0,0,0;box;hull;@grille;;3.4,1,0,0;1
+prim;rail catwalk d;;9.96,5.1,13.55;.06,3.4,.06;0,0,0;box;none;@amber;;.06,3.4,0,0;1
+prim;rail catwalk e;;8,3.44,13.02;4,.024,1;0,0,0;box;hull;@grille;;4,1,0,0;1
+prim;rail catwalk e;;8,3.44,13.55;4,.06,.06;0,0,0;box;none;@amber;;4,.06,0,0;1
+prim;rail catwalk f;;6.04,5.74,13.02;.024,4.52,1;0,0,0;box;hull;@grille;;4.52,1,0,0;1
+prim;rail catwalk f;;6.04,5.74,13.55;.06,4.52,.06;0,0,0;box;none;@amber;;.06,4.52,0,0;1
+prim;catwalk bracket;;11,7.45,12.245;.12,1.1,.39;0,0,0;box;none;@ink;;1.1,.39,0,0;1
+prim;catwalk bracket;;13.5,7.45,12.245;.12,1.1,.39;0,0,0;box;none;@ink;;1.1,.39,0,0;1
+prim;catwalk bracket;;16,7.45,12.245;.12,1.1,.39;0,0,0;box;none;@ink;;1.1,.39,0,0;1
+prim;catwalk bracket;;6.3,5.75,12.17;.16,4.5,.54;0,0,0;box;none;@ink;;4.5,.54,0,0;1
+prim;catwalk bracket;;9.7,5.75,12.17;.16,4.5,.54;0,0,0;box;none;@ink;;4.5,.54,0,0;1
+prim;catwalk bracket;;19.1,6.45,12.22;.12,3.1,.44;0,0,0;box;none;@ink;;3.1,.44,0,0;1
+HS door frame;door frame labyrinth;;17.25,8.9,1.9;2.5,.26,2.8;0,0,0;mesh;none;0.48,0.50,0.52/0.12,0.12,0.13;;1,1,0,0;1
+HS door leaf;door labyrinth;door,staff,s,1.11,englabyrinth,16.673,8.896,1.843;16.673,8.896,1.843;1.154,.062,2.677;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door labyrinth;door,staff,s,1.11,englabyrinth,17.827,8.896,1.843;17.827,8.896,1.843;1.154,.062,2.677;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign baffle;;17.2,6.615,2.45;1.7,.03,.352;0,0,180;box;none;@rsign;;.3301,.0684,-.334,.0752;1
+prim;sign way out;;17.25,7.985,3.86;1.9,.03,.354;0,0,0;box;none;@rsign;;.3301,.0615,-.001,.4038;1
+prim;sign plug;;14.6,7.985,2.6;2.2,.03,.456;0,0,0;box;none;@rsign;;.3301,.0684,-.001,.0039;1
+prim;sign plug;;-3.985,-5.6,2.7;2.2,.03,.456;0,0,90;box;none;@rsign;;.3301,.0684,-.001,.0039;1
+prim;sign load;;8,-7.985,2.9;2.2,.03,.456;0,0,180;box;none;@rsign;;.3301,.0684,.332,.0039;1
+prim;sign hall;;8,-7.985,5.7;4.2,.03,.783;0,0,180;box;none;@rsign;;.3301,.0615,-.334,.4683;1
+eng lock board;lock board;;12.2,7.83,1.35;1.6,.3,1.7;0,0,0;mesh;hull;@amber/blue/bright/go/ink/red/white;;1,1,0,0;1
+eng tool chest;tool chest;;6.4,7.45,1.026;.95,.5,1.047;0,0,0;mesh;hull;@amber/bright/ink;;1,1,0,0;1
+eng tool chest;tool chest;;7.6,7.45,1.026;.95,.5,1.047;0,0,0;mesh;hull;@amber/bright/ink;;1,1,0,0;1
+HS cabinet;cabinet;;-3.68,4.8,1.525;.78,.55,2.05;0,0,90;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+HS cabinet;cabinet;;-3.68,3.95,1.525;.78,.55,2.05;0,0,90;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;-1,4.5,23.45;1.477,1.5,2.1;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;-1,-4.5,23.45;1.477,1.5,2.1;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;17,4,23.45;1.477,1.5,2.1;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;17,-4.5,23.45;1.477,1.5,2.1;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;8,-6.6,23.45;1.477,1.5,2.1;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;12,6,23.45;1.477,1.5,2.1;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+prim;light prim;light,lights,1,.97,.92,1.0,20,0.6;0,4,9.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.97,.92,1.0,20,0.6;0,-4,9.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.97,.92,1.0,20,0.6;16,3,9.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.97,.92,1.0,20,0.6;16,-4,9.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.97,.92,1.0,20,0.6;8,0,13.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.97,.92,0.8,13,0.6;8,-6,5.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.97,.92,0.7,13,0.6;8,5.8,4.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.97,.92,0.8,20,0.6;8,0,20.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS lamp;lamp;lit,lights,1,.12;-1,8.5,3.42;1.5,.2,.56;0,0,0;mesh;none;0.30,0.32,0.35/1.00,0.97,0.90;;1,1,0,0;1
+HS lamp;lamp;lit,lights,1,.12;2,8.5,3.42;1.5,.2,.56;0,0,0;mesh;none;0.30,0.32,0.35/1.00,0.97,0.90;;1,1,0,0;1
+prim;light prim;light,lights,1,.97,.92,0.7,7,0.6;.5,6.8,3.1;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.97,.92,0.6,6,0.6;17.2,7.3,2.9;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.66,.36,0.7,11,0.6;6,-2.2,-3;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.66,.36,0.48999999999999994,10,0.6;10.6,2.6,-4.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.66,.36,0.9,11,0.6;6,-1.6,-9.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.66,.36,0.63,10,0.6;10.6,2.6,-11;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.66,.36,0.8,11,0.6;6,-1.6,-18.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.66,.36,0.5599999999999999,10,0.6;10.6,2.6,-20;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.66,.36,0.8,9,0.6;8,-7,-8.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS apc;apc;apc,eng-reactor,24,6.0,60,8.0;-3.928,6.4,2;.44,.14,.64;0,0,90;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1
+HS exit light;exit light labyrinth;lit,exit,1,.10,escape,2,.45;17.25,7.912,3.48;.852,.173,.22;0,0,0;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+HS exit light;exit light catwalk;lit,exit,1,.10,escape,2,.45;19.911,5.6,15.12;.852,.173,.22;0,0,270;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.8,18,0.6;0,0,4.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.8,18,0.6;16,0,4.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.8,18,0.6;8,6,14;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.8,18,0.6;8,0,-8.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

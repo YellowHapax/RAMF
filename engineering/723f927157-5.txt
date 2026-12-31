@@ -1,0 +1,27 @@
+prim;catwalk bracket;;6.3,5.75,12.17;.16,4.5,.54;0,0,0;box;none;@ink;;4.5,.54,0,0;1
+prim;catwalk bracket;;9.7,5.75,12.17;.16,4.5,.54;0,0,0;box;none;@ink;;4.5,.54,0,0;1
+prim;catwalk bracket;;19.1,6.45,12.22;.12,3.1,.44;0,0,0;box;none;@ink;;3.1,.44,0,0;1
+HS door frame;door frame labyrinth;;17.25,8.9,1.9;2.5,.26,2.8;0,0,0;mesh;none;0.48,0.50,0.52/0.12,0.12,0.13;;1,1,0,0;1
+HS door leaf;door labyrinth;door,staff,s,1.11,englabyrinth,16.673,8.896,1.843;16.673,8.896,1.843;1.154,.062,2.677;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door labyrinth;door,staff,s,1.11,englabyrinth,17.827,8.896,1.843;17.827,8.896,1.843;1.154,.062,2.677;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign baffle;;17.2,6.615,2.45;1.7,.03,.352;0,0,180;box;none;@rsign;;.3301,.0684,-.334,.0752;1
+prim;sign way out;;17.25,7.985,3.86;1.9,.03,.354;0,0,0;box;none;@rsign;;.3301,.0615,-.001,.4038;1
+prim;sign plug;;14.6,7.985,2.6;2.2,.03,.456;0,0,0;box;none;@rsign;;.3301,.0684,-.001,.0039;1
+prim;sign plug;;-3.985,-5.6,2.7;2.2,.03,.456;0,0,90;box;none;@rsign;;.3301,.0684,-.001,.0039;1
+prim;sign load;;8,-7.985,2.9;2.2,.03,.456;0,0,180;box;none;@rsign;;.3301,.0684,.332,.0039;1
+prim;sign hall;;8,-7.985,5.7;4.2,.03,.783;0,0,180;box;none;@rsign;;.3301,.0615,-.334,.4683;1
+eng lock board;lock board;;12.2,7.83,1.35;1.6,.3,1.7;0,0,0;mesh;hull;@amber/blue/bright/go/ink/red/white;;1,1,0,0;1
+eng tool chest;tool chest;;6.4,7.45,1.026;.95,.5,1.047;0,0,0;mesh;hull;@amber/bright/ink;;1,1,0,0;1
+eng tool chest;tool chest;;7.6,7.45,1.026;.95,.5,1.047;0,0,0;mesh;hull;@amber/bright/ink;;1,1,0,0;1
+HS cabinet;cabinet;;-3.68,4.8,1.525;.78,.55,2.05;0,0,90;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+HS cabinet;cabinet;;-3.68,3.95,1.525;.78,.55,2.05;0,0,90;mesh;hull;0.60,0.63,0.65/0.24,0.26,0.29/0.88,0.52,0.14/0.30,0.32,0.35;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;-1,4.5,23.45;1.477,1.5,2.1;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;-1,-4.5,23.45;1.477,1.5,2.1;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;17,4,23.45;1.477,1.5,2.1;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;17,-4.5,23.45;1.477,1.5,2.1;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;8,-6.6,23.45;1.477,1.5,2.1;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+eng bay lamp;bay lamp;lit,lights,0,.14;12,6,23.45;1.477,1.5,2.1;0,0,0;mesh;none;@bay/ink;;1,1,0,0;1
+prim;light prim;light,lights,1,.97,.92,1.0,20,0.6;0,4,9.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.97,.92,1.0,20,0.6;0,-4,9.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.97,.92,1.0,20,0.6;16,3,9.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.97,.92,1.0,20,0.6;16,-4,9.5;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

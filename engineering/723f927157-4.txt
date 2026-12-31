@@ -1,0 +1,33 @@
+rx wells;dry wells;;-2.4,1.25,.593;1.4,7.1,.185;0,0,0;mesh;mesh;@bright/m_yellow/ink/lampg;;1,1,0,0;1
+rx wells;dry wells;;-.8,1.25,.593;1.4,7.1,.185;0,0,0;mesh;mesh;@bright/m_yellow/ink/lampg;;1,1,0,0;1
+rx wells;dry wells;;.8,1.25,.593;1.4,7.1,.185;0,0,0;mesh;mesh;@bright/m_yellow/ink/lampg;;1,1,0,0;1
+prim;cask rail;;9.14,-4.4,.505;24.28,.08,.05;0,0,0;box;none;@bright;;24.28,.08,0,0;1
+prim;cask rail;;9.14,-5.6,.505;24.28,.08,.05;0,0,0;box;none;@bright;;24.28,.08,0,0;1
+rx cask;transfer cask;;15.6,-5,2.32;3.04,2.28,3.58;0,0,0;mesh;mesh;@bright/m_yellow/ink/red;;1,1,0,0;1
+rx shield door;door fuel;door,heavy,s,-4.60,engfuel,19.778,-5.000,3.360;19.778,-5,3.36;4.64,.444,5.72;0,0,270;mesh;mesh;@bright/conc/m_yellow/ink;;1,1,0,0;1
+prim;shield door rail;;19.68,-2.65,6.005;.12,9.5,.09;0,0,0;box;none;@ink;;.12,9.5,0,0;1
+prim;hazard door;;19.15,-5,.491;.3,4.2,.042;0,0,0;box;none;@amber;;.3,4.2,0,0;1
+prim;sign dry wells;;-3.965,1.3,2.9;1.8,.03,.396;0,0,90;box;none;@rsign;;.1641,.0361,.249,.1323;1
+prim;sign fuel;;19.985,-5,6.55;2.6,.03,.485;0,0,270;box;none;@rsign;;.3301,.0615,-.334,.4038;1
+rx mcu;reactor mcu;;.5,8.535,1.822;6.56,.89,2.644;0,0,0;mesh;hull;@casing/ink/lampa/lampg/lampr/red/rsign;;1,1,0,0;1
+prim;keep clear;;.5,7.21,.491;6.8,.08,.042;0,0,0;box;none;@amber;;6.8,.08,0,0;1
+prim;catwalk landing;;19.3,6.4,12.47;1.4,3.2,.06;0,0,0;box;hull;@treadp;;.7,1.6,0,0;1
+prim;catwalk run;;14.3,7.4,12.47;8.6,1.2,.06;0,0,0;box;hull;@treadp;;4.3,.6,0,0;1
+prim;catwalk balcony;;8,6.9,12.47;4,2.2,.06;0,0,0;box;hull;@treadp;;2,1.1,0,0;1
+prim;catwalk through the wall;;20.65,5.6,12.47;1.3,1.2,.06;0,0,0;box;hull;@treadp;;.65,.6,0,0;1
+prim;catwalk balcony grating;;8,4.6,12.47;4,2.4,.06;0,0,0;box;hull;@grille;;4,2.4,0,0;1
+prim;rail catwalk a;;18.64,5.82,13.02;.024,1.96,1;0,0,0;box;hull;@grille;;1.96,1,0,0;1
+prim;rail catwalk a;;18.64,5.82,13.55;.06,1.96,.06;0,0,0;box;none;@amber;;.06,1.96,0,0;1
+prim;rail catwalk b;;19.3,4.84,13.02;1.4,.024,1;0,0,0;box;hull;@grille;;1.4,1,0,0;1
+prim;rail catwalk b;;19.3,4.84,13.55;1.4,.06,.06;0,0,0;box;none;@amber;;1.4,.06,0,0;1
+prim;rail catwalk c;;14.3,6.84,13.02;8.6,.024,1;0,0,0;box;hull;@grille;;8.6,1,0,0;1
+prim;rail catwalk c;;14.3,6.84,13.55;8.6,.06,.06;0,0,0;box;none;@amber;;8.6,.06,0,0;1
+prim;rail catwalk d;;9.96,5.1,13.02;.024,3.4,1;0,0,0;box;hull;@grille;;3.4,1,0,0;1
+prim;rail catwalk d;;9.96,5.1,13.55;.06,3.4,.06;0,0,0;box;none;@amber;;.06,3.4,0,0;1
+prim;rail catwalk e;;8,3.44,13.02;4,.024,1;0,0,0;box;hull;@grille;;4,1,0,0;1
+prim;rail catwalk e;;8,3.44,13.55;4,.06,.06;0,0,0;box;none;@amber;;4,.06,0,0;1
+prim;rail catwalk f;;6.04,5.74,13.02;.024,4.52,1;0,0,0;box;hull;@grille;;4.52,1,0,0;1
+prim;rail catwalk f;;6.04,5.74,13.55;.06,4.52,.06;0,0,0;box;none;@amber;;.06,4.52,0,0;1
+prim;catwalk bracket;;11,7.45,12.245;.12,1.1,.39;0,0,0;box;none;@ink;;1.1,.39,0,0;1
+prim;catwalk bracket;;13.5,7.45,12.245;.12,1.1,.39;0,0,0;box;none;@ink;;1.1,.39,0,0;1
+prim;catwalk bracket;;16,7.45,12.245;.12,1.1,.39;0,0,0;box;none;@ink;;1.1,.39,0,0;1

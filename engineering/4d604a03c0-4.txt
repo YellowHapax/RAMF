@@ -1,0 +1,29 @@
+HS door leaf;door helium;door,staff,s,1.07,enghelium,-7.746,0.310,1.325;-7.746,.31,1.325;1.108,.062,2.39;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign reactor;;.55,-1.195,2.125;1.7,.03,.317;0,0,180;box;none;@rsign;;.3301,.0615,-.334,.4683;1
+prim;sign rad;;.55,-1.195,1.625;1.7,.03,.352;0,0,180;box;none;@rsign;;.3301,.0684,-.334,.0752;1
+prim;sign up;;-2.55,1.195,2.325;1.6,.03,.298;0,0,0;box;none;@rsign;;.3301,.0615,-.001,.4038;1
+prim;sign fore;;.65,1.195,2.325;1.6,.03,.298;0,0,0;box;none;@rsign;;.3301,.0615,-.334,.3394;1
+prim;sign corridor;;4.535,.01,2.325;1.7,.03,.317;0,0,270;box;none;@rsign;;.3301,.0615,.332,.4683;1
+prim;sign helium;;-4.535,.31,2.875;1.15,.03,.214;0,0,90;box;none;@rsign;;.3301,.0615,-.001,.4683;1
+prim;sign fuel;;3.55,-12.775,2.885;1.3,.03,.242;0,0,180;box;none;@rsign;;.3301,.0615,-.334,.4038;1
+prim;sign corridor;;3.55,-13.005,2.925;1.3,.03,.242;0,0,0;box;none;@rsign;;.3301,.0615,.332,.4683;1
+prim;sign corridor s;;3.55,-18.575,2.925;1.3,.03,.242;0,0,180;box;none;@rsign;;.3301,.0615,.332,.4683;1
+prim;sign fuel s;;3.55,-18.805,2.885;1.3,.03,.242;0,0,0;box;none;@rsign;;.3301,.0615,-.334,.4038;1
+prim;sign conv;;.265,-24.19,2.895;1.4,.03,.261;0,0,90;box;none;@rsign;;.3301,.0615,.332,.4038;1
+prim;sign shuttle;;18.235,-15.59,5.575;2.4,.03,.447;0,0,270;box;none;@rsign;;.3301,.0615,.332,.3394;1
+prim;wall he n;;-15.15,8.81,3.125;15,.2,6;0,0,0;box;hull;@blockw;;p,.1,.05,.254,-.2;1
+prim;wall he w;;-22.55,3.96,3.125;.2,9.5,6;0,0,0;box;hull;@blockw;;p,.1,.05,.2664,-.2;1
+prim;wall he s;;-15.15,-.89,3.125;15,.2,6;0,0,0;box;hull;@blockw;;p,.1,.05,-.1446,-.2;1
+prim;wall he e over;;-7.75,3.96,4.375;.2,9.5,3.5;0,0,0;box;hull;@blockw;;p,.1,.05,.184,-.075;1
+prim;wall he e;;-7.75,4.81,1.375;.2,7.8,2.5;0,0,0;box;hull;@blockw;;p,.1,.05,.184,-.375;1
+prim;wall he e;;-7.75,-.54,1.375;.2,.5,2.5;0,0,0;box;hull;@blockw;;p,.1,.05,-.258,-.375;1
+prim;ceiling helium;;-15.15,3.96,6.225;15,9.9,.2;0,0,0;box;hull;@soffit;;p,.125,.125,-.5,.1375;1
+he tank;helium tank 1;;-17.75,7.41,1.535;8,1.924,2.82;0,0,0;mesh;mesh;@bright/casing/f5/ink/red;;1,1,0,0;1
+prim;helium header drop;;-16.55,7.41,3.225;.1,.1,.6;0,0,0;cyl;none;@f5;;.157,.3,0,0;1
+he tank;helium tank 2;;-17.75,5.16,1.535;8,1.924,2.82;0,0,0;mesh;mesh;@bright/casing/f5/ink/red;;1,1,0,0;1
+prim;helium header drop;;-16.55,5.16,3.225;.1,.1,.6;0,0,0;cyl;none;@f5;;.157,.3,0,0;1
+he tank;helium tank 3;;-17.75,2.91,1.535;8,1.924,2.82;0,0,0;mesh;mesh;@bright/casing/f5/ink/red;;1,1,0,0;1
+prim;helium header drop;;-16.55,2.91,3.225;.1,.1,.6;0,0,0;cyl;none;@f5;;.157,.3,0,0;1
+prim;helium header;;-16.55,3.66,3.525;.12,.12,7.5;90,0,0;cyl;none;@f5;;.188,3.75,0,0;1
+prim;helium header drop;;-16.55,-.09,3.185;.1,.1,.68;0,0,0;cyl;none;@f5;;.157,.34,0,0;1
+he purifier;helium purifier;;-10.45,7.41,1.65;3.8,1.7,3.05;0,0,0;mesh;mesh;@bright/casing/f4/f5/m_yellow/ink/lampg/screen;;1,1,0,0;1

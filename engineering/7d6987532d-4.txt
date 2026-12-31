@@ -1,0 +1,27 @@
+pwr gen exhaust;gen 3 exhaust;;-6.68,-1.15,4.6;5.2,1.26,4.31;0,0,0;mesh;none;@m_band/m_bellows/m_galv/m_silencer;;1,1,0,0;1
+pwr gen batteries;gen 3 batteries;;-10.13,-1.75,.355;.8,.8,.46;0,0,0;mesh;none;@m_battery/m_battery_terminal/m_tray;;1,1,0,0;1
+pwr gen tank;gen 3 tank;;-9.89,-.35,.85;2.12,1,1.45;0,0,0;mesh;hull;@m_fuel_gauge/m_fuel_pipe/m_fuel_valve/m_tank;;1,1,0,0;1
+prim;exhaust riser;;-8.83,-1.15,8.4;.5,.5,3.45;0,0,0;cyl;none;@duct;;.785,1.725,0,0;1
+prim;cable drop;;-2.83,-.85,5.575;.3,.5,.14;0,0,0;box;none;@steel;;.15,.25,0,0;1
+prim;fuel drop;;-10.23,-.35,2.21;.06,.06,1.27;0,0,0;cyl;none;@amber;;.094,.635,0,0;1
+prim;sign generator 3;;-1.15,-1.15,3.025;1,.04,.226;0,0,90;box;none;@psign;;.1641,.0371,-.084,.2861;1
+prim;sign post;;-1.35,-1.15,2.95;.36,.06,.25;0,0,0;box;none;@steel;;.18,.125,0,0;1
+pwr gen base;gen 4 base;;-4.93,-5.15,.425;8.6,3,.6;0,0,0;mesh;hull;@m_black/m_concrete/m_rubber;;1,1,0,0;1
+pwr gen engine;gen 4 engine;;-6.465,-5.15,1.625;4.87,2.7,1.8;0,0,0;mesh;hull;@m_air_filter/m_black/m_dipstick/m_oil_filter/m_rust/m_yellow;;1,1,0,0;1
+pwr gen alternator;gen 4 alternator;;-2.955,-5.15,3.125;2.15,1.8,4.8;0,0,0;mesh;hull;@m_galv/m_grille/m_yellow;;1,1,0,0;1
+pwr gen panel;gen 4 panel;;-1.43,-5.15,1.775;.7,1.2,2.1;0,0,0;mesh;hull;@m_estop/m_lamp_fault/m_lamp_run/m_lamp_standby/m_loto_hasp/m_screen/m_yellow;;1,1,0,0;1
+pwr gen exhaust;gen 4 exhaust;;-6.68,-5.15,4.6;5.2,1.26,4.31;0,0,0;mesh;none;@m_band/m_bellows/m_galv/m_silencer;;1,1,0,0;1
+pwr gen batteries;gen 4 batteries;;-10.13,-5.75,.355;.8,.8,.46;0,0,0;mesh;none;@m_battery/m_battery_terminal/m_tray;;1,1,0,0;1
+pwr gen tank;gen 4 tank;;-9.89,-4.35,.85;2.12,1,1.45;0,0,0;mesh;hull;@m_fuel_gauge/m_fuel_pipe/m_fuel_valve/m_tank;;1,1,0,0;1
+prim;exhaust riser;;-8.83,-5.15,8.4;.5,.5,3.45;0,0,0;cyl;none;@duct;;.785,1.725,0,0;1
+prim;cable drop;;-2.83,-4.85,5.575;.3,.5,.14;0,0,0;box;none;@steel;;.15,.25,0,0;1
+prim;fuel drop;;-10.23,-4.35,2.21;.06,.06,1.27;0,0,0;cyl;none;@amber;;.094,.635,0,0;1
+prim;sign generator 4;;-1.15,-5.15,3.025;1,.04,.226;0,0,90;box;none;@psign;;.1641,.0371,.0825,.2861;1
+prim;sign post;;-1.35,-5.15,2.95;.36,.06,.25;0,0,0;box;none;@steel;;.18,.125,0,0;1
+prim;fuel main;;-10.23,.2,2.885;.08,.08,15.5;90,0,0;cyl;none;@amber;;.126,7.75,0,0;1
+pwr switchgear;switchgear a;;-9.6,-11.045,1.375;2.4,1.37,2.5;0,0,180;mesh;hull;@desk/go2/ink/psign/red/slatey;;1,1,0,0;1
+pwr switchgear;switchgear a;;-7.15,-11.045,1.375;2.4,1.37,2.5;0,0,180;mesh;hull;@desk/go2/ink/psign/red/slatey;;1,1,0,0;1
+pwr switchgear;switchgear b;;-4.25,-11.045,1.375;2.4,1.37,2.5;0,0,180;mesh;hull;@desk/go2/ink/psign/red/slatey;;1,1,0,0;1
+pwr switchgear;switchgear b;;-1.8,-11.045,1.375;2.4,1.37,2.5;0,0,180;mesh;hull;@desk/go2/ink/psign/red/slatey;;1,1,0,0;1
+prim;sign bus a;;-8.38,-11.735,3.075;1.3,.03,.294;0,0,180;box;none;@psign;;.1641,.0371,.249,.2861;1
+prim;sign bus b;;-4.4,-11.735,3.075;1.3,.03,.294;0,0,180;box;none;@psign;;.1641,.0371,.4155,.2861;1

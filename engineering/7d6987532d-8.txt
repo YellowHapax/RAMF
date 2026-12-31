@@ -1,0 +1,34 @@
+prim;cable smes 1;;1.45,5.3,4.725;.07,.07,3.3;0,90,0;cyl;none;@cable1;;.11,1.65,0,0;1
+prim;cable smes 1;;-.2,5.3,5.985;.07,.07,2.52;0,0,0;cyl;none;@cable1;;.11,1.26,0,0;1
+prim;cable smes 1;;-.2,-2.975,7.245;.07,.07,16.55;90,0,0;cyl;none;@cable1;;.11,8.275,0,0;1
+prim;cable smes 1;;-.75,-11.25,7.245;.07,.07,1.1;0,90,0;cyl;none;@cable1;;.11,.55,0,0;1
+prim;cable smes 1;;-1.3,-11.25,4.935;.07,.07,4.62;0,0,0;cyl;none;@cable1;;.11,2.31,0,0;1
+prim;cable smes 3;;3.1,-10.95,4.305;.07,.07,4.84;0,0,0;cyl;none;@cable1;;.11,2.42,0,0;1
+prim;cable smes 3;;.35,-10.95,6.725;.07,.07,5.5;0,90,0;cyl;none;@cable1;;.11,2.75,0,0;1
+prim;cable smes 3;;-2.4,-10.95,4.675;.07,.07,4.1;0,0,0;cyl;none;@cable1;;.11,2.05,0,0;1
+prim;cable smes 2;;8.3,5.3,3.255;.07,.07,2.74;0,0,0;cyl;none;@cable1;;.11,1.37,0,0;1
+prim;cable smes 2;;4.1,5.3,4.625;.07,.07,8.4;0,90,0;cyl;none;@cable1;;.11,4.2,0,0;1
+prim;cable smes 2;;-.1,5.3,5.935;.07,.07,2.62;0,0,0;cyl;none;@cable1;;.11,1.31,0,0;1
+prim;cable smes 2;;-.1,-3.025,7.245;.07,.07,16.65;90,0,0;cyl;none;@cable1;;.11,8.325,0,0;1
+prim;cable smes 2;;-.65,-11.35,7.245;.07,.07,1.1;0,90,0;cyl;none;@cable1;;.11,.55,0,0;1
+prim;cable smes 2;;-1.2,-11.35,4.935;.07,.07,4.62;0,0,0;cyl;none;@cable1;;.11,2.31,0,0;1
+prim;cable smes 4;;8.3,-11.07,4.245;.07,.07,4.72;0,0,0;cyl;none;@cable1;;.11,2.36,0,0;1
+prim;cable smes 4;;2.89,-11.07,6.605;.07,.07,10.82;0,90,0;cyl;none;@cable1;;.11,5.41,0,0;1
+prim;cable smes 4;;-2.52,-11.07,4.615;.07,.07,3.98;0,0,0;cyl;none;@cable1;;.11,1.99,0,0;1
+prim;cable battery;;10.8,3.15,7.645;.07,.07,.56;0,0,0;cyl;none;@cable1;;.11,.28,0,0;1
+prim;cable battery;;5.4,3.15,7.925;.07,.07,10.8;0,90,0;cyl;none;@cable1;;.11,5.4,0,0;1
+prim;cable battery;;0,3.15,7.585;.07,.07,.68;0,0,0;cyl;none;@cable1;;.11,.34,0,0;1
+prim;cable battery;;0,-4.15,7.245;.07,.07,14.6;90,0,0;cyl;none;@cable1;;.11,7.3,0,0;1
+prim;cable battery;;-1.425,-11.45,7.245;.07,.07,2.85;0,90,0;cyl;none;@cable1;;.11,1.425,0,0;1
+prim;cable battery;;-2.85,-11.45,4.935;.07,.07,4.62;0,0,0;cyl;none;@cable1;;.11,2.31,0,0;1
+prim;cable feeder a;;-9.8,-11.33,5.375;.1,.1,5.5;0,0,0;cyl;none;@cable1;;.157,2.75,0,0;1
+prim;cable feeder a;;-4.85,-11.33,8.125;.1,.1,9.9;0,90,0;cyl;none;@cable1;;.157,4.95,0,0;1
+prim;cable feeder a;;.1,-.34,8.125;.1,.1,21.98;90,0,0;cyl;none;@cable1;;.157,10.99,0,0;1
+prim;cable feeder a;;5.65,10.65,8.125;.1,.1,11.1;0,90,0;cyl;none;@cable1;;.157,5.55,0,0;1
+prim;cable feeder b;;-3.6,-11.27,5.305;.1,.1,5.36;0,0,0;cyl;none;@cable1;;.157,2.68,0,0;1
+prim;cable feeder b;;-1.7,-11.27,7.985;.1,.1,3.8;0,90,0;cyl;none;@cable1;;.157,1.9,0,0;1
+prim;cable feeder b;;.2,-.36,7.985;.1,.1,21.82;90,0,0;cyl;none;@cable1;;.157,10.91,0,0;1
+prim;cable feeder b;;5.7,10.55,7.985;.1,.1,11;0,90,0;cyl;none;@cable1;;.157,5.5,0,0;1
+prim;cable gland;;11.15,10.6,8.025;.1,.5,.6;0,0,0;box;none;@slatey;;.5,.6,0,0;1
+prim;walkway line;;-.45,-.45,.116;.1,17.4,.042;0,0,0;box;none;@amber;;.1,17.4,0,0;1
+prim;walkway line;;.75,-.45,.116;.1,17.4,.042;0,0,0;box;none;@amber;;.1,17.4,0,0;1
