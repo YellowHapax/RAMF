@@ -1,0 +1,32 @@
+prim;light prim;light,lights,1,.95,.86,0.6,8,0.6;-11,-15,-.38;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,8,0.6;-11,-23,-.38;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;gallery deck;;11,-14.35,0;2.8,25.1,.24;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.7,6.275,0,0;1
+prim;rail gallery in;;9.65,-14.35,.64;.024,25.1,1.04;0,0,0;box;hull;@glass;;25.1,1.04,0,0;1
+prim;rail gallery in;;9.65,-14.35,1.183;.06,25.1,.045;0,0,0;box;none;@steel;;.03,12.55,0,0;1
+prim;rail gallery out;;12.35,-14.35,.64;.024,25.1,1.04;0,0,0;box;hull;@glass;;25.1,1.04,0,0;1
+prim;rail gallery out;;12.35,-14.35,1.183;.06,25.1,.045;0,0,0;box;none;@steel;;.03,12.55,0,0;1
+prim;hanger;;9.6,-10,2.195;.08,.08,4.15;0,0,0;box;none;@ink2;;.08,4.15,0,0;1
+prim;hanger;;12.4,-10,2.195;.08,.08,4.15;0,0,0;box;none;@ink2;;.08,4.15,0,0;1
+prim;hanger;;9.6,-18,2.195;.08,.08,4.15;0,0,0;box;none;@ink2;;.08,4.15,0,0;1
+prim;hanger;;12.4,-18,2.195;.08,.08,4.15;0,0,0;box;none;@ink2;;.08,4.15,0,0;1
+hab planter;gallery planting;;9.98,-7.6,.66;2.1,.6,1.08;0,0,90;mesh;hull;@leaf/soil/stone;;1,1,0,0;1
+hab planter;gallery planting;;9.98,-16,.66;2.1,.6,1.08;0,0,90;mesh;hull;@leaf/soil/stone;;1,1,0,0;1
+hab planter;gallery planting;;9.98,-24,.66;2.1,.6,1.08;0,0,90;mesh;hull;@leaf/soil/stone;;1,1,0,0;1
+hab seat;bench;;11.93,-13,.61;2.2,.7,.98;0,0,270;mesh;hull;@cloth/timber;;1,1,0,0;1
+hab table;table;;11.65,-21,.57;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+prim;gallery light;lit,lights,-1,.10;11,-14.6,-.145;.1,24.6,.05;0,0,0;box;none;@lamp;;.1,24.6,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,8,0.6;11,-6,-.38;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,8,0.6;11,-15,-.38;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,8,0.6;11,-23,-.38;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;bridge hanger;;-12.4,1.7,2.195;.1,.1,4.15;0,0,0;box;none;@ink2;;.1,4.15,0,0;1
+prim;bridge hanger;;-12.4,-1.7,2.195;.1,.1,4.15;0,0,0;box;none;@ink2;;.1,4.15,0,0;1
+prim;bridge hanger;;-9.6,1.7,2.195;.1,.1,4.15;0,0,0;box;none;@ink2;;.1,4.15,0,0;1
+prim;bridge hanger;;-9.6,-1.7,2.195;.1,.1,4.15;0,0,0;box;none;@ink2;;.1,4.15,0,0;1
+prim;bridge hanger;;9.6,1.7,2.195;.1,.1,4.15;0,0,0;box;none;@ink2;;.1,4.15,0,0;1
+prim;bridge hanger;;9.6,-1.7,2.195;.1,.1,4.15;0,0,0;box;none;@ink2;;.1,4.15,0,0;1
+prim;bridge hanger;;12.4,1.7,2.195;.1,.1,4.15;0,0,0;box;none;@ink2;;.1,4.15,0,0;1
+prim;bridge hanger;;12.4,-1.7,2.195;.1,.1,4.15;0,0,0;box;none;@ink2;;.1,4.15,0,0;1
+prim;rail bridge edge;;0,-1.75,.64;15.5,.024,1.04;0,0,0;box;hull;@glass;;15.5,1.04,0,0;1
+prim;rail bridge edge;;0,-1.75,1.183;15.5,.06,.045;0,0,0;box;none;@steel;;7.75,.03,0,0;1
+prim;rail bridge edge;;1.2,1.75,.64;22.4,.024,1.04;0,0,0;box;hull;@glass;;22.4,1.04,0,0;1
+prim;rail bridge edge;;1.2,1.75,1.183;22.4,.06,.045;0,0,0;box;none;@steel;;11.2,.03,0,0;1

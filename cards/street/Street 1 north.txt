@@ -1,0 +1,170 @@
+# Street 1 north, v0.1, for room_builder v2.0
+finish;brass;1,.95,.85,1;brass;1
+finish;dark;.2,.21,.23,1;;1
+finish;dbscience;.55,.32,.78,1;;1
+finish;dhcare;.84,.16,.16,1;;1
+finish;edge;.8,.79,.75,1;;1
+finish;falls;.8,.92,.97,.75;falls;.5
+finish;hid;1,1,1,0;;1
+finish;hubwall;1,1,1,1;street wall;.125
+finish;ink2;.1,.11,.13,1;;1
+finish;lamp;1,.94,.82,1;;1
+finish;mirror;.72,.8,.83,1;;1
+finish;plaster;.97,.96,.93,1;plaster;.25
+finish;ssign;1,1,1,1;street signs;0
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;ter;1,1,1,1;terrazzo;.25
+finish;timber;1,1,1,1;timber;.5
+finish;white;.93,.93,.91,1;;1
+align;Sim centre;-20.8,30,-25.245
+prim;Street floor;;0,0,0;10.2,52,.25;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.55,13,0,0;1
+prim;floor east;;25.6,0,0;10.2,52,.25;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.55,13,0,0;1
+prim;floor edge w;;-5.4,0,0;.6,52,.25;0,0,0;box;hull;@stone;;.3,26,0,0;1
+prim;floor edge e;;31,0,0;.6,52,.25;0,0,0;box;hull;@stone;;.3,26,0,0;1
+prim;landing;;12.8,18.7,0;15.4,9.4,.25;0,0,0;box;hull;@timber;;7.7,4.7,0,0;1
+prim;wall west over;;-5.85,.15,6.555;.3,52.3,6.46;0,0,0;box;hull;@hubwall;;p,.0625,.0534,-.281,.1862;1
+prim;wall west;;-5.85,25.4,1.725;.3,1.8,3.2;0,0,0;box;hull;@hubwall;;p,.0625,.0534,-.2594,-.3292;1
+prim;wall west;;-5.85,-3.25,1.725;.3,45.5,3.2;0,0,0;box;hull;@hubwall;;p,.0625,.0534,-.1493,-.3292;1
+prim;wall east over;;31.45,.15,7.155;.3,52.3,5.26;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.1644,.2503;1
+prim;wall east;;31.45,19.4,2.325;.3,13.8,4.4;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.4184,-.2652;1
+prim;wall east;;31.45,1.75,2.325;.3,11.5,4.4;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.1024,-.2652;1
+prim;wall east head;;31.45,-5.8,3.925;.3,3.6,1.2;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.3949,-.0945;1
+prim;wall east;;31.45,-16.8,2.325;.3,18.4,4.4;0,0,0;box;hull;@hubwall;;p,.0625,.0534,-.1788,-.2652;1
+prim;wall north over;;12.8,26.15,7.355;37,.3,4.86;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.4342,.2716;1
+prim;wall north;;10.295,26.15,2.525;31.99,.3,4.8;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.3371,-.2439;1
+prim;wall to Medical until it is built;;-5.95,22,1.725;.1,5,3.2;0,0,0;box;hull;@timber;;2.5,1.6,0,0;1
+prim;wall to the science walk until it is built;;31.55,10,2.325;.1,5,4.4;0,0,0;box;hull;@timber;;2.5,2.2,0,0;1
+prim;wall to the Arcade until it is built;;31.55,-5.8,1.725;.1,3.6,3.2;0,0,0;box;hull;@timber;;1.8,1.6,0,0;1
+prim;wall to Administration until it is built;;28.79,26.25,2.525;5,.1,4.8;0,0,0;box;hull;@timber;;2.5,2.4,0,0;1
+prim;frame medical;;-5.5,24.75,1.95;.4,.5,3.65;0,0,0;box;hull;@dhcare;;.5,3.65,0,0;1
+prim;frame medical;;-5.5,19.25,1.95;.4,.5,3.65;0,0,0;box;hull;@dhcare;;.5,3.65,0,0;1
+prim;frame medical;;-5.5,22,3.55;.4,5,.45;0,0,0;box;hull;@dhcare;;5,.45,0,0;1
+prim;sign door h_care;;-5.66,22,4.325;6.1,.04,.953;0,0,90;box;none;@ssign;;.3086,.0947,-.3452,.4517;1
+prim;frame science;;31.1,12.75,2.55;.4,.5,4.85;0,0,0;box;hull;@dbscience;;.5,4.85,0,0;1
+prim;frame science;;31.1,7.25,2.55;.4,.5,4.85;0,0,0;box;hull;@dbscience;;.5,4.85,0,0;1
+prim;frame science;;31.1,10,4.75;.4,5,.45;0,0,0;box;hull;@dbscience;;5,.45,0,0;1
+prim;sign door b_science;;31.26,10,5.525;6.1,.04,.953;0,0,270;box;none;@ssign;;.3086,.0947,.2886,.4517;1
+prim;sign blade;;31.28,-5.8,4.475;2.4,.04,1.67;0,0,270;box;none;@ssign;;.2236,.3105,-.3877,-.2695;1
+prim;sign door a_admin;;28.2,25.96,5.925;5.9,.04,.936;0,0,0;box;none;@ssign;;.3037,.0947,.2607,.2524;1
+prim;timber;;-5.675,25.51,1.535;.05,.98,2.58;0,0,0;box;none;@timber;;.49,1.29,0,0;1
+prim;timber;;-5.675,-3.51,1.535;.05,44.98,2.58;0,0,0;box;none;@timber;;22.49,1.29,0,0;1
+prim;timber;;31.275,19.51,1.535;.05,12.98,2.58;0,0,0;box;none;@timber;;6.49,1.29,0,0;1
+prim;timber;;31.275,1.75,1.535;.05,10.46,2.58;0,0,0;box;none;@timber;;5.23,1.29,0,0;1
+prim;timber;;31.275,-17.06,1.535;.05,17.88,2.58;0,0,0;box;none;@timber;;8.94,1.29,0,0;1
+prim;light line;lit,lights,-1,.10;-5.655,0,5.92;.09,52,.09;0,0,0;box;none;@lamp;;.09,52,0,0;1
+prim;rib;;-5.54,14,4.81;.32,.44,9.37;0,0,0;box;hull;@plaster;;.11,2.3425,0,0;1
+prim;rib line;;-5.365,14,6.31;.03,.1,6.37;0,0,0;box;none;@brass;;.1,6.37,0,0;1
+prim;rib;;-5.54,-2,4.81;.32,.44,9.37;0,0,0;box;hull;@plaster;;.11,2.3425,0,0;1
+prim;rib line;;-5.365,-2,6.31;.03,.1,6.37;0,0,0;box;none;@brass;;.1,6.37,0,0;1
+prim;rib;;-5.54,-18,4.81;.32,.44,9.37;0,0,0;box;hull;@plaster;;.11,2.3425,0,0;1
+prim;rib line;;-5.365,-18,6.31;.03,.1,6.37;0,0,0;box;none;@brass;;.1,6.37,0,0;1
+prim;ledge;;-5.4,18,6.55;.6,4,.35;0,0,0;box;none;@stone;;.3,2,0,0;1
+prim;ledge;;-5.4,2,6.55;.6,4,.35;0,0,0;box;none;@stone;;.3,2,0,0;1
+prim;ledge;;-5.4,-14,6.55;.6,4,.35;0,0,0;box;none;@stone;;.3,2,0,0;1
+prim;light line;lit,lights,-1,.10;31.255,0,5.92;.09,52,.09;0,0,0;box;none;@lamp;;.09,52,0,0;1
+prim;rib;;31.14,14,4.81;.32,.44,9.37;0,0,0;box;hull;@plaster;;.11,2.3425,0,0;1
+prim;rib line;;30.965,14,6.31;.03,.1,6.37;0,0,0;box;none;@brass;;.1,6.37,0,0;1
+prim;rib;;31.14,-2,4.81;.32,.44,9.37;0,0,0;box;hull;@plaster;;.11,2.3425,0,0;1
+prim;rib line;;30.965,-2,6.31;.03,.1,6.37;0,0,0;box;none;@brass;;.1,6.37,0,0;1
+prim;rib;;31.14,-18,4.81;.32,.44,9.37;0,0,0;box;hull;@plaster;;.11,2.3425,0,0;1
+prim;rib line;;30.965,-18,6.31;.03,.1,6.37;0,0,0;box;none;@brass;;.1,6.37,0,0;1
+prim;ledge;;31,18,6.55;.6,4,.35;0,0,0;box;none;@stone;;.3,2,0,0;1
+prim;ledge;;31,2,6.55;.6,4,.35;0,0,0;box;none;@stone;;.3,2,0,0;1
+prim;ledge;;31,-14,6.55;.6,4,.35;0,0,0;box;none;@stone;;.3,2,0,0;1
+prim;column;;.1,22,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
+prim;column band;;.1,22,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
+prim;column arm;;1.05,22,8.07;2.331,.2,.22;0,-35,0;box;none;@plaster;;1,1,0,0;1
+prim;column arm;;-.55,21.988,8.07;1.874,.2,.22;0,46,0;box;none;@plaster;;1,1,0,0;1
+prim;column;;.1,14,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
+prim;column band;;.1,14,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
+prim;column arm;;1.05,14,8.07;2.331,.2,.22;0,-35,0;box;none;@plaster;;1,1,0,0;1
+prim;column arm;;-.55,13.988,8.07;1.874,.2,.22;0,46,0;box;none;@plaster;;1,1,0,0;1
+prim;column;;.1,6,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
+prim;column band;;.1,6,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
+prim;column arm;;1.05,6,8.07;2.331,.2,.22;0,-35,0;box;none;@plaster;;1,1,0,0;1
+prim;column arm;;-.55,5.988,8.07;1.874,.2,.22;0,46,0;box;none;@plaster;;1,1,0,0;1
+prim;column;;.1,-2,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
+prim;column band;;.1,-2,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
+prim;column arm;;1.05,-2,8.07;2.331,.2,.22;0,-35,0;box;none;@plaster;;1,1,0,0;1
+prim;column arm;;-.55,-2.012,8.07;1.874,.2,.22;0,46,0;box;none;@plaster;;1,1,0,0;1
+prim;column;;.1,-10,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
+prim;column band;;.1,-10,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
+prim;column arm;;1.05,-10,8.07;2.331,.2,.22;0,-35,0;box;none;@plaster;;1,1,0,0;1
+prim;column arm;;-.55,-10.012,8.07;1.874,.2,.22;0,46,0;box;none;@plaster;;1,1,0,0;1
+prim;column;;.1,-18,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
+prim;column band;;.1,-18,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
+prim;column arm;;1.05,-18,8.07;2.331,.2,.22;0,-35,0;box;none;@plaster;;1,1,0,0;1
+prim;column arm;;-.55,-18.012,8.07;1.874,.2,.22;0,46,0;box;none;@plaster;;1,1,0,0;1
+prim;column;;25.5,22,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
+prim;column band;;25.5,22,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
+prim;column arm;;24.55,22,8.07;2.331,.2,.22;0,35,0;box;none;@plaster;;1,1,0,0;1
+prim;column arm;;26.15,21.988,8.07;1.874,.2,.22;0,-46,0;box;none;@plaster;;1,1,0,0;1
+prim;column;;25.5,14,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
+prim;column band;;25.5,14,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
+prim;column arm;;24.55,14,8.07;2.331,.2,.22;0,35,0;box;none;@plaster;;1,1,0,0;1
+prim;column arm;;26.15,13.988,8.07;1.874,.2,.22;0,-46,0;box;none;@plaster;;1,1,0,0;1
+prim;column;;25.5,6,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
+prim;column band;;25.5,6,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
+prim;column arm;;24.55,6,8.07;2.331,.2,.22;0,35,0;box;none;@plaster;;1,1,0,0;1
+prim;column arm;;26.15,5.988,8.07;1.874,.2,.22;0,-46,0;box;none;@plaster;;1,1,0,0;1
+prim;column;;25.5,-2,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
+prim;column band;;25.5,-2,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
+prim;column arm;;24.55,-2,8.07;2.331,.2,.22;0,35,0;box;none;@plaster;;1,1,0,0;1
+prim;column arm;;26.15,-2.012,8.07;1.874,.2,.22;0,-46,0;box;none;@plaster;;1,1,0,0;1
+prim;column;;25.5,-10,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
+prim;column band;;25.5,-10,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
+prim;column arm;;24.55,-10,8.07;2.331,.2,.22;0,35,0;box;none;@plaster;;1,1,0,0;1
+prim;column arm;;26.15,-10.012,8.07;1.874,.2,.22;0,-46,0;box;none;@plaster;;1,1,0,0;1
+prim;column;;25.5,-18,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
+prim;column band;;25.5,-18,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
+prim;column arm;;24.55,-18,8.07;2.331,.2,.22;0,35,0;box;none;@plaster;;1,1,0,0;1
+prim;column arm;;26.15,-18.012,8.07;1.874,.2,.22;0,-46,0;box;none;@plaster;;1,1,0,0;1
+prim;falls;;12.8,25.94,3.01;14.6,.08,7.03;0,0,0;box;none;@falls;;2,1,0,0;1
+prim;falls head;;12.8,25.6,6.775;15.2,.8,.5;0,0,0;box;hull;@steel;;7.6,.4,0,0;1
+prim;falls step;;6.4,25.79,.985;.8,.22,.12;0,0,0;box;none;@stone;;.4,.11,0,0;1
+prim;falls step;;8.3,25.73,2.335;.8,.34,.12;0,0,0;box;none;@stone;;.4,.17,0,0;1
+prim;falls step;;10.2,25.67,3.685;.8,.46,.12;0,0,0;box;none;@stone;;.4,.23,0,0;1
+prim;falls step;;12.1,25.79,5.035;.8,.22,.12;0,0,0;box;none;@stone;;.4,.11,0,0;1
+prim;falls step;;14,25.73,.985;.8,.34,.12;0,0,0;box;none;@stone;;.4,.17,0,0;1
+prim;falls step;;15.9,25.67,2.335;.8,.46,.12;0,0,0;box;none;@stone;;.4,.23,0,0;1
+prim;falls step;;17.8,25.79,3.685;.8,.22,.12;0,0,0;box;none;@stone;;.4,.11,0,0;1
+prim;falls step;;19.7,25.73,5.035;.8,.34,.12;0,0,0;box;none;@stone;;.4,.17,0,0;1
+prim;wall restroom;;21.1,-22,1.575;.2,7.8,2.9;0,0,0;box;hull;@plaster;;1.95,.725,0,0;1
+prim;wall restroom over;;25.1,-22,2.812;.2,7.8,.425;0,0,0;box;hull;@plaster;;1.95,.106,0,0;1
+prim;wall restroom;;25.1,-18.81,1.363;.2,1.42,2.475;0,0,0;box;hull;@plaster;;.355,.619,0,0;1
+prim;wall restroom;;25.1,-22.335,1.363;.2,3.23,2.475;0,0,0;box;hull;@plaster;;.808,.619,0,0;1
+prim;wall restroom;;25.1,-25.525,1.363;.2,.75,2.475;0,0,0;box;hull;@plaster;;.188,.619,0,0;1
+prim;wall restroom;;23.1,-18.2,1.575;3.8,.2,2.9;0,0,0;box;hull;@plaster;;.95,.725,0,0;1
+prim;wall restroom;;23.1,-22,1.575;3.8,.2,2.9;0,0,0;box;hull;@plaster;;.95,.725,0,0;1
+prim;wall restroom;;23.1,-25.8,1.575;3.8,.2,2.9;0,0,0;box;hull;@plaster;;.95,.725,0,0;1
+prim;restroom roof;;23.1,-22,3.125;4.5,8.1,.2;0,0,0;box;hull;@plaster;;1.125,2.025,0,0;1
+hab stalls;stalls;;21.9,-20.1,1.15;3.04,1.4,2.05;0,0,90;mesh;mesh;@steel/timber/white;;1,1,0,0;1
+hab basins;basins;;23.815,-18.57,1.425;2.318,.54,1.5;0,0,0;mesh;none;@lamp/mirror/steel/stone/timber/white;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;23.1,-20.1,2.975;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,5,0.6;23.1,-20.1,2.525;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab stalls;stalls;;21.9,-23.9,1.15;3.04,1.4,2.05;0,0,90;mesh;mesh;@steel/timber/white;;1,1,0,0;1
+hab basins;basins;;23.815,-25.43,1.425;2.318,.54,1.5;0,0,180;mesh;none;@lamp/mirror/steel/stone/timber/white;;1,1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;23.1,-23.9,2.975;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,5,0.6;23.1,-23.9,2.525;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab frame;door frame;;25.1,-20.045,1.363;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;door wc118;door,home,s,1.05,wc118,25.100,-20.120,1.328;25.1,-20.12,1.328;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+hab frame;door frame;;25.1,-24.475,1.363;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;door wc123;door,home,s,1.05,wc123,25.100,-24.550,1.328;25.1,-24.55,1.328;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+prim;sign wc;;25.22,-22,2.775;1.6,.04,.41;0,0,90;box;none;@ssign;;.1211,.0605,-.2905,-.0781;1
+prim;terminal;;-5.6,2,1.525;.1,.9,.9;0,0,0;box;none;@ink2;;.9,.9,0,0;1
+prim;sign terminal0;;-5.53,2,1.545;.8,.04,.8;0,0,90;box;none;@ssign;;.124,.248,.0918,-.2383;1
+prim;terminal;;-5.6,-23,1.525;.1,.9,.9;0,0,0;box;none;@ink2;;.9,.9,0,0;1
+prim;sign terminal1;;-5.53,-23,1.545;.8,.04,.8;0,0,90;box;none;@ssign;;.124,.248,.2188,-.2383;1
+prim;terminal;;31.2,-.6,1.525;.1,.9,.9;0,0,0;box;none;@ink2;;.9,.9,0,0;1
+prim;sign terminal0;;31.13,-.6,1.545;.8,.04,.8;0,0,270;box;none;@ssign;;.124,.248,.0918,-.2383;1
+prim;sign fire;;-5.63,-15,1.525;1.05,.04,1.14;0,0,90;box;none;@ssign;;.0674,.1465,.3213,-.1211;1
+prim;sign aid;;31.23,18,1.525;1.05,.04,1.14;0,0,270;box;none;@ssign;;.0674,.1465,.3916,-.1211;1
+prim;sign fire;;31.23,-14,1.525;1.05,.04,1.14;0,0,270;box;none;@ssign;;.0674,.1465,.3213,-.1211;1
+HS apc;apc;apc,street-1,6,10,26,5,12;-5.578,6,1.625;.44,.14,.64;0,0,90;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.8,18,0.6;-2.8,18,4.325;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.8,18,0.6;28.4,18,4.325;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.8,18,0.6;-2.8,2,4.325;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.8,18,0.6;28.4,2,4.325;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.8,18,0.6;-2.8,-14,4.325;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.8,18,0.6;28.4,-14,4.325;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

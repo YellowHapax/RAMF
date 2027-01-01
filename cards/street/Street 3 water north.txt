@@ -1,0 +1,84 @@
+# Street 3 water north, v0.1, for room_builder v2.0
+finish;brass;1,.95,.85,1;brass;1
+finish;falls;.8,.92,.97,.75;falls;.5
+finish;glass;.62,.8,.84,.28;;1
+finish;hubwater;.75,.9,.95,.62;street water;.2
+finish;ink2;.1,.11,.13,1;;1
+finish;lamp;1,.94,.82,1;;1
+finish;mosaic;1,1,1,1;basin mosaic;.25
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+align;Sim centre;-8,30,-26.46
+prim;Street water bed;;0,0,0;15.4,52,.12;0,0,0;box;hull;@mosaic;;3.85,13,0,0;1
+prim;water;;0,0,.675;15.4,52,.07;0,0,0;box;none;@hubwater;;3.08,10.4,0,0;1
+prim;channel side;;-7.8,0,.514;.2,52,1.148;0,0,0;box;hull;@stone;;26,.574,0,0;1
+prim;channel side;;7.8,0,.514;.2,52,1.148;0,0,0;box;hull;@stone;;26,.574,0,0;1
+prim;deck;;0,-5.15,1.02;6.6,38.3,.2;0,0,0;box;hull;@ink2;;6.6,38.3,0,0;1
+prim;deck plate;;-3.175,-5.15,1.23;.25,38.3,.22;0,0,0;box;hull;@steel;;.125,19.15,0,0;1
+prim;deck plate;;-1.2,-5.15,1.23;.5,38.3,.22;0,0,0;box;hull;@steel;;.25,19.15,0,0;1
+prim;deck plate;;1.2,-5.15,1.23;.5,38.3,.22;0,0,0;box;hull;@steel;;.25,19.15,0,0;1
+prim;deck plate;;3.175,-5.15,1.23;.25,38.3,.22;0,0,0;box;hull;@steel;;.125,19.15,0,0;1
+prim;glass path;;0,-5.15,1.289;1.9,38.3,.098;0,0,0;box;hull;@glass;;1.9,38.3,0,0;1
+prim;path light;lit,lights,-1,.12;-.905,-5.15,1.175;.05,38.3,.07;0,0,0;box;none;@lamp;;38.3,.07,0,0;1
+prim;path light;lit,lights,-1,.12;.905,-5.15,1.175;.05,38.3,.07;0,0,0;box;none;@lamp;;38.3,.07,0,0;1
+prim;path bar;;0,9.213,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;path bar;;0,4.425,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;path bar;;0,-.362,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;path bar;;0,-5.15,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;path bar;;0,-9.938,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;path bar;;0,-14.725,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;path bar;;0,-19.512,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;deck pier;;0,10,.49;5.2,.5,.86;0,0,0;box;none;@stone;;2.6,.43,0,0;1
+prim;deck pier;;0,-.1,.49;5.2,.5,.86;0,0,0;box;none;@stone;;2.6,.43,0,0;1
+prim;deck pier;;0,-10.2,.49;5.2,.5,.86;0,0,0;box;none;@stone;;2.6,.43,0,0;1
+prim;deck pier;;0,-20.3,.49;5.2,.5,.86;0,0,0;box;none;@stone;;2.6,.43,0,0;1
+prim;comb plate;;-2.25,13.84,1.236;1.6,.32,.232;0,0,0;box;hull;@brass;;1.6,.32,0,0;1
+prim;comb plate;;-2.25,-24.14,1.236;1.6,.32,.232;0,0,0;box;hull;@brass;;1.6,.32,0,0;1
+prim;walkway side;;-3.15,-5.15,1.42;.18,38.1,.16;0,0,0;box;hull;@ink2;;.18,38.1,0,0;1
+prim;walkway glass;;-3.15,-5.15,1.885;.03,37.7,.77;0,0,0;box;hull;@glass;;37.7,.77,0,0;1
+prim;walkway handrail;;-3.15,-5.15,2.31;.1,37.9,.08;0,0,0;box;none;@ink2;;.1,37.9,0,0;1
+prim;walkway side;;-1.35,-5.15,1.42;.18,38.1,.16;0,0,0;box;hull;@ink2;;.18,38.1,0,0;1
+prim;walkway glass;;-1.35,-5.15,1.885;.03,37.7,.77;0,0,0;box;hull;@glass;;37.7,.77,0,0;1
+prim;walkway handrail;;-1.35,-5.15,2.31;.1,37.9,.08;0,0,0;box;none;@ink2;;.1,37.9,0,0;1
+prim;comb plate;;2.25,13.84,1.236;1.6,.32,.232;0,0,0;box;hull;@brass;;1.6,.32,0,0;1
+prim;comb plate;;2.25,-24.14,1.236;1.6,.32,.232;0,0,0;box;hull;@brass;;1.6,.32,0,0;1
+prim;walkway side;;1.35,-5.15,1.42;.18,38.1,.16;0,0,0;box;hull;@ink2;;.18,38.1,0,0;1
+prim;walkway glass;;1.35,-5.15,1.885;.03,37.7,.77;0,0,0;box;hull;@glass;;37.7,.77,0,0;1
+prim;walkway handrail;;1.35,-5.15,2.31;.1,37.9,.08;0,0,0;box;none;@ink2;;.1,37.9,0,0;1
+prim;walkway side;;3.15,-5.15,1.42;.18,38.1,.16;0,0,0;box;hull;@ink2;;.18,38.1,0,0;1
+prim;walkway glass;;3.15,-5.15,1.885;.03,37.7,.77;0,0,0;box;hull;@glass;;37.7,.77,0,0;1
+prim;walkway handrail;;3.15,-5.15,2.31;.1,37.9,.08;0,0,0;box;none;@ink2;;.1,37.9,0,0;1
+prim;fountain;;-5.5,4,.45;.84,.84,.78;0,0,0;cyl;none;@stone;;1.319,.39,0,0;1
+prim;fountain jet;;-5.5,4,1.84;.14,.14,2;0,0,0;cyl;none;@falls;;.22,1,0,0;1
+prim;fountain;;-5.5,-8,.45;.84,.84,.78;0,0,0;cyl;none;@stone;;1.319,.39,0,0;1
+prim;fountain jet;;-5.5,-8,1.84;.14,.14,2;0,0,0;cyl;none;@falls;;.22,1,0,0;1
+prim;fountain;;-5.5,-20,.45;.84,.84,.78;0,0,0;cyl;none;@stone;;1.319,.39,0,0;1
+prim;fountain jet;;-5.5,-20,1.84;.14,.14,2;0,0,0;cyl;none;@falls;;.22,1,0,0;1
+prim;fountain;;5.5,4,.45;.84,.84,.78;0,0,0;cyl;none;@stone;;1.319,.39,0,0;1
+prim;fountain jet;;5.5,4,1.84;.14,.14,2;0,0,0;cyl;none;@falls;;.22,1,0,0;1
+prim;fountain;;5.5,-8,.45;.84,.84,.78;0,0,0;cyl;none;@stone;;1.319,.39,0,0;1
+prim;fountain jet;;5.5,-8,1.84;.14,.14,2;0,0,0;cyl;none;@falls;;.22,1,0,0;1
+prim;fountain;;5.5,-20,.45;.84,.84,.78;0,0,0;cyl;none;@stone;;1.319,.39,0,0;1
+prim;fountain jet;;5.5,-20,1.84;.14,.14,2;0,0,0;cyl;none;@falls;;.22,1,0,0;1
+prim;rail water;;-7.75,24.25,1.86;.024,1.7,1.04;0,0,0;box;hull;@glass;;1.7,1.04,0,0;1
+prim;rail water;;-7.75,24.25,2.402;.06,1.7,.045;0,0,0;box;none;@steel;;.03,.85,0,0;1
+prim;rail water;;-7.75,-6.4,1.86;.024,40.8,1.04;0,0,0;box;hull;@glass;;40.8,1.04,0,0;1
+prim;rail water;;-7.75,-6.4,2.402;.06,40.8,.045;0,0,0;box;none;@steel;;.03,20.4,0,0;1
+prim;rail water;;7.75,24.25,1.86;.024,1.7,1.04;0,0,0;box;hull;@glass;;1.7,1.04,0,0;1
+prim;rail water;;7.75,24.25,2.402;.06,1.7,.045;0,0,0;box;none;@steel;;.03,.85,0,0;1
+prim;rail water;;7.75,-6.4,1.86;.024,40.8,1.04;0,0,0;box;hull;@glass;;40.8,1.04,0,0;1
+prim;rail water;;7.75,-6.4,2.402;.06,40.8,.045;0,0,0;box;none;@steel;;.03,20.4,0,0;1
+prim;rail falls;;0,23.35,1.86;15.4,.024,1.04;0,0,0;box;hull;@glass;;15.4,1.04,0,0;1
+prim;rail falls;;0,23.35,2.402;15.4,.06,.045;0,0,0;box;none;@steel;;7.7,.03,0,0;1
+prim;rail landing;;-5.5,14.05,1.86;4.4,.024,1.04;0,0,0;box;hull;@glass;;4.4,1.04,0,0;1
+prim;rail landing;;-5.5,14.05,2.402;4.4,.06,.045;0,0,0;box;none;@steel;;2.2,.03,0,0;1
+prim;rail landing;;5.5,14.05,1.86;4.4,.024,1.04;0,0,0;box;hull;@glass;;4.4,1.04,0,0;1
+prim;rail landing;;5.5,14.05,2.402;4.4,.06,.045;0,0,0;box;none;@steel;;2.2,.03,0,0;1
+prim;rail island;;-4.45,-24.35,1.86;2.3,.024,1.04;0,0,0;box;hull;@glass;;2.3,1.04,0,0;1
+prim;rail island;;-4.45,-24.35,2.402;2.3,.06,.045;0,0,0;box;none;@steel;;1.15,.03,0,0;1
+prim;rail island;;4.45,-24.35,1.86;2.3,.024,1.04;0,0,0;box;hull;@glass;;2.3,1.04,0,0;1
+prim;rail island;;4.45,-24.35,2.402;2.3,.06,.045;0,0,0;box;none;@steel;;1.15,.03,0,0;1
+prim;rail island;;-5.55,-25.55,1.86;.024,2.5,1.04;0,0,0;box;hull;@glass;;2.5,1.04,0,0;1
+prim;rail island;;-5.55,-25.55,2.402;.06,2.5,.045;0,0,0;box;none;@steel;;.03,1.25,0,0;1
+prim;rail island;;5.55,-25.55,1.86;.024,2.5,1.04;0,0,0;box;hull;@glass;;2.5,1.04,0,0;1
+prim;rail island;;5.55,-25.55,2.402;.06,2.5,.045;0,0,0;box;none;@steel;;.03,1.25,0,0;1

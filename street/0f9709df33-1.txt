@@ -1,0 +1,17 @@
+finish;brass;1,.95,.85,1;brass;1
+finish;edge;.8,.79,.75,1;;1
+finish;glass;.62,.8,.84,.28;;1
+finish;hid;1,1,1,0;;1
+finish;lamp;1,.94,.82,1;;1
+finish;plaster;.97,.96,.93,1;plaster;.25
+finish;steel;.42,.44,.46,1;steel;.5
+finish;ter;1,1,1,1;terrazzo;.25
+align;Sim centre;3.2,-16.775,-25.155
+prim;Street lift car B;car,strB,0,5.20;0,0,0;1.94,2.05,.1;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.485,.5125,0,0;1
+prim;car roof;;0,0,2.415;1.94,2.05,.08;0,0,0;box;hull;@steel;;.97,1.025,0,0;1
+prim;car side;;-.955,0,1.205;.03,2.05,2.34;0,0,0;box;hull;@glass;;2.05,2.34,0,0;1
+prim;car side;;.955,0,1.205;.03,2.05,2.34;0,0,0;box;hull;@glass;;2.05,2.34,0,0;1
+prim;car back;;0,-1.01,1.205;1.88,.03,2.34;0,0,0;box;hull;@glass;;1.88,2.34,0,0;1
+prim;car lamp;lit,lights,-1,.06;0,0,2.35;1.14,1.25,.03;0,0,0;box;none;@lamp;;1.14,1.25,0,0;1
+prim;car light;light,lights,1,.95,.86,.7,4,.6;0,0,2.185;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;car panel;;.93,0,1.285;.02,.3,.4;0,0,0;box;none;@brass;;.3,.4,0,0;1

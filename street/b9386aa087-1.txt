@@ -1,0 +1,44 @@
+finish;brass;1,.95,.85,1;brass;1
+finish;dark;.2,.21,.23,1;;1
+finish;ddchapel;.96,.86,.42,1;;1
+finish;dehomes;.1,.62,.64,1;;1
+finish;dfbar;.88,.36,.62,1;;1
+finish;dgworks;.95,.55,.1,1;;1
+finish;edge;.8,.79,.75,1;;1
+finish;hid;1,1,1,0;;1
+finish;hubwall;1,1,1,1;street wall;.125
+finish;ink2;.1,.11,.13,1;;1
+finish;lamp;1,.94,.82,1;;1
+finish;mirror;.72,.8,.83,1;;1
+finish;plaster;.97,.96,.93,1;plaster;.25
+finish;ssign;1,1,1,1;street signs;0
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;ter;1,1,1,1;terrazzo;.25
+finish;timber;1,1,1,1;timber;.5
+finish;white;.93,.93,.91,1;;1
+align;Sim centre;-20.8,-22,-25.245
+prim;Street floor;;0,0,0;10.2,52,.25;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.55,13,0,0;1
+prim;floor east;;25.6,0,0;10.2,52,.25;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;2.55,13,0,0;1
+prim;floor edge w;;-5.4,0,0;.6,52,.25;0,0,0;box;hull;@stone;;.3,26,0,0;1
+prim;floor edge e;;31,0,0;.6,52,.25;0,0,0;box;hull;@stone;;.3,26,0,0;1
+prim;landing;;12.8,-23.7,0;15.4,4.6,.25;0,0,0;box;hull;@timber;;7.7,2.3,0,0;1
+prim;landing;;12.8,22.7,0;11.2,10,.25;0,0,0;box;hull;@timber;;5.6,5,0,0;1
+prim;landing;;6.15,22.7,0;2.1,5,.25;0,0,0;box;hull;@timber;;1.05,2.5,0,0;1
+prim;landing;;19.45,22.7,0;2.1,5,.25;0,0,0;box;hull;@timber;;1.05,2.5,0,0;1
+prim;wall west over;;-5.85,0,6.555;.3,52,6.46;0,0,0;box;hull;@hubwall;;p,.0625,.0534,-.2602,.1862;1
+prim;wall west;;-5.85,23.56,1.725;.3,4.88,3.2;0,0,0;box;hull;@hubwall;;p,.0625,.0534,-.1731,-.3292;1
+prim;wall west head;;-5.85,20.495,2.825;.3,1.25,1;0,0,0;box;hull;@hubwall;;p,.0625,.0534,-.0544,-.2118;1
+prim;wall west;;-5.85,13.155,1.725;.3,13.43,3.2;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.2301,-.3292;1
+prim;wall west;;-5.85,-12.385,1.725;.3,27.23,3.2;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.2197,-.3292;1
+prim;wall east over;;31.45,0,6.655;.3,52,6.26;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.1852,.1969;1
+prim;wall east;;31.45,24.125,1.825;.3,3.75,3.4;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.2503,-.3186;1
+prim;wall east head;;31.45,21.64,2.925;.3,1.22,1.2;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.3466,-.2012;1
+prim;wall east;;31.45,18.305,1.825;.3,5.45,3.4;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.4759,-.3186;1
+prim;wall east head;;31.45,13.56,3.425;.3,4.04,.2;0,0,0;box;hull;@hubwall;;p,.0625,.0534,-.3403,-.1478;1
+prim;wall east;;31.45,.935,1.825;.3,21.21,3.4;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.149,-.3186;1
+prim;wall east head;;31.45,-10.68,3.025;.3,2.02,1;0,0,0;box;hull;@hubwall;;p,.0625,.0534,-.401,-.1905;1
+prim;wall east;;31.45,-17.347,1.825;.3,11.315,3.4;0,0,0;box;hull;@hubwall;;p,.0625,.0534,-.1426,-.3186;1
+prim;wall east;;31.45,-25.898,1.825;.3,.205,3.4;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.1887,-.3186;1
+prim;wall south over;;12.8,-25.85,7.955;37,.3,3.66;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.4642,.3356;1
+prim;wall south head;;-3.2,-25.85,5.525;5,.3,1.2;0,0,0;box;hull;@hubwall;;p,.0625,.0534,-.1558,.0763;1

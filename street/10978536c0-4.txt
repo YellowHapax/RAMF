@@ -1,0 +1,2 @@
+hab palm;palm;;23.32,-23.9,.409;4.16,4.482,6.817;0,0,60;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;23.22,-38.3,-.116;3.52,3.792,5.768;0,0,150;mesh;none;@leaf/soil/stone;;1,1,0,0;1

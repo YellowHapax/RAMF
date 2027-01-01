@@ -1,0 +1,159 @@
+# Hub 2 water and gateway, v0.2, for room_builder v2.0
+finish;daadmin;.16,.3,.68,1;;1
+finish;darcade;1,.36,.66,1;;1
+finish;dbscience;.55,.32,.78,1;;1
+finish;dcpark;.3,.68,.28,1;;1
+finish;ddchapel;.96,.86,.42,1;;1
+finish;dehomes;.1,.62,.64,1;;1
+finish;dfbar;.88,.36,.62,1;;1
+finish;dgworks;.95,.55,.1,1;;1
+finish;dhcare;.84,.16,.16,1;;1
+finish;edge;.8,.79,.75,1;;1
+finish;falls;.8,.92,.97,.75;falls;.5
+finish;glass;.62,.8,.84,.28;;1
+finish;go;.35,.88,.52,1;;1
+finish;hid;1,1,1,0;;1
+finish;hubwater;.75,.9,.95,.62;street water;.2
+finish;ink2;.1,.11,.13,1;;1
+finish;lamp;1,.94,.82,1;;1
+finish;leaf;1,1,1,1;foliage;0
+finish;mosaic;1,1,1,1;basin mosaic;.25
+finish;plaster;.97,.96,.93,1;plaster;.25
+finish;soil;.3,.23,.17,1;;1
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;ter;1,1,1,1;terrazzo;.25
+finish;timber;1,1,1,1;timber;.5
+align;Sim centre;-8,-66.85,-26.46
+prim;Hub water bed;;0,0,0;8.8,5.1,.12;0,0,0;box;hull;@mosaic;;2.2,1.275,0,0;1
+prim;gateway bed;;0,10.7,0;7.6,16.3,.12;0,0,0;box;hull;@mosaic;;1.9,4.075,0,0;1
+prim;channel w;;-4.5,-.1,.514;.2,5.3,1.148;0,0,0;box;hull;@stone;;2.65,.574,0,0;1
+prim;channel e;;4.5,-.1,.514;.2,5.3,1.148;0,0,0;box;hull;@stone;;2.65,.574,0,0;1
+prim;channel s;;0,-2.65,.514;8.8,.2,1.148;0,0,0;box;hull;@stone;;4.4,.574,0,0;1
+prim;channel gate w;;-3.9,10.7,.635;.2,16.3,1.39;0,0,0;box;hull;@stone;;8.15,.695,0,0;1
+prim;channel gate e;;3.9,10.7,.635;.2,16.3,1.39;0,0,0;box;hull;@stone;;8.15,.695,0,0;1
+prim;water;;0,0,.675;8.8,5.1,.07;0,0,0;box;none;@hubwater;;1.76,1.02,0,0;1
+prim;water gate;;0,10.7,.675;7.6,16.3,.07;0,0,0;box;none;@hubwater;;1.52,3.26,0,0;1
+prim;walk;;-1.7,0,1.215;1.4,5.1,.25;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.35,1.275,0,0;1
+prim;walk;;1.7,0,1.215;1.4,5.1,.25;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.35,1.275,0,0;1
+prim;gateway floor;;-2.4,10.7,1.215;2.8,16.3,.25;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.7,4.075,0,0;1
+prim;gateway floor;;2.4,10.7,1.215;2.8,16.3,.25;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.7,4.075,0,0;1
+prim;glass walk;;0,8.15,1.289;2,21.4,.098;0,0,0;box;hull;@glass;;2,21.4,0,0;1
+prim;walk bar;;0,17.8,1.17;1.88,.1,.14;0,0,0;box;none;@ink2;;1.88,.14,0,0;1
+prim;walk bar;;0,15.8,1.17;1.88,.1,.14;0,0,0;box;none;@ink2;;1.88,.14,0,0;1
+prim;walk bar;;0,13.8,1.17;1.88,.1,.14;0,0,0;box;none;@ink2;;1.88,.14,0,0;1
+prim;walk bar;;0,11.8,1.17;1.88,.1,.14;0,0,0;box;none;@ink2;;1.88,.14,0,0;1
+prim;walk bar;;0,9.8,1.17;1.88,.1,.14;0,0,0;box;none;@ink2;;1.88,.14,0,0;1
+prim;walk bar;;0,7.8,1.17;1.88,.1,.14;0,0,0;box;none;@ink2;;1.88,.14,0,0;1
+prim;walk bar;;0,5.8,1.17;1.88,.1,.14;0,0,0;box;none;@ink2;;1.88,.14,0,0;1
+prim;walk bar;;0,3.8,1.17;1.88,.1,.14;0,0,0;box;none;@ink2;;1.88,.14,0,0;1
+prim;walk bar;;0,1.8,1.17;1.88,.1,.14;0,0,0;box;none;@ink2;;1.88,.14,0,0;1
+prim;walk bar;;0,-.2,1.17;1.88,.1,.14;0,0,0;box;none;@ink2;;1.88,.14,0,0;1
+prim;walk bar;;0,-2.2,1.17;1.88,.1,.14;0,0,0;box;none;@ink2;;1.88,.14,0,0;1
+prim;walk light;lit,lights,-1,.12;-.975,8.15,1.175;.05,21.4,.07;0,0,0;box;none;@lamp;;21.4,.07,0,0;1
+prim;walk light;lit,lights,-1,.12;.975,8.15,1.175;.05,21.4,.07;0,0,0;box;none;@lamp;;21.4,.07,0,0;1
+prim;rail water;;-4.35,-.2,1.86;.024,4.5,1.04;0,0,0;box;hull;@glass;;4.5,1.04,0,0;1
+prim;rail water;;-4.35,-.2,2.402;.06,4.5,.045;0,0,0;box;none;@steel;;.03,2.25,0,0;1
+prim;rail water;;-2.45,-.2,1.86;.024,4.5,1.04;0,0,0;box;hull;@glass;;4.5,1.04,0,0;1
+prim;rail water;;-2.45,-.2,2.402;.06,4.5,.045;0,0,0;box;none;@steel;;.03,2.25,0,0;1
+prim;rail water;;2.45,-.2,1.86;.024,4.5,1.04;0,0,0;box;hull;@glass;;4.5,1.04,0,0;1
+prim;rail water;;2.45,-.2,2.402;.06,4.5,.045;0,0,0;box;none;@steel;;.03,2.25,0,0;1
+prim;rail water;;4.35,-.2,1.86;.024,4.5,1.04;0,0,0;box;hull;@glass;;4.5,1.04,0,0;1
+prim;rail water;;4.35,-.2,2.402;.06,4.5,.045;0,0,0;box;none;@steel;;.03,2.25,0,0;1
+prim;rail water end;;-3.4,-2.48,1.86;1.84,.024,1.04;0,0,0;box;hull;@glass;;1.84,1.04,0,0;1
+prim;rail water end;;-3.4,-2.48,2.402;1.84,.06,.045;0,0,0;box;none;@steel;;.92,.03,0,0;1
+prim;rail water end;;-3.4,2.06,1.86;1.84,.024,1.04;0,0,0;box;hull;@glass;;1.84,1.04,0,0;1
+prim;rail water end;;-3.4,2.06,2.402;1.84,.06,.045;0,0,0;box;none;@steel;;.92,.03,0,0;1
+prim;rail water end;;3.4,-2.48,1.86;1.84,.024,1.04;0,0,0;box;hull;@glass;;1.84,1.04,0,0;1
+prim;rail water end;;3.4,-2.48,2.402;1.84,.06,.045;0,0,0;box;none;@steel;;.92,.03,0,0;1
+prim;rail water end;;3.4,2.06,1.86;1.84,.024,1.04;0,0,0;box;hull;@glass;;1.84,1.04,0,0;1
+prim;rail water end;;3.4,2.06,2.402;1.84,.06,.045;0,0,0;box;none;@steel;;.92,.03,0,0;1
+prim;spring;;-4.6,-10.55,1.615;2.8,2.8,.55;0,0,0;cyl;hull;@stone;;4.398,.275,0,0;1
+prim;spring water;;-4.6,-10.55,1.9;2.44,2.44,.02;0,0,0;cyl;none;@hubwater;;1.533,.004,0,0;1
+prim;spring cup;;-4.6,-10.55,2.175;1.4,1.4,.53;0,0,0;cyl;hull;@stone;;2.199,.265,0,0;1
+prim;spring cup water;;-4.6,-10.55,2.45;1.16,1.16,.02;0,0,0;cyl;none;@hubwater;;.729,.004,0,0;1
+prim;spring jet;;-4.6,-10.55,3.25;.18,.18,1.58;0,0,0;cyl;none;@falls;;.283,.79,0,0;1
+prim;spring;;4.6,-10.55,1.615;2.8,2.8,.55;0,0,0;cyl;hull;@stone;;4.398,.275,0,0;1
+prim;spring water;;4.6,-10.55,1.9;2.44,2.44,.02;0,0,0;cyl;none;@hubwater;;1.533,.004,0,0;1
+prim;spring cup;;4.6,-10.55,2.175;1.4,1.4,.53;0,0,0;cyl;hull;@stone;;2.199,.265,0,0;1
+prim;spring cup water;;4.6,-10.55,2.45;1.16,1.16,.02;0,0,0;cyl;none;@hubwater;;.729,.004,0,0;1
+prim;spring jet;;4.6,-10.55,3.25;.18,.18,1.58;0,0,0;cyl;none;@falls;;.283,.79,0,0;1
+prim;gateway wall;;-4.05,10.85,4.34;.1,16,6;0,0,0;box;hull;@plaster;;4,1.5,0,0;1
+prim;gateway wall;;4.05,10.85,4.34;.1,16,6;0,0,0;box;hull;@plaster;;4,1.5,0,0;1
+prim;gateway roof;;0,10.85,7.49;8.2,16,.3;0,0,0;box;hull;@plaster;;2.05,4,0,0;1
+prim;gateway rib;;-3.9,17.1,4.34;.2,.3,6;0,0,0;box;hull;@timber;;.15,3,0,0;1
+prim;gateway rib;;3.9,17.1,4.34;.2,.3,6;0,0,0;box;hull;@timber;;.15,3,0,0;1
+prim;gateway beam;;0,17.1,7.189;7.6,.3,.299;0,0,0;box;none;@timber;;3.8,.15,0,0;1
+prim;gateway rib;;-3.9,14.3,4.34;.2,.3,6;0,0,0;box;hull;@timber;;.15,3,0,0;1
+prim;gateway rib;;3.9,14.3,4.34;.2,.3,6;0,0,0;box;hull;@timber;;.15,3,0,0;1
+prim;gateway beam;;0,14.3,7.189;7.6,.3,.299;0,0,0;box;none;@timber;;3.8,.15,0,0;1
+prim;gateway rib;;-3.9,11.5,4.34;.2,.3,6;0,0,0;box;hull;@timber;;.15,3,0,0;1
+prim;gateway rib;;3.9,11.5,4.34;.2,.3,6;0,0,0;box;hull;@timber;;.15,3,0,0;1
+prim;gateway beam;;0,11.5,7.189;7.6,.3,.299;0,0,0;box;none;@timber;;3.8,.15,0,0;1
+prim;gateway rib;;-3.9,8.7,4.34;.2,.3,6;0,0,0;box;hull;@timber;;.15,3,0,0;1
+prim;gateway rib;;3.9,8.7,4.34;.2,.3,6;0,0,0;box;hull;@timber;;.15,3,0,0;1
+prim;gateway beam;;0,8.7,7.189;7.6,.3,.299;0,0,0;box;none;@timber;;3.8,.15,0,0;1
+prim;gateway rib;;-3.9,5.9,4.34;.2,.3,6;0,0,0;box;hull;@timber;;.15,3,0,0;1
+prim;gateway rib;;3.9,5.9,4.34;.2,.3,6;0,0,0;box;hull;@timber;;.15,3,0,0;1
+prim;gateway beam;;0,5.9,7.189;7.6,.3,.299;0,0,0;box;none;@timber;;3.8,.15,0,0;1
+prim;gateway light;lit,lights,-1,.10;-3.97,10.85,5.59;.04,15.6,.1;0,0,0;box;none;@lamp;;15.6,.1,0,0;1
+prim;gateway light;lit,lights,-1,.10;3.97,10.85,5.59;.04,15.6,.1;0,0,0;box;none;@lamp;;15.6,.1,0,0;1
+prim;security post;;-3.45,10.95,2.79;.18,.6,2.9;0,0,0;box;hull;@steel;;.3,1.45,0,0;1
+prim;security post;;-1.25,10.95,2.79;.18,.6,2.9;0,0,0;box;hull;@steel;;.3,1.45,0,0;1
+prim;security post;;1.25,10.95,2.79;.18,.6,2.9;0,0,0;box;hull;@steel;;.3,1.45,0,0;1
+prim;security post;;3.45,10.95,2.79;.18,.6,2.9;0,0,0;box;hull;@steel;;.3,1.45,0,0;1
+prim;security head;;0,10.95,4.35;7.4,.6,.22;0,0,0;box;hull;@ink2;;7.4,.6,0,0;1
+prim;security light;lit,equip,-1,.10;0,11.265,4.35;7.3,.03,.12;0,0,0;box;none;@go;;7.3,.12,0,0;1
+prim;security light;lit,equip,-1,.10;0,10.635,4.35;7.3,.03,.12;0,0,0;box;none;@go;;7.3,.12,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,11,0.6;0,15.85,6.14;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,11,0.6;0,10.35,6.14;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,11,0.6;0,5.35,6.14;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.7,14,0.6;0,13.85,5.34;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS apc;apc;apc,hub-2,4,1.5,10,2,3;-3.928,8.75,2.84;.44,.14,.64;0,0,90;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1
+prim;line works;;-.77,1.95,1.345;.12,33.8,.009;0,0,0;box;none;@dgworks;;.12,33.8,0,0;1
+prim;line care;;-.55,1.95,1.347;.12,33.8,.011;0,0,0;box;none;@dhcare;;.12,33.8,0,0;1
+prim;line chapel;;-.33,1.95,1.348;.12,33.8,.013;0,0,0;box;none;@ddchapel;;.12,33.8,0,0;1
+prim;line admin;;-.11,1.95,1.349;.12,33.8,.016;0,0,0;box;none;@daadmin;;.12,33.8,0,0;1
+prim;line park;;.11,1.95,1.35;.12,33.8,.018;0,0,0;box;none;@dcpark;;.12,33.8,0,0;1
+prim;line science;;.33,1.95,1.351;.12,33.8,.02;0,0,0;box;none;@dbscience;;.12,33.8,0,0;1
+prim;line homes;;.55,1.95,1.352;.12,33.8,.022;0,0,0;box;none;@dehomes;;.12,33.8,0,0;1
+prim;line bar;;.77,1.95,1.353;.12,33.8,.024;0,0,0;box;none;@dfbar;;.12,33.8,0,0;1
+prim;line arcade;;.99,1.95,1.354;.12,33.8,.027;0,0,0;box;none;@darcade;;.12,33.8,0,0;1
+prim;bed curb;;-21.1,1.55,1.58;3.4,.2,.48;0,0,0;box;hull;@stone;;1.7,.24,0,0;1
+prim;bed curb;;-21.1,-4.05,1.58;3.4,.2,.48;0,0,0;box;hull;@stone;;1.7,.24,0,0;1
+prim;bed curb;;-22.7,-1.25,1.58;.2,5.4,.48;0,0,0;box;hull;@stone;;2.7,.24,0,0;1
+prim;bed curb;;-19.5,-1.25,1.58;.2,5.4,.48;0,0,0;box;hull;@stone;;2.7,.24,0,0;1
+prim;bed soil;;-21.1,-1.25,1.54;3,5.4,.4;0,0,0;box;none;@soil;;3,5.4,0,0;1
+hab planter;planting;;-21.1,.738,1.83;2.819,1.282,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-21.1,-.587,1.83;2.819,1.282,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-21.1,-1.912,1.83;2.819,1.282,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-21.1,-3.237,1.83;2.819,1.282,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+prim;bed curb;;-8.7,1.75,1.58;6.8,.2,.48;0,0,0;box;hull;@stone;;3.4,.24,0,0;1
+prim;bed curb;;-8.7,-2.25,1.58;6.8,.2,.48;0,0,0;box;hull;@stone;;3.4,.24,0,0;1
+prim;bed curb;;-12,-.25,1.58;.2,3.8,.48;0,0,0;box;hull;@stone;;1.9,.24,0,0;1
+prim;bed curb;;-5.4,-.25,1.58;.2,3.8,.48;0,0,0;box;hull;@stone;;1.9,.24,0,0;1
+prim;bed soil;;-8.7,-.25,1.54;6.4,3.8,.4;0,0,0;box;none;@soil;;6.4,3.8,0,0;1
+hab planter;planting;;-10.8,.983,1.83;2.042,1.194,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-10.8,-.25,1.83;2.042,1.194,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-10.8,-1.483,1.83;2.042,1.194,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-8.7,.983,1.83;2.042,1.194,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-8.7,-.25,1.83;2.042,1.194,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-8.7,-1.483,1.83;2.042,1.194,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-6.6,.983,1.83;2.042,1.194,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-6.6,-.25,1.83;2.042,1.194,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-6.6,-1.483,1.83;2.042,1.194,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+prim;bed curb;;-12.35,-19.85,1.58;6.5,.2,.48;0,0,0;box;hull;@stone;;3.25,.24,0,0;1
+prim;bed curb;;-12.35,-20.95,1.58;6.5,.2,.48;0,0,0;box;hull;@stone;;3.25,.24,0,0;1
+prim;bed curb;;-15.5,-20.4,1.58;.2,.9,.48;0,0,0;box;hull;@stone;;.45,.24,0,0;1
+prim;bed curb;;-9.2,-20.4,1.58;.2,.9,.48;0,0,0;box;hull;@stone;;.45,.24,0,0;1
+prim;bed soil;;-12.35,-20.4,1.54;6.1,.9,.4;0,0,0;box;none;@soil;;6.1,.9,0,0;1
+hab planter;planting;;-14.35,-20.4,1.83;1.944,.774,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-12.35,-20.4,1.83;1.944,.774,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;-10.35,-20.4,1.83;1.944,.774,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;-21.1,.15,4.349;3.733,4.022,6.118;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;-21.1,-2.75,3.825;3.093,3.333,5.069;0,0,70;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;-10.5,-.25,3.475;2.667,2.873,4.37;0,0,140;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;-7.1,-.25,3.475;2.667,2.873,4.37;0,0,200;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;-17.7,-18.15,4.224;3.52,3.792,5.768;0,0,30;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;3.4,-24.75,4.312;3.627,3.907,5.943;0,0,100;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;5.6,-16.45,3.35;2.453,2.643,4.02;0,0,250;mesh;none;@leaf/soil/stone;;1,1,0,0;1

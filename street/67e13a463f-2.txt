@@ -1,0 +1,16 @@
+prim;line homes;;14.67,9.76,.007;.13,10.05,.022;0,0,0;box;none;@dehomes;;.13,10.05,0,0;1
+prim;line homes;;16.902,14.72,.007;4.335,.13,.022;0,0,0;box;none;@dehomes;;4.335,.13,0,0;1
+prim;line chapel;;3.055,44.22,.002;5.36,.13,.013;0,0,0;box;none;@ddchapel;;5.36,.13,0,0;1
+prim;line chapel;;5.67,45.285,.002;.13,2,.013;0,0,0;box;none;@ddchapel;;.13,2,0,0;1
+prim;line chapel;;10.485,46.22,.002;9.5,.13,.013;0,0,0;box;none;@ddchapel;;9.5,.13,0,0;1
+prim;line chapel;;15.17,42.555,.002;.13,7.2,.013;0,0,0;box;none;@ddchapel;;.13,7.2,0,0;1
+prim;line chapel;;17.152,39.02,.002;3.835,.13,.013;0,0,0;box;none;@ddchapel;;3.835,.13,0,0;1
+prim;line works;;-16.03,.002,0;.13,1.165,.009;0,0,0;box;none;@dgworks;;.13,1.165,0,0;1
+prim;line care;;-15.63,25.42,.001;.13,52,.011;0,0,0;box;none;@dhcare;;.13,52,0,0;1
+prim;line arcade;;1.76,21.505,.009;.14,44.17,.027;0,0,0;box;none;@darcade;;.14,44.17,0,0;1
+prim;line arcade;;2.77,43.52,.009;1.88,.14,.027;0,0,0;box;none;@darcade;;1.88,.14,0,0;1
+prim;line arcade;;3.64,46.74,.009;.14,6.3,.027;0,0,0;box;none;@darcade;;.14,6.3,0,0;1
+prim;line arcade;;9.275,49.82,.009;11.13,.14,.027;0,0,0;box;none;@darcade;;11.13,.14,0,0;1
+prim;line arcade;;14.77,50.655,.009;.14,1.53,.027;0,0,0;box;none;@darcade;;.14,1.53,0,0;1
+prim;line bar;;14.975,1.79,.008;.13,3.26,.024;0,0,0;box;none;@dfbar;;.13,3.26,0,0;1
+prim;line bar;;16.99,.225,.008;4.16,.13,.025;0,0,0;box;none;@dfbar;;4.16,.13,0,0;1

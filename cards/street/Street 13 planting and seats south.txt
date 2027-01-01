@@ -1,0 +1,108 @@
+# Street 13 planting and seats south, v0.1, for room_builder v2.0
+finish;cloth;.86,.52,.36,1;plaster;.5
+finish;crop;1,1,1,1;crops;0
+finish;dark;.2,.21,.23,1;;1
+finish;ink2;.1,.11,.13,1;;1
+finish;lamp;1,.94,.82,1;;1
+finish;leaf;1,1,1,1;foliage;0
+finish;peat;.22,.16,.12,1;;1
+finish;soil;.3,.23,.17,1;;1
+finish;ssign;1,1,1,1;street signs;0
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;timber;1,1,1,1;timber;.5
+finish;white;.93,.93,.91,1;;1
+align;Sim centre;-20.82,-7.7,-22.17
+prim;Street 13 planting and seats south;;0,0,0;1.7,.04,.518;0,0,270;box;none;@ssign;;.1016,.0605,-.1763,-.0781;1
+hab planter;ledge planting;;-5.38,8.7,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;-5.38,6.7,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;-5.38,-7.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;-5.38,-9.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;-5.38,-23.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;-5.38,-25.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;31.02,8.7,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;31.02,6.7,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;31.02,-7.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;31.02,-9.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;31.02,-23.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;31.02,-25.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;1.47,-15.65,.57;2.058,1.8,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;1.47,-17.61,.57;2.058,1.8,1.2;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;1.47,-19.57,.57;2.058,1.8,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;1.47,-21.53,.57;2.058,1.8,1.2;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;3.57,-15.65,.57;2.058,1.8,1.2;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;3.57,-17.61,.57;2.058,1.8,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;3.57,-19.57,.57;2.058,1.8,1.2;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;3.57,-21.53,.57;2.058,1.8,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab kiosk;coffee bar;lit,lights,1,0.06;1.545,0,-1.6;5.208,3.05,2.7;0,0,270;mesh;mesh;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab table;table;;4.12,-6.1,-2.5;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;3.52,-10.3,-2.5;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;21.92,-13.9,-2.5;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;21.92,-35.3,-2.5;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;3.72,-25.7,-2.5;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;21.72,1.1,-2.5;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+prim;bench;;.845,-28.5,-2.52;.55,2.4,.08;0,0,0;box;hull;@timber;;.275,1.2,0,0;1
+prim;bench leg;;.845,-28.5,-2.755;.31,2.16,.39;0,0,0;box;none;@ink2;;2.16,.39,0,0;1
+prim;bench;;24.595,7.3,-2.52;.55,2.4,.08;0,0,0;box;hull;@timber;;.275,1.2,0,0;1
+prim;bench leg;;24.595,7.3,-2.755;.31,2.16,.39;0,0,0;box;none;@ink2;;2.16,.39,0,0;1
+prim;bench;;24.595,-18.9,-2.52;.55,2.4,.08;0,0,0;box;hull;@timber;;.275,1.2,0,0;1
+prim;bench leg;;24.595,-18.9,-2.755;.31,2.16,.39;0,0,0;box;none;@ink2;;2.16,.39,0,0;1
+prim;bench;;24.595,-29.1,-2.52;.55,2.4,.08;0,0,0;box;hull;@timber;;.275,1.2,0,0;1
+prim;bench leg;;24.595,-29.1,-2.755;.31,2.16,.39;0,0,0;box;none;@ink2;;2.16,.39,0,0;1
+prim;bench;;8.67,4.075,-2.52;1.9,.55,.08;0,0,0;box;hull;@timber;;.95,.275,0,0;1
+prim;bench leg;;8.67,4.075,-2.755;1.66,.31,.39;0,0,0;box;none;@ink2;;1.66,.39,0,0;1
+prim;bench;;16.97,4.075,-2.52;1.9,.55,.08;0,0,0;box;hull;@timber;;.95,.275,0,0;1
+prim;bench leg;;16.97,4.075,-2.755;1.66,.31,.39;0,0,0;box;none;@ink2;;1.66,.39,0,0;1
+prim;tree seat;;12.82,8.4,-2.725;3.2,3.2,.45;0,0,0;cyl;hull;@timber;;5.027,.225,0,0;1
+prim;tree ring;;12.82,8.4,-2.415;2.2,2.2,.17;0,0,0;cyl;none;@stone;;3.456,.085,0,0;1
+bot orange;island tree;;12.82,8.4,.196;4.473,3.874,5.791;0,0,40;mesh;none;@crop/peat/stone;;1,1,0,0;1
+prim;directory;;9.72,11.6,-1.85;1,.14,2.2;0,0,0;box;hull;@ink2;;1,2.2,0,0;1
+prim;sign directory;;9.72,11.69,-1.45;.9,.04,1.116;0,0,180;box;none;@ssign;;.1455,.3613,-.0479,-.2949;1
+prim;sign directory;;9.72,11.51,-1.45;.9,.04,1.116;0,0,0;box;none;@ssign;;.1455,.3613,-.0479,-.2949;1
+prim;directory;;16.72,5.4,-1.85;1,.14,2.2;0,0,0;box;hull;@ink2;;1,2.2,0,0;1
+prim;sign directory;;16.72,5.49,-1.45;.9,.04,1.116;0,0,180;box;none;@ssign;;.1455,.3613,-.0479,-.2949;1
+prim;sign directory;;16.72,5.31,-1.45;.9,.04,1.116;0,0,0;box;none;@ssign;;.1455,.3613,-.0479,-.2949;1
+prim;bed curb;;3.37,-35.7,-2.71;2.7,.2,.48;0,0,0;box;hull;@stone;;1.35,.24,0,0;1
+prim;bed curb;;3.37,-39.4,-2.71;2.7,.2,.48;0,0,0;box;hull;@stone;;1.35,.24,0,0;1
+prim;bed curb;;2.12,-37.55,-2.71;.2,3.5,.48;0,0,0;box;hull;@stone;;1.75,.24,0,0;1
+prim;bed curb;;4.62,-37.55,-2.71;.2,3.5,.48;0,0,0;box;hull;@stone;;1.75,.24,0,0;1
+prim;bed soil;;3.37,-37.55,-2.75;2.3,3.5,.4;0,0,0;box;none;@soil;;2.3,3.5,0,0;1
+hab planter;planting;;3.37,-36.417,-2.46;2.139,1.097,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;3.37,-37.55,-2.46;2.139,1.097,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;3.37,-38.683,-2.46;2.139,1.097,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+prim;bed curb;;1.92,-30.4,-2.71;2.2,.2,.48;0,0,0;box;hull;@stone;;1.1,.24,0,0;1
+prim;bed curb;;1.92,-33.8,-2.71;2.2,.2,.48;0,0,0;box;hull;@stone;;1.1,.24,0,0;1
+prim;bed curb;;.92,-32.1,-2.71;.2,3.2,.48;0,0,0;box;hull;@stone;;1.6,.24,0,0;1
+prim;bed curb;;2.92,-32.1,-2.71;.2,3.2,.48;0,0,0;box;hull;@stone;;1.6,.24,0,0;1
+prim;bed soil;;1.92,-32.1,-2.75;1.8,3.2,.4;0,0,0;box;none;@soil;;1.8,3.2,0,0;1
+hab planter;planting;;1.92,-31.325,-2.46;1.653,1.5,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;1.92,-32.875,-2.46;1.653,1.5,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+prim;bed curb;;23.32,-21,-2.71;1.8,.2,.48;0,0,0;box;hull;@stone;;.9,.24,0,0;1
+prim;bed curb;;23.32,-27,-2.71;1.8,.2,.48;0,0,0;box;hull;@stone;;.9,.24,0,0;1
+prim;bed curb;;22.52,-24,-2.71;.2,5.8,.48;0,0,0;box;hull;@stone;;2.9,.24,0,0;1
+prim;bed curb;;24.12,-24,-2.71;.2,5.8,.48;0,0,0;box;hull;@stone;;2.9,.24,0,0;1
+prim;bed soil;;23.32,-24,-2.75;1.4,5.8,.4;0,0,0;box;none;@soil;;1.4,5.8,0,0;1
+hab planter;planting;;23.32,-21.863,-2.46;1.264,1.379,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;23.32,-23.288,-2.46;1.264,1.379,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;23.32,-24.713,-2.46;1.264,1.379,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;23.32,-26.138,-2.46;1.264,1.379,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+prim;bed curb;;23.12,-37,-2.71;3.8,.2,.48;0,0,0;box;hull;@stone;;1.9,.24,0,0;1
+prim;bed curb;;23.12,-39.6,-2.71;3.8,.2,.48;0,0,0;box;hull;@stone;;1.9,.24,0,0;1
+prim;bed curb;;21.32,-38.3,-2.71;.2,2.4,.48;0,0,0;box;hull;@stone;;1.2,.24,0,0;1
+prim;bed curb;;24.92,-38.3,-2.71;.2,2.4,.48;0,0,0;box;hull;@stone;;1.2,.24,0,0;1
+prim;bed soil;;23.12,-38.3,-2.75;3.4,2.4,.4;0,0,0;box;none;@soil;;3.4,2.4,0,0;1
+hab planter;planting;;22.295,-37.725,-2.46;1.604,1.113,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;22.295,-38.875,-2.46;1.604,1.113,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;23.945,-37.725,-2.46;1.604,1.113,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;23.945,-38.875,-2.46;1.604,1.113,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+prim;bed curb;;21.97,-9,-2.71;1.7,.2,.48;0,0,0;box;hull;@stone;;.85,.24,0,0;1
+prim;bed curb;;21.97,-12.2,-2.71;1.7,.2,.48;0,0,0;box;hull;@stone;;.85,.24,0,0;1
+prim;bed curb;;21.22,-10.6,-2.71;.2,3,.48;0,0,0;box;hull;@stone;;1.5,.24,0,0;1
+prim;bed curb;;22.72,-10.6,-2.71;.2,3,.48;0,0,0;box;hull;@stone;;1.5,.24,0,0;1
+prim;bed soil;;21.97,-10.6,-2.75;1.3,3,.4;0,0,0;box;none;@soil;;1.3,3,0,0;1
+hab planter;planting;;21.97,-9.875,-2.46;1.167,1.403,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;21.97,-11.325,-2.46;1.167,1.403,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;3.32,-37.6,.496;4.266,4.597,6.992;0,0,30;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;1.92,-32.1,-.291;3.307,3.563,5.419;0,0,200;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;23.32,-23.9,.409;4.16,4.482,6.817;0,0,60;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab palm;palm;;23.22,-38.3,-.116;3.52,3.792,5.768;0,0,150;mesh;none;@leaf/soil/stone;;1,1,0,0;1

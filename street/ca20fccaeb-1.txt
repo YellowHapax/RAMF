@@ -1,0 +1,42 @@
+finish;brass;1,.95,.85,1;brass;1
+finish;falls;.8,.92,.97,.75;falls;.5
+finish;glass;.62,.8,.84,.28;;1
+finish;hubwater;.75,.9,.95,.62;street water;.2
+finish;ink2;.1,.11,.13,1;;1
+finish;lamp;1,.94,.82,1;;1
+finish;mosaic;1,1,1,1;basin mosaic;.25
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+align;Sim centre;-8,-22,-26.46
+prim;Street water bed;;0,0,0;15.4,52,.12;0,0,0;box;hull;@mosaic;;3.85,13,0,0;1
+prim;water;;0,0,.675;15.4,52,.07;0,0,0;box;none;@hubwater;;3.08,10.4,0,0;1
+prim;channel side;;-7.8,0,.514;.2,52,1.148;0,0,0;box;hull;@stone;;26,.574,0,0;1
+prim;channel side;;7.8,0,.514;.2,52,1.148;0,0,0;box;hull;@stone;;26,.574,0,0;1
+prim;deck;;0,-1.85,1.02;6.6,39.1,.2;0,0,0;box;hull;@ink2;;6.6,39.1,0,0;1
+prim;deck plate;;-3.175,-1.85,1.23;.25,39.1,.22;0,0,0;box;hull;@steel;;.125,19.55,0,0;1
+prim;deck plate;;-1.2,-1.85,1.23;.5,39.1,.22;0,0,0;box;hull;@steel;;.25,19.55,0,0;1
+prim;deck plate;;1.2,-1.85,1.23;.5,39.1,.22;0,0,0;box;hull;@steel;;.25,19.55,0,0;1
+prim;deck plate;;3.175,-1.85,1.23;.25,39.1,.22;0,0,0;box;hull;@steel;;.125,19.55,0,0;1
+prim;glass path;;0,-1.85,1.289;1.9,39.1,.098;0,0,0;box;hull;@glass;;1.9,39.1,0,0;1
+prim;path light;lit,lights,-1,.12;-.905,-1.85,1.175;.05,39.1,.07;0,0,0;box;none;@lamp;;39.1,.07,0,0;1
+prim;path light;lit,lights,-1,.12;.905,-1.85,1.175;.05,39.1,.07;0,0,0;box;none;@lamp;;39.1,.07,0,0;1
+prim;path bar;;0,12.812,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;path bar;;0,7.925,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;path bar;;0,3.037,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;path bar;;0,-1.85,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;path bar;;0,-6.738,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;path bar;;0,-11.625,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;path bar;;0,-16.512,1.185;1.74,.1,.11;0,0,0;box;none;@ink2;;1.74,.11,0,0;1
+prim;deck pier;;0,13.7,.49;5.2,.5,.86;0,0,0;box;none;@stone;;2.6,.43,0,0;1
+prim;deck pier;;0,3.333,.49;5.2,.5,.86;0,0,0;box;none;@stone;;2.6,.43,0,0;1
+prim;deck pier;;0,-7.033,.49;5.2,.5,.86;0,0,0;box;none;@stone;;2.6,.43,0,0;1
+prim;deck pier;;0,-17.4,.49;5.2,.5,.86;0,0,0;box;none;@stone;;2.6,.43,0,0;1
+prim;comb plate;;-2.25,17.54,1.236;1.6,.32,.232;0,0,0;box;hull;@brass;;1.6,.32,0,0;1
+prim;comb plate;;-2.25,-21.24,1.236;1.6,.32,.232;0,0,0;box;hull;@brass;;1.6,.32,0,0;1
+prim;walkway side;;-3.15,-1.85,1.42;.18,38.9,.16;0,0,0;box;hull;@ink2;;.18,38.9,0,0;1
+prim;walkway glass;;-3.15,-1.85,1.885;.03,38.5,.77;0,0,0;box;hull;@glass;;38.5,.77,0,0;1
+prim;walkway handrail;;-3.15,-1.85,2.31;.1,38.7,.08;0,0,0;box;none;@ink2;;.1,38.7,0,0;1
+prim;walkway side;;-1.35,-1.85,1.42;.18,38.9,.16;0,0,0;box;hull;@ink2;;.18,38.9,0,0;1
+prim;walkway glass;;-1.35,-1.85,1.885;.03,38.5,.77;0,0,0;box;hull;@glass;;38.5,.77,0,0;1
+prim;walkway handrail;;-1.35,-1.85,2.31;.1,38.7,.08;0,0,0;box;none;@ink2;;.1,38.7,0,0;1
+prim;comb plate;;2.25,17.54,1.236;1.6,.32,.232;0,0,0;box;hull;@brass;;1.6,.32,0,0;1

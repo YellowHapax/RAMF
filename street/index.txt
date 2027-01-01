@@ -1,0 +1,17 @@
+Street 1 north;9cd7c1295f;5;150
+Street 10 lines south;67e13a463f;2;47
+Street 11 department corridor;3faaf10377;2;30
+Street 12 planting and seats north;30776e9c01;4;110
+Street 13 planting and seats south;10978536c0;4;93
+Street 2 south;b9386aa087;6;174
+Street 3 water north;0927207894;3;73
+Street 4 water south;ca20fccaeb;3;75
+Street 5 gallery north;55921b8d49;3;78
+Street 6 gallery south;7f5c33e696;3;76
+Street 7 ceiling north;2765af4a92;2;52
+Street 8 ceiling south;f52a763548;3;62
+Street 9 lines north;62f1d0abcd;1;18
+Street belts north;1820af726a;1;2
+Street belts south;148cb3febf;1;2
+Street lift car A;2573226435;1;8
+Street lift car B;0f9709df33;1;8

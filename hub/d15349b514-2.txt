@@ -1,0 +1,34 @@
+prim;walk light;lit,lights,-1,.12;-.975,8.15,1.175;.05,21.4,.07;0,0,0;box;none;@lamp;;21.4,.07,0,0;1
+prim;walk light;lit,lights,-1,.12;.975,8.15,1.175;.05,21.4,.07;0,0,0;box;none;@lamp;;21.4,.07,0,0;1
+prim;rail water;;-4.35,-.2,1.86;.024,4.5,1.04;0,0,0;box;hull;@glass;;4.5,1.04,0,0;1
+prim;rail water;;-4.35,-.2,2.402;.06,4.5,.045;0,0,0;box;none;@steel;;.03,2.25,0,0;1
+prim;rail water;;-2.45,-.2,1.86;.024,4.5,1.04;0,0,0;box;hull;@glass;;4.5,1.04,0,0;1
+prim;rail water;;-2.45,-.2,2.402;.06,4.5,.045;0,0,0;box;none;@steel;;.03,2.25,0,0;1
+prim;rail water;;2.45,-.2,1.86;.024,4.5,1.04;0,0,0;box;hull;@glass;;4.5,1.04,0,0;1
+prim;rail water;;2.45,-.2,2.402;.06,4.5,.045;0,0,0;box;none;@steel;;.03,2.25,0,0;1
+prim;rail water;;4.35,-.2,1.86;.024,4.5,1.04;0,0,0;box;hull;@glass;;4.5,1.04,0,0;1
+prim;rail water;;4.35,-.2,2.402;.06,4.5,.045;0,0,0;box;none;@steel;;.03,2.25,0,0;1
+prim;rail water end;;-3.4,-2.48,1.86;1.84,.024,1.04;0,0,0;box;hull;@glass;;1.84,1.04,0,0;1
+prim;rail water end;;-3.4,-2.48,2.402;1.84,.06,.045;0,0,0;box;none;@steel;;.92,.03,0,0;1
+prim;rail water end;;-3.4,2.06,1.86;1.84,.024,1.04;0,0,0;box;hull;@glass;;1.84,1.04,0,0;1
+prim;rail water end;;-3.4,2.06,2.402;1.84,.06,.045;0,0,0;box;none;@steel;;.92,.03,0,0;1
+prim;rail water end;;3.4,-2.48,1.86;1.84,.024,1.04;0,0,0;box;hull;@glass;;1.84,1.04,0,0;1
+prim;rail water end;;3.4,-2.48,2.402;1.84,.06,.045;0,0,0;box;none;@steel;;.92,.03,0,0;1
+prim;rail water end;;3.4,2.06,1.86;1.84,.024,1.04;0,0,0;box;hull;@glass;;1.84,1.04,0,0;1
+prim;rail water end;;3.4,2.06,2.402;1.84,.06,.045;0,0,0;box;none;@steel;;.92,.03,0,0;1
+prim;spring;;-4.6,-10.55,1.615;2.8,2.8,.55;0,0,0;cyl;hull;@stone;;4.398,.275,0,0;1
+prim;spring water;;-4.6,-10.55,1.9;2.44,2.44,.02;0,0,0;cyl;none;@hubwater;;1.533,.004,0,0;1
+prim;spring cup;;-4.6,-10.55,2.175;1.4,1.4,.53;0,0,0;cyl;hull;@stone;;2.199,.265,0,0;1
+prim;spring cup water;;-4.6,-10.55,2.45;1.16,1.16,.02;0,0,0;cyl;none;@hubwater;;.729,.004,0,0;1
+prim;spring jet;;-4.6,-10.55,3.25;.18,.18,1.58;0,0,0;cyl;none;@falls;;.283,.79,0,0;1
+prim;spring;;4.6,-10.55,1.615;2.8,2.8,.55;0,0,0;cyl;hull;@stone;;4.398,.275,0,0;1
+prim;spring water;;4.6,-10.55,1.9;2.44,2.44,.02;0,0,0;cyl;none;@hubwater;;1.533,.004,0,0;1
+prim;spring cup;;4.6,-10.55,2.175;1.4,1.4,.53;0,0,0;cyl;hull;@stone;;2.199,.265,0,0;1
+prim;spring cup water;;4.6,-10.55,2.45;1.16,1.16,.02;0,0,0;cyl;none;@hubwater;;.729,.004,0,0;1
+prim;spring jet;;4.6,-10.55,3.25;.18,.18,1.58;0,0,0;cyl;none;@falls;;.283,.79,0,0;1
+prim;gateway wall;;-4.05,10.85,4.34;.1,16,6;0,0,0;box;hull;@plaster;;4,1.5,0,0;1
+prim;gateway wall;;4.05,10.85,4.34;.1,16,6;0,0,0;box;hull;@plaster;;4,1.5,0,0;1
+prim;gateway roof;;0,10.85,7.49;8.2,16,.3;0,0,0;box;hull;@plaster;;2.05,4,0,0;1
+prim;gateway rib;;-3.9,17.1,4.34;.2,.3,6;0,0,0;box;hull;@timber;;.15,3,0,0;1
+prim;gateway rib;;3.9,17.1,4.34;.2,.3,6;0,0,0;box;hull;@timber;;.15,3,0,0;1
+prim;gateway beam;;0,17.1,7.189;7.6,.3,.299;0,0,0;box;none;@timber;;3.8,.15,0,0;1

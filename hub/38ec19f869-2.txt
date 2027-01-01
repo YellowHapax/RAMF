@@ -1,0 +1,33 @@
+prim;slat;;-.675,-6.725,-.435;.09,31.3,.3;0,0,0;box;none;@timber;;15.65,.15,0,0;1
+prim;slat;;12.845,-6.725,-.435;.09,31.3,.3;0,0,0;box;none;@timber;;15.65,.15,0,0;1
+prim;slat;;13.785,-6.725,-.435;.09,31.3,.3;0,0,0;box;none;@timber;;15.65,.15,0,0;1
+prim;slat;;14.725,-6.725,-.435;.09,31.3,.3;0,0,0;box;none;@timber;;15.65,.15,0,0;1
+prim;slat south;;.445,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;slat south;;1.385,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;slat south;;2.325,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;slat south;;3.265,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;slat south;;4.205,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;slat south;;5.145,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;slat south;;6.085,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;slat south;;7.025,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;slat south;;7.965,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;slat south;;8.905,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;slat south;;9.845,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;slat south;;10.785,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;slat south;;11.725,-17.7,-.435;.09,9.35,.3;0,0,0;box;none;@timber;;4.675,.15,0,0;1
+prim;lantern rod;;-11,-.525,-2.245;.03,.03,4.2;0,0,0;box;none;@ink2;;.03,4.2,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;-11,-.525,-4.72;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;lantern rod;;-11.6,-7.125,-2.545;.03,.03,4.8;0,0,0;box;none;@ink2;;.03,4.8,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;-11.6,-7.125,-5.32;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;lantern rod;;2.2,.275,-2.345;.03,.03,4.4;0,0,0;box;none;@ink2;;.03,4.4,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;2.2,.275,-4.92;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;lantern rod;;14,6.275,-2.645;.03,.03,5;0,0,0;box;none;@ink2;;.03,5,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;14,6.275,-5.52;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;lantern rod;;14,-5.325,-2.645;.03,.03,5;0,0,0;box;none;@ink2;;.03,5,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;14,-5.325,-5.52;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;lantern rod;;-3,-17.025,-2.445;.03,.03,4.6;0,0,0;box;none;@ink2;;.03,4.6,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;-3,-17.025,-5.12;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;lantern rod;;2,-17.025,-2.245;.03,.03,4.2;0,0,0;box;none;@ink2;;.03,4.2,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;2,-17.025,-4.72;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;lantern rod;;7,-17.025,-2.445;.03,.03,4.6;0,0,0;box;none;@ink2;;.03,4.6,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;7,-17.025,-5.12;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1

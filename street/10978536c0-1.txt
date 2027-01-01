@@ -1,0 +1,38 @@
+finish;cloth;.86,.52,.36,1;plaster;.5
+finish;crop;1,1,1,1;crops;0
+finish;dark;.2,.21,.23,1;;1
+finish;ink2;.1,.11,.13,1;;1
+finish;lamp;1,.94,.82,1;;1
+finish;leaf;1,1,1,1;foliage;0
+finish;peat;.22,.16,.12,1;;1
+finish;soil;.3,.23,.17,1;;1
+finish;ssign;1,1,1,1;street signs;0
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;timber;1,1,1,1;timber;.5
+finish;white;.93,.93,.91,1;;1
+align;Sim centre;-20.82,-7.7,-22.17
+prim;Street 13 planting and seats south;;0,0,0;1.7,.04,.518;0,0,270;box;none;@ssign;;.1016,.0605,-.1763,-.0781;1
+hab planter;ledge planting;;-5.38,8.7,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;-5.38,6.7,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;-5.38,-7.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;-5.38,-9.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;-5.38,-23.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;-5.38,-25.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;31.02,8.7,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;31.02,6.7,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;31.02,-7.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;31.02,-9.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;31.02,-23.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;31.02,-25.3,3.87;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;1.47,-15.65,.57;2.058,1.8,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;1.47,-17.61,.57;2.058,1.8,1.2;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;1.47,-19.57,.57;2.058,1.8,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;1.47,-21.53,.57;2.058,1.8,1.2;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;3.57,-15.65,.57;2.058,1.8,1.2;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;3.57,-17.61,.57;2.058,1.8,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;3.57,-19.57,.57;2.058,1.8,1.2;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;roof planting;;3.57,-21.53,.57;2.058,1.8,1.2;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab kiosk;coffee bar;lit,lights,1,0.06;1.545,0,-1.6;5.208,3.05,2.7;0,0,270;mesh;mesh;@dark/lamp/steel/stone/timber/white;;1,1,0,0;1
+hab table;table;;4.12,-6.1,-2.5;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;3.52,-10.3,-2.5;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1

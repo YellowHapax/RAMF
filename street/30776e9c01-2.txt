@@ -1,0 +1,36 @@
+bot cart;growers' cart;;22.475,-5.4,.131;1.625,.91,1.122;0,0,90;mesh;hull;@crate/crop/dark/steel;;1,1,0,0;1
+bot cart;growers' cart;;22.475,-9.2,.131;1.625,.91,1.122;0,0,90;mesh;hull;@crate/crop/dark/steel;;1,1,0,0;1
+bot cart;growers' cart;;22.475,-13,.131;1.625,.91,1.122;0,0,90;mesh;hull;@crate/crop/dark/steel;;1,1,0,0;1
+prim;bench leg;;0,0,-.235;.31,2.16,.39;0,0,0;box;none;@ink2;;2.16,.39,0,0;1
+prim;bench;;0,-6,0;.55,2.4,.08;0,0,0;box;hull;@timber;;.275,1.2,0,0;1
+prim;bench leg;;0,-6,-.235;.31,2.16,.39;0,0,0;box;none;@ink2;;2.16,.39,0,0;1
+prim;bench;;0,-12,0;.55,2.4,.08;0,0,0;box;hull;@timber;;.275,1.2,0,0;1
+prim;bench leg;;0,-12,-.235;.31,2.16,.39;0,0,0;box;none;@ink2;;2.16,.39,0,0;1
+prim;bench;;0,-16.4,0;.55,2.4,.08;0,0,0;box;hull;@timber;;.275,1.2,0,0;1
+prim;bench leg;;0,-16.4,-.235;.31,2.16,.39;0,0,0;box;none;@ink2;;2.16,.39,0,0;1
+prim;bench;;6.275,22.925,0;2.2,.55,.08;0,0,0;box;hull;@timber;;1.1,.275,0,0;1
+prim;bench leg;;6.275,22.925,-.235;1.96,.31,.39;0,0,0;box;none;@ink2;;1.96,.39,0,0;1
+prim;bench;;14.275,22.925,0;2.2,.55,.08;0,0,0;box;hull;@timber;;1.1,.275,0,0;1
+prim;bench leg;;14.275,22.925,-.235;1.96,.31,.39;0,0,0;box;none;@ink2;;1.96,.39,0,0;1
+prim;bench;;7.825,-24.775,0;1.9,.55,.08;0,0,0;box;hull;@timber;;.95,.275,0,0;1
+prim;bench leg;;7.825,-24.775,-.235;1.66,.31,.39;0,0,0;box;none;@ink2;;1.66,.39,0,0;1
+prim;bench;;16.125,-24.775,0;1.9,.55,.08;0,0,0;box;hull;@timber;;.95,.275,0,0;1
+prim;bench leg;;16.125,-24.775,-.235;1.66,.31,.39;0,0,0;box;none;@ink2;;1.66,.39,0,0;1
+prim;directory;;8.775,16.53,.67;1,.14,2.2;0,0,0;box;hull;@ink2;;1,2.2,0,0;1
+prim;sign directory;;8.775,16.62,1.07;.9,.04,1.116;0,0,180;box;none;@ssign;;.1455,.3613,-.0479,-.2949;1
+prim;sign directory;;8.775,16.44,1.07;.9,.04,1.116;0,0,0;box;none;@ssign;;.1455,.3613,-.0479,-.2949;1
+prim;model table;;1.175,-21.4,-.005;2.8,2.8,.85;0,0,0;cyl;hull;@steel;;4.398,.425,0,0;1
+prim;model table top;;1.175,-21.4,.46;3,3,.08;0,0,0;cyl;hull;@ink2;;9.425,.08,0,0;1
+prim;model;;1.195,-21.4,.525;.28,2,.05;0,0,0;box;none;@plaster;;.07,.5,0,0;1
+prim;model;;.725,-20.8,.58;.35,.5,.16;0,0,0;box;none;@dgworks;;.35,.5,0,0;1
+prim;model;;.725,-21.7,.57;.35,.5,.14;0,0,0;box;none;@dhcare;;.35,.5,0,0;1
+prim;model;;1.675,-20.75,.58;.35,.6,.16;0,0,0;box;none;@dbscience;;.35,.6,0,0;1
+prim;model;;1.725,-21.5,.56;.3,.4,.12;0,0,0;box;none;@ddchapel;;.3,.4,0,0;1
+prim;model;;1.695,-22.15,.65;.4,.5,.3;0,0,0;box;none;@dehomes;;.4,.5,0,0;1
+prim;model;;1.175,-22.65,.55;.5,.3,.1;0,0,0;box;none;@stone;;.25,.15,0,0;1
+prim;model;;1.175,-20.3,.71;.3,.3,.42;0,0,0;box;none;@daadmin;;.3,.42,0,0;1
+prim;bed curb;;1.775,24.9,-.19;4.2,.2,.48;0,0,0;box;hull;@stone;;2.1,.24,0,0;1
+prim;bed curb;;1.775,20,-.19;4.2,.2,.48;0,0,0;box;hull;@stone;;2.1,.24,0,0;1
+prim;bed curb;;-.225,22.45,-.19;.2,4.7,.48;0,0,0;box;hull;@stone;;2.35,.24,0,0;1
+prim;bed curb;;3.775,22.45,-.19;.2,4.7,.48;0,0,0;box;hull;@stone;;2.35,.24,0,0;1
+prim;bed soil;;1.775,22.45,-.23;3.8,4.7,.4;0,0,0;box;none;@soil;;3.8,4.7,0,0;1

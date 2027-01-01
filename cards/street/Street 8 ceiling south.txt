@@ -1,0 +1,71 @@
+# Street 8 ceiling south, v0.1, for room_builder v2.0
+finish;hid;1,1,1,0;;1
+finish;ink2;.1,.11,.13,1;;1
+finish;lamp;1,.94,.82,1;;1
+finish;plaster;.97,.96,.93,1;plaster;.25
+finish;sky;1,1,1,1;sky;.07
+finish;steel;.42,.44,.46,1;steel;.5
+finish;timber;1,1,1,1;timber;.5
+align;Sim centre;-8,-22,-15.605
+prim;Street ceiling;;0,0,0;37.6,52,.29;0,0,0;box;hull;@plaster;;9.4,13,0,0;1
+prim;beam;;0,26,-.496;37,.32,.698;0,0,0;box;none;@plaster;;9.25,.1745,0,0;1
+prim;beam;;0,18,-.496;37,.32,.698;0,0,0;box;none;@plaster;;9.25,.1745,0,0;1
+prim;beam;;0,10,-.496;37,.32,.698;0,0,0;box;none;@plaster;;9.25,.1745,0,0;1
+prim;beam;;0,2,-.496;37,.32,.698;0,0,0;box;none;@plaster;;9.25,.1745,0,0;1
+prim;beam;;0,-6,-.496;37,.32,.698;0,0,0;box;none;@plaster;;9.25,.1745,0,0;1
+prim;beam;;0,-14,-.496;37,.32,.698;0,0,0;box;none;@plaster;;9.25,.1745,0,0;1
+prim;beam;;0,-22,-.496;37,.32,.698;0,0,0;box;none;@plaster;;9.25,.1745,0,0;1
+prim;sky panel;lit,lights,-1,.06;-3.85,22,-.24;6.5,6,.07;0,0,0;box;none;@sky;;.5,.4,.9346,.4667;1
+prim;sky panel;lit,lights,-1,.06;3.85,22,-.24;6.5,6,.07;0,0,0;box;none;@sky;;.5,.4,.5269,.4667;1
+prim;sky panel;lit,lights,-1,.06;-3.85,14,-.24;6.5,6,.07;0,0,0;box;none;@sky;;.5,.4,.9346,.9333;1
+prim;sky panel;lit,lights,-1,.06;3.85,14,-.24;6.5,6,.07;0,0,0;box;none;@sky;;.5,.4,.5269,.9333;1
+prim;sky panel;lit,lights,-1,.06;-3.85,6,-.24;6.5,6,.07;0,0,0;box;none;@sky;;.5,.4,.9346,.4;1
+prim;sky panel;lit,lights,-1,.06;3.85,6,-.24;6.5,6,.07;0,0,0;box;none;@sky;;.5,.4,.5269,.4;1
+prim;sky panel;lit,lights,-1,.06;-3.85,-2,-.24;6.5,6,.07;0,0,0;box;none;@sky;;.5,.4,.9346,.8667;1
+prim;sky panel;lit,lights,-1,.06;3.85,-2,-.24;6.5,6,.07;0,0,0;box;none;@sky;;.5,.4,.5269,.8667;1
+prim;sky panel;lit,lights,-1,.06;-3.85,-10,-.24;6.5,6,.07;0,0,0;box;none;@sky;;.5,.4,.9346,.3333;1
+prim;sky panel;lit,lights,-1,.06;3.85,-10,-.24;6.5,6,.07;0,0,0;box;none;@sky;;.5,.4,.5269,.3333;1
+prim;sky panel;lit,lights,-1,.06;-3.85,-18,-.24;6.5,6,.07;0,0,0;box;none;@sky;;.5,.4,.9346,.8;1
+prim;sky panel;lit,lights,-1,.06;3.85,-18,-.24;6.5,6,.07;0,0,0;box;none;@sky;;.5,.4,.5269,.8;1
+prim;slat;;-17.555,.2,-.435;.09,51.6,.3;0,0,0;box;none;@timber;;25.8,.15,0,0;1
+prim;slat;;-16.575,.2,-.435;.09,51.6,.3;0,0,0;box;none;@timber;;25.8,.15,0,0;1
+prim;slat;;-15.595,.2,-.435;.09,51.6,.3;0,0,0;box;none;@timber;;25.8,.15,0,0;1
+prim;slat;;-14.615,.2,-.435;.09,51.6,.3;0,0,0;box;none;@timber;;25.8,.15,0,0;1
+prim;slat;;-13.635,.2,-.435;.09,51.6,.3;0,0,0;box;none;@timber;;25.8,.15,0,0;1
+prim;slat;;13.445,.2,-.435;.09,51.6,.3;0,0,0;box;none;@timber;;25.8,.15,0,0;1
+prim;slat;;14.425,.2,-.435;.09,51.6,.3;0,0,0;box;none;@timber;;25.8,.15,0,0;1
+prim;slat;;15.405,.2,-.435;.09,51.6,.3;0,0,0;box;none;@timber;;25.8,.15,0,0;1
+prim;slat;;16.385,.2,-.435;.09,51.6,.3;0,0,0;box;none;@timber;;25.8,.15,0,0;1
+prim;slat;;17.365,.2,-.435;.09,51.6,.3;0,0,0;box;none;@timber;;25.8,.15,0,0;1
+prim;lantern rod;;-15.6,24,-2.145;.03,.03,4;0,0,0;box;none;@ink2;;.03,4,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;-15.6,24,-4.52;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,12,0.6;-15.6,24,-5.245;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;lantern rod;;15.6,24,-2.445;.03,.03,4.6;0,0,0;box;none;@ink2;;.03,4.6,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;15.6,24,-5.12;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,12,0.6;15.6,24,-5.845;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;lantern rod;;-15.6,0,-2.445;.03,.03,4.6;0,0,0;box;none;@ink2;;.03,4.6,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;-15.6,0,-5.12;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,12,0.6;-15.6,0,-5.845;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;lantern rod;;15.6,0,-2.145;.03,.03,4;0,0,0;box;none;@ink2;;.03,4,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;15.6,0,-4.52;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,12,0.6;15.6,0,-5.245;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;lantern rod;;-15.6,-16,-2.145;.03,.03,4;0,0,0;box;none;@ink2;;.03,4,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;-15.6,-16,-4.52;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,12,0.6;-15.6,-16,-5.245;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;lantern rod;;15.6,-16,-2.445;.03,.03,4.6;0,0,0;box;none;@ink2;;.03,4.6,0,0;1
+hab pendant;lantern;lit,lights,0,0.12;15.6,-16,-5.12;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,12,0.6;15.6,-16,-5.845;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,.96,.98,1,0.9,15,0.6;0,22,-1.715;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,.96,.98,1,0.9,15,0.6;0,10,-1.715;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,.96,.98,1,0.9,15,0.6;0,-2,-1.715;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,.96,.98,1,0.9,15,0.6;0,-14,-1.715;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,.96,.98,1,0.9,15,0.6;0,-22,-1.715;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,10,0.6;-15.6,16,-4.515;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,10,0.6;15.6,16,-4.515;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,10,0.6;-15.6,8,-4.515;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,10,0.6;15.6,8,-4.515;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,10,0.6;-15.6,-8,-4.515;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,10,0.6;15.6,-8,-4.515;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,10,0.6;-15.6,-22,-4.515;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,10,0.6;15.6,-22,-4.515;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS apc;apc;apc,street-6,4,2.6,.5,.5,2;-18.378,7.8,-8.015;.44,.14,.64;0,0,90;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1

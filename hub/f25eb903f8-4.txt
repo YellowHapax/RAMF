@@ -1,0 +1,30 @@
+hab planter;ledge planting;;-29.6,-4,6.945;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;-29.6,-6,6.945;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+prim;ledge;;1.2,12.6,6.55;.6,4,.35;0,0,0;box;none;@stone;;.3,2,0,0;1
+hab planter;ledge planting;;1.2,13.6,6.945;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;1.2,11.6,6.945;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+prim;ledge;;1.2,.5,6.55;.6,4,.35;0,0,0;box;none;@stone;;.3,2,0,0;1
+hab planter;ledge planting;;1.2,1.5,6.945;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;1.2,-.5,6.945;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+prim;ledge;;1.2,-13,6.55;.6,4,.35;0,0,0;box;none;@stone;;.3,2,0,0;1
+hab planter;ledge planting;;1.2,-12,6.945;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;ledge planting;;1.2,-14,6.945;1.932,.528,1.08;0,0,90;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+prim;wall shaft foot w;;-14.8,-4.35,4.955;.2,3.3,9.66;0,0,0;box;hull;@plaster;;.825,2.415,0,0;1
+prim;wall shaft foot s;;-11.35,-6.075,4.955;7.1,.15,9.66;0,0,0;box;hull;@plaster;;1.775,2.415,0,0;1
+prim;wall shaft foot n;;-12.15,-2.625,4.955;5.5,.15,9.66;0,0,0;box;hull;@plaster;;1.375,2.415,0,0;1
+prim;wall shaft foot n;;-7.95,-2.625,4.955;.5,.15,9.66;0,0,0;box;hull;@plaster;;.125,2.415,0,0;1
+prim;wall shaft foot over;;-8.8,-2.625,6.192;1.2,.15,7.185;0,0,0;box;hull;@plaster;;.3,1.7963,0,0;1
+hab frame;door frame;;-8.875,-2.625,1.363;1.35,.19,2.475;0,0,180;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;door hub-stair;door,home,s,1.05,hub-stair,-8.800,-2.625,1.328;-8.8,-2.625,1.328;1.08,.05,2.39;0,0,180;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+HS exit light;exit light stair;lit,exit,1,.10,escape,2,.45;-8.8,-2.462,2.805;.852,.173,.22;0,0,180;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+bot trellis;green wall;;-13.48,-2.33,4.168;2.59,.42,8.085;0,0,180;mesh;hull;@crop/peat/steel/tray;;1,1,0,0;1
+bot trellis;green wall;;-10.82,-2.33,4.168;2.59,.42,8.085;0,0,180;mesh;hull;@crop/peat/steel/tray;;1,1,0,0;1
+prim;lift glass n;;-7.09,-2.615,4.81;1.22,.03,9.37;0,0,0;box;hull;@glass;;1.22,9.37,0,0;1
+prim;lift glass n;;-3.68,-2.615,4.81;1.28,.03,9.37;0,0,0;box;hull;@glass;;1.28,9.37,0,0;1
+prim;lift glass n over;;-5.4,-2.615,6.08;2.16,.03,6.83;0,0,0;box;hull;@glass;;2.16,6.83,0,0;1
+prim;lift glass e;;-3.055,-4.365,4.81;.03,3.47,9.37;0,0,0;box;hull;@glass;;3.47,9.37,0,0;1
+prim;lift glass s;;-5.385,-6.085,4.81;4.63,.03,9.37;0,0,0;box;hull;@glass;;4.63,9.37,0,0;1
+prim;lift band;;-5.35,-2.61,2.725;4.7,.1,.12;0,0,0;box;none;@ink2;;4.7,.12,0,0;1
+prim;lift band;;-3.05,-4.34,2.725;.1,3.36,.12;0,0,0;box;none;@ink2;;3.36,.12,0,0;1
+prim;lift band;;-5.35,-6.08,2.725;4.7,.12,.12;0,0,0;box;none;@ink2;;4.7,.12,0,0;1
+prim;lift band;;-5.35,-2.61,5.185;4.7,.1,.12;0,0,0;box;none;@ink2;;4.7,.12,0,0;1

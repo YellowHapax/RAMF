@@ -1,0 +1,28 @@
+prim;wall south;;4,-25.85,3.125;9.4,.3,6;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.1232,-.1798;1
+prim;wall south;;24.1,-25.85,3.125;14.4,.3,6;0,0,0;box;hull;@hubwall;;p,.0625,.0534,-.0979,-.1798;1
+prim;wall to Engineering until it is built;;-5.95,3.835,1.725;.1,5.21,3.2;0,0,0;box;hull;@timber;;2.605,1.6,0,0;1
+prim;wall to the Chapel until it is built;;31.55,13.56,1.725;.1,4.04,3.2;0,0,0;box;hull;@timber;;2.02,1.6,0,0;1
+prim;wall to the Bar until it is built;;31.55,-24.4,1.825;.1,2.78,3.4;0,0,0;box;hull;@timber;;1.39,1.7,0,0;1
+HS door leaf;staff door west;door,staff,s,1.2,street-w,-5.850,20.495,1.225;-5.85,20.495,1.225;1.25,.062,2.19;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;staff door east;door,staff,s,1.17,street-e,31.450,21.640,1.225;31.45,21.64,1.225;1.22,.062,2.19;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign staff;;-5.68,20.5,2.675;1.35,.04,.288;0,0,90;box;none;@ssign;;.1455,.0605,-.4268,-.0781;1
+prim;sign staff;;31.28,21.63,2.675;1.35,.04,.288;0,0,270;box;none;@ssign;;.1455,.0605,-.4268,-.0781;1
+prim;frame engineering;;-5.5,6.69,1.95;.4,.5,3.65;0,0,0;box;hull;@dgworks;;.5,3.65,0,0;1
+prim;frame engineering;;-5.5,.98,1.95;.4,.5,3.65;0,0,0;box;hull;@dgworks;;.5,3.65,0,0;1
+prim;frame engineering;;-5.5,3.835,3.55;.4,5.21,.45;0,0,0;box;hull;@dgworks;;5.21,.45,0,0;1
+prim;sign door g_works;;-5.66,3.835,4.325;6.31,.04,.952;0,0,90;box;none;@ssign;;.3193,.0947,-.0283,.4517;1
+prim;frame chapel;;31.1,15.83,1.95;.4,.5,3.65;0,0,0;box;hull;@ddchapel;;.5,3.65,0,0;1
+prim;frame chapel;;31.1,11.29,1.95;.4,.5,3.65;0,0,0;box;hull;@ddchapel;;.5,3.65,0,0;1
+prim;frame chapel;;31.1,13.56,3.55;.4,4.04,.45;0,0,0;box;hull;@ddchapel;;4.04,.45,0,0;1
+prim;sign door d_chapel;;31.26,13.56,4.325;5.14,.04,.953;0,0,270;box;none;@ssign;;.2598,.0947,-.3696,.352;1
+prim;frame habitation;;31.1,-9.42,1.55;.4,.5,2.85;0,0,0;box;hull;@dehomes;;.5,2.85,0,0;1
+prim;frame habitation;;31.1,-11.94,1.55;.4,.5,2.85;0,0,0;box;hull;@dehomes;;.5,2.85,0,0;1
+prim;frame habitation;;31.1,-10.68,2.75;.4,2.02,.45;0,0,0;box;hull;@dehomes;;2.02,.45,0,0;1
+prim;sign door e_homes;;31.26,-10.68,3.525;3.12,.04,.953;0,0,270;box;none;@ssign;;.1572,.0947,-.1582,.352;1
+prim;sign door f_bar;;28.2,-25.66,4.475;5.6,.04,.888;0,0,180;box;none;@ssign;;.3037,.0947,.0752,.352;1
+prim;frame bar;;31.1,-22.755,2.05;.4,.51,3.85;0,0,0;box;hull;@dfbar;;.51,3.85,0,0;1
+prim;frame bar;;31.1,-24.35,3.75;.4,2.68,.45;0,0,0;box;hull;@dfbar;;2.68,.45,0,0;1
+prim;passage floor;;34.05,-10.675,0;5.5,3.85,.25;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;1.375,.9625,0,0;1
+prim;passage wall n;;34.2,-8.65,1.45;5.2,.2,3.15;0,0,0;box;hull;@plaster;;1.3,.7875,0,0;1
+prim;passage wall s;;34.2,-12.7,1.45;5.2,.2,3.15;0,0,0;box;hull;@plaster;;1.3,.7875,0,0;1
+prim;passage roof;;34.2,-10.675,3.125;5.2,4.25,.2;0,0,0;box;hull;@plaster;;1.3,1.0625,0,0;1

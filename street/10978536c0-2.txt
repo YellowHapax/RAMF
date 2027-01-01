@@ -1,0 +1,34 @@
+hab table;table;;21.92,-13.9,-2.5;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;21.92,-35.3,-2.5;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;3.72,-25.7,-2.5;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;21.72,1.1,-2.5;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+prim;bench;;.845,-28.5,-2.52;.55,2.4,.08;0,0,0;box;hull;@timber;;.275,1.2,0,0;1
+prim;bench leg;;.845,-28.5,-2.755;.31,2.16,.39;0,0,0;box;none;@ink2;;2.16,.39,0,0;1
+prim;bench;;24.595,7.3,-2.52;.55,2.4,.08;0,0,0;box;hull;@timber;;.275,1.2,0,0;1
+prim;bench leg;;24.595,7.3,-2.755;.31,2.16,.39;0,0,0;box;none;@ink2;;2.16,.39,0,0;1
+prim;bench;;24.595,-18.9,-2.52;.55,2.4,.08;0,0,0;box;hull;@timber;;.275,1.2,0,0;1
+prim;bench leg;;24.595,-18.9,-2.755;.31,2.16,.39;0,0,0;box;none;@ink2;;2.16,.39,0,0;1
+prim;bench;;24.595,-29.1,-2.52;.55,2.4,.08;0,0,0;box;hull;@timber;;.275,1.2,0,0;1
+prim;bench leg;;24.595,-29.1,-2.755;.31,2.16,.39;0,0,0;box;none;@ink2;;2.16,.39,0,0;1
+prim;bench;;8.67,4.075,-2.52;1.9,.55,.08;0,0,0;box;hull;@timber;;.95,.275,0,0;1
+prim;bench leg;;8.67,4.075,-2.755;1.66,.31,.39;0,0,0;box;none;@ink2;;1.66,.39,0,0;1
+prim;bench;;16.97,4.075,-2.52;1.9,.55,.08;0,0,0;box;hull;@timber;;.95,.275,0,0;1
+prim;bench leg;;16.97,4.075,-2.755;1.66,.31,.39;0,0,0;box;none;@ink2;;1.66,.39,0,0;1
+prim;tree seat;;12.82,8.4,-2.725;3.2,3.2,.45;0,0,0;cyl;hull;@timber;;5.027,.225,0,0;1
+prim;tree ring;;12.82,8.4,-2.415;2.2,2.2,.17;0,0,0;cyl;none;@stone;;3.456,.085,0,0;1
+bot orange;island tree;;12.82,8.4,.196;4.473,3.874,5.791;0,0,40;mesh;none;@crop/peat/stone;;1,1,0,0;1
+prim;directory;;9.72,11.6,-1.85;1,.14,2.2;0,0,0;box;hull;@ink2;;1,2.2,0,0;1
+prim;sign directory;;9.72,11.69,-1.45;.9,.04,1.116;0,0,180;box;none;@ssign;;.1455,.3613,-.0479,-.2949;1
+prim;sign directory;;9.72,11.51,-1.45;.9,.04,1.116;0,0,0;box;none;@ssign;;.1455,.3613,-.0479,-.2949;1
+prim;directory;;16.72,5.4,-1.85;1,.14,2.2;0,0,0;box;hull;@ink2;;1,2.2,0,0;1
+prim;sign directory;;16.72,5.49,-1.45;.9,.04,1.116;0,0,180;box;none;@ssign;;.1455,.3613,-.0479,-.2949;1
+prim;sign directory;;16.72,5.31,-1.45;.9,.04,1.116;0,0,0;box;none;@ssign;;.1455,.3613,-.0479,-.2949;1
+prim;bed curb;;3.37,-35.7,-2.71;2.7,.2,.48;0,0,0;box;hull;@stone;;1.35,.24,0,0;1
+prim;bed curb;;3.37,-39.4,-2.71;2.7,.2,.48;0,0,0;box;hull;@stone;;1.35,.24,0,0;1
+prim;bed curb;;2.12,-37.55,-2.71;.2,3.5,.48;0,0,0;box;hull;@stone;;1.75,.24,0,0;1
+prim;bed curb;;4.62,-37.55,-2.71;.2,3.5,.48;0,0,0;box;hull;@stone;;1.75,.24,0,0;1
+prim;bed soil;;3.37,-37.55,-2.75;2.3,3.5,.4;0,0,0;box;none;@soil;;2.3,3.5,0,0;1
+hab planter;planting;;3.37,-36.417,-2.46;2.139,1.097,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;3.37,-37.55,-2.46;2.139,1.097,1.26;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planting;;3.37,-38.683,-2.46;2.139,1.097,1.26;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+prim;bed curb;;1.92,-30.4,-2.71;2.2,.2,.48;0,0,0;box;hull;@stone;;1.1,.24,0,0;1
