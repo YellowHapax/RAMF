@@ -1,0 +1,33 @@
+hab sofa;sofa;;-2.485,-4.525,.605;1.8,.88,.86;0,0,90;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab sofa;sofa;;.315,-4.525,.605;1.8,.88,.86;0,0,90;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab sofa;sofa;;3.115,-4.525,.605;1.8,.88,.86;0,0,90;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab sofa;sofa;;-2.485,-6.725,.605;1.8,.88,.86;0,0,90;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab sofa;sofa;;.315,-6.725,.605;1.8,.88,.86;0,0,90;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab sofa;sofa;;3.115,-6.725,.605;1.8,.88,.86;0,0,90;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+prim;seat back;;-2.945,-5.625,.625;.04,4.04,.9;0,0,0;box;hull;@timber;;2.02,.45,0,0;1
+prim;seat back;;-.145,-5.625,.625;.04,4.04,.9;0,0,0;box;hull;@timber;;2.02,.45,0,0;1
+prim;seat back;;2.655,-5.625,.625;.04,4.04,.9;0,0,0;box;hull;@timber;;2.02,.45,0,0;1
+prim;tree ring;;2.075,.075,.4;3,3,.45;0,0,0;cyl;hull;@stone;;4.712,.225,0,0;1
+bot orange;orange tree;;2.075,.075,1.954;2.801,2.425,3.518;0,0,0;mesh;none;@crop/peat/stone;;1,1,0,0;1
+hab planter;planter;;-2.525,8.725,.775;2.1,1.2,1.2;0,0,0;mesh;hull;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planter;;.075,8.725,.775;2.1,1.2,1.2;0,0,0;mesh;hull;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planter;;8.525,.075,.775;2.1,1.2,1.2;0,0,90;mesh;hull;@leaf/soil/stone;;1,1,0,0;1
+hab planter;planter;;8.525,-7.625,.775;2.1,1.2,1.2;0,0,90;mesh;hull;@leaf/soil/stone;;1,1,0,0;1
+prim;weather board goes here;;-4.365,-5.925,2.275;.06,4.6,1.6;0,0,0;box;none;@ink2;;4.6,1.6,0,0;1
+prim;sign welcome;;-4.405,3.975,3.425;4.6,.04,.815;0,0,90;box;none;@asign;;.2334,.0811,.2715,.3716;1
+prim;sign screening;;-4.405,-.425,3.015;2.9,.04,.503;0,0,90;box;none;@asign;;.1455,.0488,-.04,.3877;1
+prim;sign roof;;4.875,-7.845,3.075;1.7,.04,.416;0,0,180;box;none;@asign;;.0869,.041,-.1807,.3047;1
+prim;step;;5.64,-8.65,.235;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;5.351,-8.65,.414;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;5.062,-8.65,.593;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;4.773,-8.65,.772;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;4.483,-8.65,.952;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;4.194,-8.65,1.131;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;3.905,-8.65,1.31;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;3.615,-8.65,1.49;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;3.326,-8.65,1.669;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;3.037,-8.65,1.848;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;2.748,-8.65,2.027;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;2.458,-8.65,2.207;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;2.169,-8.65,2.386;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1
+prim;step;;1.88,-8.65,2.565;.309,1.35,.239;0,0,0;box;none;@timber;;.1546,.675,0,0;1

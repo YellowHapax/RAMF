@@ -1,0 +1,30 @@
+hab desk;desk;lit,lights,2,0.06;-19.525,8.915,.795;1.4,.9,1.24;0,0,0;mesh;hull;@cloth/dark/lamp/screen/timber;;1,1,0,0;1
+hab desk;desk;lit,lights,2,0.06;-17.225,8.915,.795;1.4,.9,1.24;0,0,0;mesh;hull;@cloth/dark/lamp/screen/timber;;1,1,0,0;1
+hab shelves;files;;-14.125,9.165,1.225;1.8,.4,2.1;0,0,0;mesh;hull;@cloth/linen/red/timber/white;;1,1,0,0;1
+hab shelves;files;;-12.225,9.165,1.225;1.8,.4,2.1;0,0,0;mesh;hull;@cloth/linen/red/timber/white;;1,1,0,0;1
+hab sofa;sofa;;-11.125,4.525,.605;1.8,.88,.86;0,0,180;mesh;hull;@cloth/linen/timber;;1,1,0,0;1
+hab table;table;;-19.525,5.875,.625;.8,1.84,.9;0,0,90;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+hab shelves;baggage shelves;;-20.125,-1.265,1.225;1.8,.4,2.1;0,0,180;mesh;hull;@cloth/linen/red/timber/white;;1,1,0,0;1
+hab shelves;baggage shelves;;-18.225,-1.265,1.225;1.8,.4,2.1;0,0,180;mesh;hull;@cloth/linen/red/timber/white;;1,1,0,0;1
+hab shelves;baggage shelves;;-13.125,-1.265,1.225;1.8,.4,2.1;0,0,180;mesh;hull;@cloth/linen/red/timber/white;;1,1,0,0;1
+hab shelves;baggage shelves;;-11.225,-1.265,1.225;1.8,.4,2.1;0,0,180;mesh;hull;@cloth/linen/red/timber/white;;1,1,0,0;1
+prim;baggage;;-19.325,2.775,.485;1.2,.7,.62;0,0,0;box;hull;@timber;;.6,.35,0,0;1
+prim;baggage;;-19.225,2.775,1.01;.7,.5,.43;0,0,0;box;hull;@steel;;.35,.25,0,0;1
+prim;baggage;;-17.625,2.975,.425;.8,.6,.5;0,0,0;box;hull;@dark;;.8,.6,0,0;1
+prim;baggage;;-11.925,2.875,.55;1,.6,.75;0,0,0;box;hull;@timber;;.5,.375,0,0;1
+prim;baggage;;-12.025,2.875,1.1;.6,.4,.35;0,0,0;box;hull;@cloth;;.3,.2,0,0;1
+prim;sign compass;;-13.125,-7.225,.181;2.5,2.5,.012;0,0,0;box;none;@asign;;.1553,.3105,-.0762,.0996;1
+prim;sign map;;-21.175,-7.125,1.925;3.6,.04,.9;0,0,90;box;none;@asign;;.749,.373,-.125,-.252;1
+hab planter;planter;;-20.025,-5.775,.775;2.1,1.2,1.2;0,0,0;mesh;hull;@leaf/soil/stone;;1,1,0,0;1
+hab seat;bench;;-9.945,-7.225,.665;2.2,.7,.98;0,0,270;mesh;hull;@cloth/timber;;1,1,0,0;1
+prim;sign lift down;;-11.725,-5.095,3.035;2.2,.04,.532;0,0,0;box;none;@asign;;.1162,.0547,-.1738,.3848;1
+prim;sign gallery;;-6.725,-9.355,2.955;1.9,.04,.38;0,0,180;box;none;@asign;;.1162,.0449,.0938,.3897;1
+HS exit light;exit light lobby;lit,exit,1,.10,escape,2,.45;-13.125,-9.287,2.855;.852,.173,.22;0,0,180;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;slat;;-3.38,.74,4.395;.09,17.23,.28;0,0,0;box;none;@timber;;8.615,.14,0,0;1
+prim;slat;;-2.5,.74,4.395;.09,17.23,.28;0,0,0;box;none;@timber;;8.615,.14,0,0;1
+prim;slat;;-1.62,.74,4.395;.09,17.23,.28;0,0,0;box;none;@timber;;8.615,.14,0,0;1
+prim;slat;;-.74,.74,4.395;.09,17.23,.28;0,0,0;box;none;@timber;;8.615,.14,0,0;1
+prim;slat;;.14,.74,4.395;.09,17.23,.28;0,0,0;box;none;@timber;;8.615,.14,0,0;1
+prim;slat;;1.02,.74,4.395;.09,17.23,.28;0,0,0;box;none;@timber;;8.615,.14,0,0;1
+prim;slat;;1.9,.74,4.395;.09,17.23,.28;0,0,0;box;none;@timber;;8.615,.14,0,0;1
+prim;slat;;2.78,.74,4.395;.09,17.23,.28;0,0,0;box;none;@timber;;8.615,.14,0,0;1

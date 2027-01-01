@@ -1,0 +1,43 @@
+finish;asign;1,1,1,1;arrivals signs;0
+finish;brass;1,.95,.85,1;brass;1
+finish;conc;.86,.86,.84,1;concrete wall;.062
+finish;deckc;.84,.84,.82,1;concrete roof;.062
+finish;dglass;.3,.4,.46,.42;;1
+finish;hid;1,1,1,0;;1
+finish;ink2;.1,.11,.13,1;;1
+finish;lamp;1,.94,.82,1;;1
+finish;leaf;1,1,1,1;foliage;0
+finish;pave;.86,.84,.8,1;concrete paving;.062
+finish;soil;.3,.23,.17,1;;1
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;timber;1,1,1,1;timber;.5
+align;Sim centre;.6,-92.325,4.615
+prim;Arrivals gallery;;0,0,0;26.8,3.15,.45;0,0,0;box;hull;@timber;;13.4,1.575,0,0;1
+prim;forecourt;;16.4,9.275,.09;6,21.7,.23;0,0,0;box;hull;@pave;;p,.0312,.0312,-.4375,.3094;1
+prim;gallery pier;;-12.2,-.925,-2.02;.5,.5,3.59;0,0,0;box;hull;@conc;;p,.0312,.0312,-.225,-.3281;1
+prim;gallery pier;;-7.2,-.925,-2.02;.5,.5,3.59;0,0,0;box;hull;@conc;;p,.0312,.0312,.0875,-.3281;1
+prim;gallery pier;;-2.2,-.925,-2.02;.5,.5,3.59;0,0,0;box;hull;@conc;;p,.0312,.0312,.4,-.3281;1
+prim;gallery pier;;2.8,-.925,-2.02;.5,.5,3.59;0,0,0;box;hull;@conc;;p,.0312,.0312,-.2875,-.3281;1
+prim;gallery pier;;7.8,-.925,-2.02;.5,.5,3.59;0,0,0;box;hull;@conc;;p,.0312,.0312,.025,-.3281;1
+prim;gallery pier;;12.8,-.925,-2.02;.5,.5,3.59;0,0,0;box;hull;@conc;;p,.0312,.0312,.3375,-.3281;1
+prim;wall gallery s;;0,-1.45,.4;26.8,.25,.35;0,0,0;box;hull;@conc;;p,.0312,.0312,-.4625,-.3609;1
+prim;wall gallery w;;-13.275,.125,.4;.25,2.9,.35;0,0,0;box;hull;@conc;;p,.0312,.0312,-.2922,-.2625;1
+prim;glass gallery;;0,-1.45,1.975;26.3,.03,2.8;0,0,0;box;hull;@dglass;;26.3,2.8,0,0;1
+prim;mullion;;-10.958,-1.45,1.975;.06,.12,2.8;0,0,0;box;none;@ink2;;.12,2.8,0,0;1
+prim;mullion;;-8.767,-1.45,1.975;.06,.12,2.8;0,0,0;box;none;@ink2;;.12,2.8,0,0;1
+prim;mullion;;-6.575,-1.45,1.975;.06,.12,2.8;0,0,0;box;none;@ink2;;.12,2.8,0,0;1
+prim;mullion;;-4.383,-1.45,1.975;.06,.12,2.8;0,0,0;box;none;@ink2;;.12,2.8,0,0;1
+prim;mullion;;-2.192,-1.45,1.975;.06,.12,2.8;0,0,0;box;none;@ink2;;.12,2.8,0,0;1
+prim;mullion;;0,-1.45,1.975;.06,.12,2.8;0,0,0;box;none;@ink2;;.12,2.8,0,0;1
+prim;mullion;;2.192,-1.45,1.975;.06,.12,2.8;0,0,0;box;none;@ink2;;.12,2.8,0,0;1
+prim;mullion;;4.383,-1.45,1.975;.06,.12,2.8;0,0,0;box;none;@ink2;;.12,2.8,0,0;1
+prim;mullion;;6.575,-1.45,1.975;.06,.12,2.8;0,0,0;box;none;@ink2;;.12,2.8,0,0;1
+prim;mullion;;8.767,-1.45,1.975;.06,.12,2.8;0,0,0;box;none;@ink2;;.12,2.8,0,0;1
+prim;mullion;;10.958,-1.45,1.975;.06,.12,2.8;0,0,0;box;none;@ink2;;.12,2.8,0,0;1
+prim;glass gallery;;-13.275,.125,1.975;.03,2.9,2.8;0,0,0;box;hull;@dglass;;2.9,2.8,0,0;1
+prim;mullion;;-13.275,.125,1.975;.12,.06,2.8;0,0,0;box;none;@ink2;;.12,2.8,0,0;1
+prim;wall gallery over;;0,-1.45,3.5;26.8,.25,.25;0,0,0;box;hull;@conc;;p,.0312,.0312,-.4625,-.3609;1
+prim;wall gallery over;;-13.275,.125,3.5;.25,2.9,.25;0,0,0;box;hull;@conc;;p,.0312,.0312,-.2922,-.2625;1
+prim;wall gallery e over;;13.275,.125,3.175;.25,2.9,.9;0,0,0;box;hull;@conc;;.181,.056,0,0;1
+prim;wall gallery e;;13.275,1.25,1.475;.25,.65,2.5;0,0,0;box;hull;@conc;;.041,.156,0,0;1

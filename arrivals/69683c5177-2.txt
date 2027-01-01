@@ -1,0 +1,28 @@
+prim;mullion;;9.325,-5.525,1.565;.12,.06,2.54;0,0,0;box;none;@ink2;;.12,2.54,0,0;1
+prim;mullion;;9.325,-7.325,1.565;.12,.06,2.54;0,0,0;box;none;@ink2;;.12,2.54,0,0;1
+prim;wall east end;;9.325,9.125,1.505;.3,.5,2.66;0,0,0;box;hull;@conc/conc/conc/conc/plaster/conc;;p,.0312,.0312,.3656,.0031;1
+prim;wall east end;;9.325,-9.4,1.505;.3,.55,2.66;0,0,0;box;hull;@conc/conc/conc/conc/plaster/conc;;p,.0312,.0312,.3656,-.1547;1
+prim;wall south over;;-6.025,-9.525,3.875;30.4,.3,1.4;0,0,0;box;hull;@conc/plaster/conc/plaster/conc/conc;;1.9,.088,0,0;1
+prim;wall south;;-21.025,-9.525,1.675;.4,.3,3;0,0,0;box;hull;@conc/plaster/conc/plaster/conc/conc;;.025,.188,0,0;1
+prim;wall south sill;;-19.225,-9.525,.625;3.2,.3,.9;0,0,0;box;hull;@conc/plaster/conc/plaster/conc/conc;;.2,.056,0,0;1
+prim;window south;;-19.225,-9.525,2.125;3.2,.03,2.1;0,0,0;box;hull;@glass;;3.2,2.1,0,0;1
+prim;wall south;;-15.975,-9.525,1.675;3.3,.3,3;0,0,0;box;hull;@conc/plaster/conc/plaster/conc/conc;;.206,.188,0,0;1
+prim;wall south head;;-13.125,-9.525,2.925;2.4,.3,.5;0,0,0;box;hull;@conc/plaster/conc/plaster/conc/conc;;.15,.031,0,0;1
+prim;wall south;;-9.925,-9.525,1.675;4,.3,3;0,0,0;box;hull;@conc/plaster/conc/plaster/conc/conc;;.25,.188,0,0;1
+prim;wall south head;;-6.725,-9.525,2.925;2.4,.3,.5;0,0,0;box;hull;@conc/plaster/conc/plaster/conc/conc;;.15,.031,0,0;1
+prim;wall south;;-4.525,-9.525,1.675;2,.3,3;0,0,0;box;hull;@conc/plaster/conc/plaster/conc/conc;;.125,.188,0,0;1
+prim;wall south sill;;2.475,-9.525,.35;12,.3,.35;0,0,0;box;hull;@conc/plaster/conc/plaster/conc/conc;;.75,.022,0,0;1
+prim;window south;;2.475,-9.525,1.85;12,.03,2.65;0,0,0;box;hull;@glass;;12,2.65,0,0;1
+prim;wall south;;8.825,-9.525,1.675;.7,.3,3;0,0,0;box;hull;@conc/plaster/conc/plaster/conc/conc;;.044,.188,0,0;1
+prim;wall reception w over;;-4.525,0,3.625;.2,18.75,1.9;0,0,0;box;hull;@plaster;;4.688,.475,0,0;1
+prim;wall reception w;;-4.525,8.55,1.425;.2,1.65,2.5;0,0,0;box;hull;@plaster;;.413,.625,0,0;1
+prim;wall reception w head;;-4.525,7.125,2.662;.2,1.2,.025;0,0,0;box;hull;@plaster;;.3,.006,0,0;1
+prim;wall reception w;;-4.525,3.8,1.425;.2,5.45,2.5;0,0,0;box;hull;@plaster;;1.363,.625,0,0;1
+prim;wall reception w;;-4.525,-5.65,1.425;.2,7.45,2.5;0,0,0;box;hull;@plaster;;1.862,.625,0,0;1
+prim;wall washroom w;;-10.025,6.725,2.375;.2,5.3,4.4;0,0,0;box;hull;@plaster;;1.325,1.1,0,0;1
+prim;wall north rooms over;;-12.925,3.975,3.612;16.6,.2,1.925;0,0,0;box;hull;@plaster;;4.15,.481,0,0;1
+prim;wall north rooms;;-18.675,3.975,1.413;5.1,.2,2.475;0,0,0;box;hull;@plaster;;1.275,.619,0,0;1
+prim;wall north rooms;;-9.775,3.975,1.413;10.3,.2,2.475;0,0,0;box;hull;@plaster;;2.575,.619,0,0;1
+prim;wall screening w over;;-9.475,1.2,3.612;.2,5.35,1.925;0,0,0;box;hull;@plaster;;1.338,.481,0,0;1
+prim;wall screening w;;-9.475,2.975,1.413;.2,1.8,2.475;0,0,0;box;hull;@plaster;;.45,.619,0,0;1
+prim;wall screening w;;-9.475,-.3,1.413;.2,2.35,2.475;0,0,0;box;hull;@plaster;;.588,.619,0,0;1

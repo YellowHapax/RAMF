@@ -1,0 +1,49 @@
+finish;asign;1,1,1,1;arrivals signs;0
+finish;brass;1,.95,.85,1;brass;1
+finish;cloth;.86,.52,.36,1;plaster;.5
+finish;conc;.86,.86,.84,1;concrete wall;.062
+finish;crop;1,1,1,1;crops;0
+finish;dark;.2,.21,.23,1;;1
+finish;dglass;.3,.4,.46,.42;;1
+finish;edge;.8,.79,.75,1;;1
+finish;glass;.62,.8,.84,.28;;1
+finish;go;.35,.88,.52,1;;1
+finish;hid;1,1,1,0;;1
+finish;ink;.12,.13,.15,1;;1
+finish;ink2;.1,.11,.13,1;;1
+finish;lamp;1,.94,.82,1;;1
+finish;leaf;1,1,1,1;foliage;0
+finish;linen;.92,.9,.85,1;plaster;.5
+finish;mirror;.72,.8,.83,1;;1
+finish;peat;.22,.16,.12,1;;1
+finish;plaster;.97,.96,.93,1;plaster;.25
+finish;red;.8,.16,.12,1;;1
+finish;screen;.1,.12,.14,1;;1
+finish;soil;.3,.23,.17,1;;1
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;ter;1,1,1,1;terrazzo;.25
+finish;timber;1,1,1,1;timber;.5
+finish;white;.93,.93,.91,1;;1
+align;Sim centre;4.525,-81.075,4.665
+prim;Arrivals floor;;0,0,0;18.95,19.35,.35;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;4.7375,4.8375,0,0;1
+prim;floor west;;-15.5,4.1,0;12.05,11.15,.35;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;3.0125,2.7875,0,0;1
+prim;floor lobby;;-15.5,-7.375,0;12.05,4.6,.35;0,0,0;box;hull;@timber;;6.025,2.3,0,0;1
+prim;wall north over;;-6.025,9.525,3.975;31,.3,1.2;0,0,0;box;hull;@conc/plaster/conc/conc/conc/conc;;1.938,.075,0,0;1
+prim;wall north;;-20.525,9.525,1.775;2,.3,3.2;0,0,0;box;hull;@conc/plaster/conc/conc/conc/conc;;.125,.2,0,0;1
+prim;wall north sill;;-16.275,9.525,.625;6.5,.3,.9;0,0,0;box;hull;@conc/plaster/conc/conc/conc/conc;;.406,.056,0,0;1
+prim;window north;;-16.275,9.525,2.225;6.5,.03,2.3;0,0,0;box;hull;@glass;;6.5,2.3,0,0;1
+prim;wall north;;-8.075,9.525,1.775;9.9,.3,3.2;0,0,0;box;hull;@conc/plaster/conc/conc/conc/conc;;.619,.2,0,0;1
+prim;wall north sill;;2.875,9.525,.625;12,.3,.9;0,0,0;box;hull;@conc/plaster/conc/conc/conc/conc;;.75,.056,0,0;1
+prim;window north;;2.875,9.525,2.225;12,.03,2.3;0,0,0;box;hull;@glass;;12,2.3,0,0;1
+prim;wall north;;9.175,9.525,1.775;.6,.3,3.2;0,0,0;box;hull;@conc/plaster/conc/conc/conc/conc;;.037,.2,0,0;1
+prim;wall west;;-21.375,-.15,2.375;.3,19.05,4.4;0,0,0;box;hull;@conc/conc/plaster/conc/conc/conc;;1.191,.275,0,0;1
+prim;wall east over;;9.325,-.15,3.705;.3,19.05,1.74;0,0,0;box;hull;@conc/conc/conc/conc/plaster/conc;;1.191,.109,0,0;1
+prim;wall east sill;;9.325,6.375,.235;.3,5,.12;0,0,0;box;hull;@conc;;p,.0312,.0312,.3656,-.1687;1
+prim;glass east;;9.325,6.375,1.565;.03,5,2.54;0,0,0;box;hull;@dglass;;5,2.54,0,0;1
+prim;mullion;;9.325,7.208,1.565;.12,.06,2.54;0,0,0;box;none;@ink2;;.12,2.54,0,0;1
+prim;mullion;;9.325,5.542,1.565;.12,.06,2.54;0,0,0;box;none;@ink2;;.12,2.54,0,0;1
+prim;wall east sill;;9.325,.075,.235;.3,2,.12;0,0,0;box;hull;@conc;;p,.0312,.0312,.3656,.4375;1
+prim;glass east;;9.325,.075,1.565;.03,2,2.54;0,0,0;box;hull;@dglass;;2,2.54,0,0;1
+prim;wall east sill;;9.325,-6.425,.235;.3,5.4,.12;0,0,0;box;hull;@conc;;p,.0312,.0312,.3656,.0312;1
+prim;glass east;;9.325,-6.425,1.565;.03,5.4,2.54;0,0,0;box;hull;@dglass;;5.4,2.54,0,0;1

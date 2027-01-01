@@ -3,4 +3,4 @@ mesh;1 Habitation kit v0.1;hab balcony;hab basins;hab bath L;hab bath R;hab bed;
 mesh;2 Shared pieces v0.1;HS apc;HS door leaf;HS exit light
 mesh;a plain box named prim;prim
 texture;2 Textures;brass;dark terrazzo;falls;foliage;plaster;sky;steel;terrazzo;timber;water
-script;3 Scripts;room_builder;room_library;room_apc;room_door
+script;3 Scripts;room_builder;room_library;room_apc;room_door;lift_car

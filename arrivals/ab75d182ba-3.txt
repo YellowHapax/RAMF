@@ -1,0 +1,28 @@
+hab lamp;lamp;lit,lights,1,0.10;-3.325,.025,26.949;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,10,0.6;-3.325,.025,26.203;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;landing 9;;-3.275,.025,27.099;1.5,3.3,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.375,.825,0,0;1
+hab stair;stair 9;;-5.75,.025,28.612;3.45,3.3,3.166;0,0,180;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.5;-3.625,.025,29.499;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.325,.025,29.945;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;landing 10;;-3.275,.025,30.095;1.5,3.3,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.375,.825,0,0;1
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.5;-3.625,.025,32.495;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.325,.025,34.395;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;rail stair top;;-3.995,.85,30.715;.024,1.61,1.04;0,0,0;box;hull;@glass;;1.61,1.04,0,0;1
+prim;rail stair top;;-3.995,.85,31.258;.06,1.61,.045;0,0,0;box;none;@steel;;.03,.805,0,0;1
+hab frame;door frame;;-3.2,-1.7,31.433;1.35,.19,2.475;0,0,0;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;door stair-top;door,home,s,1.05,stair-top,-3.275,-1.700,31.398;-3.275,-1.7,31.398;1.08,.05,2.39;0,0,0;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+HS exit light;exit light stair;lit,exit,1,.10,escape,2,.45;-3.275,-1.537,32.875;.852,.173,.22;0,0,180;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;lift door hub;door,lift,n,1.80,arr0,-0.025,1.715,1.440;-.025,1.715,1.44;1.8,.03,2.39;0,0,0;box;hull;@glass;;1.8,2.39,0,0;1
+prim;lift door top;door,lift,n,1.80,arr1,-0.025,-1.655,31.400;-.025,-1.655,31.4;1.8,.03,2.39;0,0,0;box;hull;@glass;;1.8,2.39,0,0;1
+prim;lift jamb;;-1.015,-1.795,31.405;.18,.04,2.42;0,0,0;box;none;@brass;;.18,2.42,0,0;1
+prim;lift jamb;;.965,-1.795,31.405;.18,.04,2.42;0,0,0;box;none;@brass;;.18,2.42,0,0;1
+prim;lift head;;-.025,-1.795,32.675;2.16,.04,.12;0,0,0;box;none;@brass;;2.16,.12,0,0;1
+prim;guide rail;;-2.175,.845,17.215;.06,.06,34.16;0,0,0;box;none;@steel;;.03,17.08,0,0;1
+prim;guide rail;;-2.175,-.855,17.215;.06,.06,34.16;0,0,0;box;none;@steel;;.03,17.08,0,0;1
+prim;guide rail;;2.025,.845,17.215;.06,.06,34.16;0,0,0;box;none;@steel;;.03,17.08,0,0;1
+prim;guide rail;;2.025,-.855,17.215;.06,.06,34.16;0,0,0;box;none;@steel;;.03,17.08,0,0;1
+prim;shaft light strip;lit,lights,-1,.06;2.16,.025,7.735;.03,.1,5;0,0,0;box;none;@lamp;;.1,5,0,0;1
+prim;shaft light strip;lit,lights,-1,.06;2.16,.025,14.735;.03,.1,5;0,0,0;box;none;@lamp;;.1,5,0,0;1
+prim;shaft light strip;lit,lights,-1,.06;2.16,.025,21.735;.03,.1,5;0,0,0;box;none;@lamp;;.1,5,0,0;1
+prim;shaft light strip;lit,lights,-1,.06;2.16,.025,28.735;.03,.1,5;0,0,0;box;none;@lamp;;.1,5,0,0;1
+prim;shaft cap;;-3.675,.025,34.52;11.7,3.3,.15;0,0,0;box;hull;@conc;;p,.0312,.0312,-.1781,.2281;1

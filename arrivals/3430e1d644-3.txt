@@ -1,0 +1,29 @@
+hab planter;low planting;;-6.875,-5.063,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-6.875,-6.348,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-6.875,-7.633,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,7.783,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,6.498,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,5.213,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,3.929,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,2.644,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,1.36,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,.075,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,-1.21,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,-2.494,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,-3.779,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,-5.063,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,-6.348,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-4.525,-7.633,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+prim;bed curb;;2.5,9.075,.56;5.2,.2,.5;0,0,0;box;hull;@stone;;2.6,.25,0,0;1
+prim;bed curb;;2.5,-8.425,.56;5.2,.2,.5;0,0,0;box;hull;@stone;;2.6,.25,0,0;1
+prim;bed curb;;0,.325,.56;.2,17.3,.5;0,0,0;box;hull;@stone;;8.65,.25,0,0;1
+prim;bed curb;;5,.325,.56;.2,17.3,.5;0,0,0;box;hull;@stone;;8.65,.25,0,0;1
+prim;bed soil;;2.5,.325,.52;4.8,17.3,.42;0,0,0;box;none;@soil;;4.8,17.3,0,0;1
+Shortleaf pine edge;young pine;;2.509,6.459,2.593;2.171,2.192,4.019;0,0,100;mesh;none;@pineA;;1,1,0,0;1
+Shortleaf pine edge;young pine;;1.915,.877,2.209;1.733,1.75,3.208;0,0,170;mesh;none;@pineB;;1,1,0,0;1
+Shortleaf pine edge;young pine;;3.089,-4.511,2.559;2.133,2.153,3.947;0,0,290;mesh;none;@pineA;;1,1,0,0;1
+hab planter;low planting;;1.325,8.263,.762;2.285,1.28,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;1.325,6.94,.762;2.285,1.28,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;1.325,5.617,.762;2.285,1.28,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;1.325,4.294,.762;2.285,1.28,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;1.325,2.971,.762;2.285,1.28,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1

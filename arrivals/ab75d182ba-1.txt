@@ -1,0 +1,37 @@
+finish;brass;1,.95,.85,1;brass;1
+finish;conc;.86,.86,.84,1;concrete wall;.062
+finish;dark;.2,.21,.23,1;;1
+finish;edge;.8,.79,.75,1;;1
+finish;glass;.62,.8,.84,.28;;1
+finish;hid;1,1,1,0;;1
+finish;lamp;1,.94,.82,1;;1
+finish;plaster;.97,.96,.93,1;plaster;.25
+finish;steel;.42,.44,.46,1;steel;.5
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;ter;1,1,1,1;terrazzo;.25
+finish;timber;1,1,1,1;timber;.5
+align;Sim centre;-7.175,-84.375,-25.355
+prim;Arrivals lift pit;;0,0,0;4.85,3.55,.23;0,0,0;box;hull;@conc;;p,.0312,.0312,.0516,.2266;1
+prim;wall shaft n;;-3.55,1.75,22.245;11.95,.15,24.7;0,0,0;box;hull;@conc/conc/plaster/plaster/conc/conc;;p,.0312,.0312,-.1703,.3359;1
+prim;wall shaft e;;2.3,.025,22.245;.25,3.3,24.7;0,0,0;box;hull;@conc/conc/plaster/conc/conc/conc;;p,.0312,.0312,.1953,.2281;1
+prim;wall shaft w;;-9.425,.025,22.245;.2,3.3,24.7;0,0,0;box;hull;@conc;;p,.0312,.0312,.4625,.2281;1
+prim;wall shaft s below;;-3.55,-1.7,19.87;11.95,.15,19.95;0,0,0;box;hull;@conc;;p,.0312,.0312,-.1703,.1203;1
+prim;wall shaft s;;-6.7,-1.7,32.22;5.65,.15,4.75;0,0,0;box;hull;@plaster;;1.4125,1.1875,0,0;1
+prim;wall shaft s;;-1.8,-1.7,32.22;1.75,.15,4.75;0,0,0;box;hull;@plaster;;.4375,1.1875,0,0;1
+prim;wall shaft s;;1.65,-1.7,32.22;1.55,.15,4.75;0,0,0;box;hull;@plaster;;.3875,1.1875,0,0;1
+prim;wall shaft s over;;-3.275,-1.7,33.633;1.2,.15,1.925;0,0,0;box;hull;@plaster;;.3,.4813,0,0;1
+prim;wall shaft s over;;-.025,-1.7,33.605;1.8,.15,1.98;0,0,0;box;hull;@plaster;;.45,.495,0,0;1
+prim;sill;;-3.275,-1.7,30.02;1.2,.15,.35;0,0,0;box;hull;@stone;;.6,.175,0,0;1
+prim;sill;;-.025,-1.7,30.02;1.8,.15,.35;0,0,0;box;hull;@stone;;.9,.175,0,0;1
+prim;wall stair and lift;;-2.425,.025,17.415;.2,3.3,34.36;0,0,0;box;hull;@conc;;p,.0312,.0312,-.1,.2281;1
+prim;wall riser;;-7.55,.025,17.415;.15,3.3,34.36;0,0,0;box;hull;@conc;;p,.0312,.0312,-.4203,.2281;1
+prim;landing 0;;-3.275,.025,.135;1.5,3.3,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.375,.825,0,0;1
+hab stair;stair 0;;-5.75,.025,1.648;3.45,3.3,3.166;0,0,180;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.5;-3.625,.025,2.535;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.325,.025,2.981;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;landing 1;;-3.275,.025,3.131;1.5,3.3,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.375,.825,0,0;1
+hab stair;stair 1;;-5.75,.025,4.644;3.45,3.3,3.166;0,0,180;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.5;-3.625,.025,5.531;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.325,.025,5.977;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;landing 2;;-3.275,.025,6.127;1.5,3.3,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.375,.825,0,0;1
+hab stair;stair 2;;-5.75,.025,7.64;3.45,3.3,3.166;0,0,180;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1

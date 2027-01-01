@@ -1,0 +1,5 @@
+Arrivals 1 hall;69683c5177;8;207
+Arrivals 2 lift and stair;ab75d182ba;4;80
+Arrivals 3 roof garden;3430e1d644;6;158
+Arrivals 4 gallery and forecourt;1c1af7192b;3;79
+Arrivals lift car;1db0f5ff97;1;13

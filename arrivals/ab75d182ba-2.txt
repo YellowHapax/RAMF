@@ -1,0 +1,27 @@
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.5;-3.625,.025,8.527;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.325,.025,8.973;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,10,0.6;-3.325,.025,8.227;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;landing 3;;-3.275,.025,9.123;1.5,3.3,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.375,.825,0,0;1
+hab stair;stair 3;;-5.75,.025,10.636;3.45,3.3,3.166;0,0,180;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.5;-3.625,.025,11.523;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.325,.025,11.969;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;landing 4;;-3.275,.025,12.119;1.5,3.3,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.375,.825,0,0;1
+hab stair;stair 4;;-5.75,.025,13.632;3.45,3.3,3.166;0,0,180;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.5;-3.625,.025,14.519;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.325,.025,14.965;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;landing 5;;-3.275,.025,15.115;1.5,3.3,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.375,.825,0,0;1
+hab stair;stair 5;;-5.75,.025,16.628;3.45,3.3,3.166;0,0,180;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.5;-3.625,.025,17.515;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.325,.025,17.961;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,10,0.6;-3.325,.025,17.215;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;landing 6;;-3.275,.025,18.111;1.5,3.3,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.375,.825,0,0;1
+hab stair;stair 6;;-5.75,.025,19.624;3.45,3.3,3.166;0,0,180;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.5;-3.625,.025,20.511;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.325,.025,20.957;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;landing 7;;-3.275,.025,21.107;1.5,3.3,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.375,.825,0,0;1
+hab stair;stair 7;;-5.75,.025,22.62;3.45,3.3,3.166;0,0,180;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.5;-3.625,.025,23.507;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+hab lamp;lamp;lit,lights,1,0.10;-3.325,.025,23.953;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
+prim;landing 8;;-3.275,.025,24.103;1.5,3.3,.2;0,0,0;box;hull;@ter/edge/edge/edge/edge/plaster;;.375,.825,0,0;1
+hab stair;stair 8;;-5.75,.025,25.616;3.45,3.3,3.166;0,0,180;mesh;mesh;@glass/plaster/steel/stone;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,1.0,9,0.5;-3.625,.025,26.503;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

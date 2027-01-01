@@ -1,0 +1,30 @@
+prim;parapet east;;21.75,0,.485;.3,18.75,.35;0,0,0;box;hull;@conc;;p,.0312,.0312,.3906,.4328;1
+prim;parapet glass east;;21.75,0,1.01;.04,18.75,.7;0,0,0;box;hull;@glass;;18.75,.7,0,0;1
+prim;rail east;;21.75,0,1.385;.08,18.75,.05;0,0,0;box;none;@steel;;.04,9.375,0,0;1
+prim;parapet south w;;-.025,-9.525,.485;18.95,.3,.35;0,0,0;box;hull;@conc;;p,.0312,.0312,.0297,-.1625;1
+prim;parapet glass south w;;-.025,-9.525,1.01;18.95,.04,.7;0,0,0;box;hull;@glass;;18.95,.7,0,0;1
+prim;rail south w;;-.025,-9.525,1.385;18.95,.08,.05;0,0,0;box;none;@steel;;9.475,.04,0,0;1
+prim;parapet south e;;19.975,-9.525,.485;3.85,.3,.35;0,0,0;box;hull;@conc;;p,.0312,.0312,.2797,-.1625;1
+prim;parapet glass south e;;19.975,-9.525,1.01;3.85,.04,.7;0,0,0;box;hull;@glass;;3.85,.7,0,0;1
+prim;rail south e;;19.975,-9.525,1.385;3.85,.08,.05;0,0,0;box;none;@steel;;1.925,.04,0,0;1
+prim;parapet bridge gate, until the bridge is built;;10.5,9.525,.485;1.8,.3,.35;0,0,0;box;hull;@conc;;p,.0312,.0312,-.3125,.0281;1
+prim;parapet glass bridge gate, until the bridge is built;;10.5,9.525,1.01;1.8,.04,.7;0,0,0;box;hull;@glass;;1.8,.7,0,0;1
+prim;rail bridge gate, until the bridge is built;;10.5,9.525,1.385;1.8,.08,.05;0,0,0;box;none;@steel;;.9,.04,0,0;1
+prim;bed curb;;-5.7,8.575,.56;5.2,.2,.5;0,0,0;box;hull;@stone;;2.6,.25,0,0;1
+prim;bed curb;;-5.7,-8.425,.56;5.2,.2,.5;0,0,0;box;hull;@stone;;2.6,.25,0,0;1
+prim;bed curb;;-8.2,.075,.56;.2,16.8,.5;0,0,0;box;hull;@stone;;8.4,.25,0,0;1
+prim;bed curb;;-3.2,.075,.56;.2,16.8,.5;0,0,0;box;hull;@stone;;8.4,.25,0,0;1
+prim;bed soil;;-5.7,.075,.52;4.8,16.8,.42;0,0,0;box;none;@soil;;4.8,16.8,0,0;1
+Shortleaf pine edge;young pine;;-6.496,6.092,2.483;2.046,2.065,3.786;0,0,240;mesh;none;@pineB;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-4.917,.482,2.549;2.122,2.142,3.927;0,0,320;mesh;none;@pineA;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-6.714,-5.332,2.306;1.844,1.862,3.413;0,0,10;mesh;none;@pineB;;1,1,0,0;1
+hab planter;low planting;;-6.875,7.783,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-6.875,6.498,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-6.875,5.213,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-6.875,3.929,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-6.875,2.644,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-6.875,1.36,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-6.875,.075,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-6.875,-1.21,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-6.875,-2.494,.762;2.285,1.243,1.224;0,0,180;mesh;none;@leaf/soil/stone;;1,1,0,0;1
+hab planter;low planting;;-6.875,-3.779,.762;2.285,1.243,1.224;0,0,0;mesh;none;@leaf/soil/stone;;1,1,0,0;1
