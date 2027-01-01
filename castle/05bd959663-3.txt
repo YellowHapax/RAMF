@@ -1,3 +1,6 @@
+prim;light prim;light,lights,1,.95,.86,0.971333333333334,10.21333333333334,0.6;20.95,2.7,12.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,14,0.6;9,2.7,12.52;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+cas armoury;armoury;lit,lights,2,0.12;-12.501,2.701,11.34;6.4,8.8,4.181;0,0,0;mesh;mesh;@cconc/cglass/clite/cpanel/cpave/cslab/csteel;;1,1,0,0;1
 cas armoury inside;armoury inside;lit,lights,3,0.10;-12.5,2.7,11.259;4.241,6.4,2.88;0,0,0;mesh;mesh;@iequip/ifloor/igold/ilite/isteel/iwall;;1,1,0,0;1
 HS door leaf;door armoury;door,staff,s,0.75,armoury,-12.900,5.840,11.040;-12.9,5.84,11.04;.8,.062,2.3;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
 HS door leaf;door armoury;door,staff,s,0.75,armoury,-12.100,5.840,11.040;-12.1,5.84,11.04;.8,.062,2.3;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
@@ -14,6 +17,3 @@ prim;light prim;light,lights,1,.95,.86,0.7074999999999996,7.574999999999996,0.6;
 HS door leaf;door gatehouse;door,staff,s,0.75,gatehouse,4.560,-12.600,7.390;4.56,-12.6,7.39;.8,.062,2.3;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
 HS door leaf;door gatehouse;door,staff,s,0.75,gatehouse,4.560,-13.400,7.390;4.56,-13.4,7.39;.8,.062,2.3;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
 HS exit light;exit light gatehouse;lit,exit,1,.10,escape,2,.45;4.691,-13,8.76;.852,.173,.22;0,0,90;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
-prim;sign gatehouse;lit,lights,-1,.02;4.04,-13,9.04;1.8,.04,.253;0,0,270;box;none;@ksign;;.499,.1387,.25,-.1328;1
-HS door leaf;door gatehouse 0;door,staff,s,1.16,gatehouse-0,15.180,-12.200,7.390;15.18,-12.2,7.39;1.2,.062,2.3;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.7,9,0.6;27.2,-13.1,5.1;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

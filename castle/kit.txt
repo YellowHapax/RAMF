@@ -7,9 +7,10 @@ mesh;5 Stairs v0.1;cas steps 1;cas steps 2e;cas steps 2w;cas steps 3e;cas steps 
 mesh;6 Curtain and bastion v0.1;cas bastion;cas curtain north;cas curtain south
 mesh;7 Gates and posts v0.1;cas canopy;cas gate A;cas gate B;cas gate C;cas gate D;cas gate E;cas gate P;cas gatehouse;cas gatehouse inside;cas post 1;cas post 2;cas post 3
 mesh;8 Keep v0.1;cas keep 1;cas keep 1 inside;cas keep 2;cas keep 2 inside;cas keep 3;cas keep 3 inside;cas keep 4;cas keep 4 inside;cas shaft head;cas topside;cas topside inside
-mesh;9 Lower halls v0.1;cas armoury;cas armoury inside;cas guard hall;cas guard hall inside;cas inspection;cas inspection inside;cas records;cas records inside;cas stores;cas stores inside
-mesh;10 Upper halls v0.1;cas hop office;cas hop office inside;cas medical;cas medical inside;cas ops centre;cas ops centre inside;cas security;cas security inside
-mesh;11 Shared pieces v0.1;HS apc;HS door leaf;HS exit light
+mesh;9 Paving v0.1;cas paving 1;cas paving 2;cas paving 2n;cas paving 3e;cas paving 3w;cas paving 4;cas paving 5
+mesh;10 Lower halls v0.1;cas armoury;cas armoury inside;cas guard hall;cas guard hall inside;cas inspection;cas inspection inside;cas records;cas records inside;cas stores;cas stores inside
+mesh;11 Upper halls v0.1;cas hop office;cas hop office inside;cas medical;cas medical inside;cas ops centre;cas ops centre inside;cas security;cas security inside
+mesh;12 Shared pieces v0.1;HS apc;HS door leaf;HS exit light
 mesh;a plain box named prim;prim
 texture;2 Textures;castle signs;concrete paving;concrete roof;concrete wall;dark terrazzo;plaster;steel;timber
 script;3 Scripts;room_builder;room_library;room_apc;room_door

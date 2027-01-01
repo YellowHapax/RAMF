@@ -1,3 +1,5 @@
+HS door leaf;door inspection;door,powered,s,0.75,inspection,-5.160,-11.200,4.040;-5.16,-11.2,4.04;.8,.062,2.3;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS exit light;exit light inspection;lit,exit,1,.10,escape,2,.45;-5.291,-10.8,5.41;.852,.173,.22;0,0,270;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
 prim;sign inspection;lit,lights,-1,.02;-4.56,-10.8,5.69;2,.04,.281;0,0,90;box;none;@ksign;;.499,.1387,-.25,.4297;1
 HS door leaf;door inspection 0;door,staff,s,1.36,inspection-0,-11.420,-10.800,4.040;-11.42,-10.8,4.04;1.4,.062,2.3;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
 prim;light prim;light,lights,1,.95,.86,0.6918333333333333,7.418333333333333,0.6;-13.45,-10.8,5.2;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
@@ -14,6 +16,3 @@ HS door leaf;door guard hall 1;door,powered,s,1.56,guard-hall-1,17.180,2.700,11.
 prim;light prim;light,lights,1,.95,.86,0.971333333333334,10.21333333333334,0.6;-2.95,2.7,12.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
 prim;light prim;light,lights,1,.95,.86,0.976666666666667,10.26666666666667,0.6;5,2.7,12.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
 prim;light prim;light,lights,1,.95,.86,0.976666666666667,10.26666666666667,0.6;13,2.7,12.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.971333333333334,10.21333333333334,0.6;20.95,2.7,12.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light escape;light,escape,1,.05,.03,0.6,14,0.6;9,2.7,12.52;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-cas armoury;armoury;lit,lights,2,0.12;-12.501,2.701,11.34;6.4,8.8,4.181;0,0,0;mesh;mesh;@cconc/cglass/clite/cpanel/cpave/cslab/csteel;;1,1,0,0;1
