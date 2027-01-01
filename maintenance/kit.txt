@@ -1,0 +1,6 @@
+Maintenance kit
+mesh;1 Maintenance kit v0.1;maint bend in;maint bend out;maint crown north;maint crown south;maint door;maint fire;maint flight;maint lamp;maint oxygen;maint rib;maint shelter;maint tee far turned;maint tee near;maint tee near turned;maint weld
+mesh;2 Shared pieces v0.1;HS apc;HS door leaf;HS exit light;hab lamp
+mesh;a plain box named prim;prim
+texture;2 Textures;brass;maintenance floor;maintenance signs;maintenance wall;plaster;steel
+script;3 Scripts;room_builder;room_library;room_apc;room_door

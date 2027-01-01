@@ -1,0 +1,6 @@
+Habitation kit
+mesh;1 Habitation kit v0.1;hab balcony;hab basins;hab bath L;hab bath R;hab bed;hab counter;hab desk;hab fountain;hab frame;hab grand stair;hab kiosk;hab kitchen L;hab kitchen R;hab kitchenette;hab lamp;hab leaf;hab lift;hab mail;hab palm;hab pendant;hab planter;hab pool;hab seat;hab shelves;hab sofa;hab stair;hab stalls;hab study;hab table;hab treadmill;hab wardrobe;hab washers;hab weights
+mesh;2 Shared pieces v0.1;HS apc;HS door leaf;HS exit light
+mesh;a plain box named prim;prim
+texture;2 Textures;brass;dark terrazzo;falls;foliage;plaster;sky;steel;terrazzo;timber;water
+script;3 Scripts;room_builder;room_library;room_apc;room_door

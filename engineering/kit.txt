@@ -1,0 +1,12 @@
+Engineering kit
+mesh;1 Engineering kit v0.1;eng bay lamp;eng bridge;eng compressor;eng console;eng drill;eng hood;eng ladder;eng lathe;eng lock board;eng mcc;eng mill;eng module;eng pallet;eng pipe rack;eng receiver;eng roller;eng shelving;eng test rig;eng tool chest;eng weld table
+mesh;2 Power kit v0.1;pwr battery rack;pwr board mount;pwr chair;pwr compressor;pwr control desk;pwr gen alternator;pwr gen base;pwr gen batteries;pwr gen engine;pwr gen exhaust;pwr gen panel;pwr gen tank;pwr smes@202612310645;pwr switchgear
+mesh;3 Reactor kit v0.1;rx bridge;rx cask;rx deck;rx drives;rx ducts;rx ladder;rx mcu;rx model;rx pedestal;rx plug;rx ports;rx rccs;rx rod c;rx rod s;rx screen;rx shield door;rx vessel;rx wells
+mesh;4 Turbine kit v0.1;fly body;fly inverter;fly rotor;pcu intercooler;pcu precooler;pcu recuperator;tcg base;tcg coupling;tcg generator;tcg guard;tcg hp compressor;tcg lp compressor;tcg turbine
+mesh;5 Pipe kit v0.1;pcu line 1;pcu line 2;pcu line 3;pcu line 4;pcu line 5;pcu line 6;pcu line 7;pcu line 8;pcu water
+mesh;6 Helium kit v0.1;he bottles;he purifier;he tank
+mesh;7 Shared pieces v0.1;HS apc;HS bench;HS cabinet;HS diffuser;HS door frame;HS door leaf;HS exit light;HS hanger;HS joint;HS lamp;HS outlet;HS stand;bot pump;hab counter;hab lamp;hab planter;hab seat;maint flight;maint lamp
+mesh;a plain box named prim;prim
+texture;2 Textures;brass;dark terrazzo;engineering floor;engineering signs;engineering wall;foliage;maintenance floor;maintenance wall;plaster;power signs;reactor signs;steel;timber
+script;3 Scripts;room_builder;room_library;room_apc;room_door;power_hall@202612310805;power_face@202612310805;turbine_hall;reactor_core@202612310805;reactor_face
+not;-;reactor_rods;reactor_assemble;build_conductor
