@@ -1,4 +1,4 @@
-# Castle 1 lower courts, v0.2, for room_builder v2.0
+# Castle 1 lower courts, v0.3, for room_builder v2.0
 finish;cconc;.8,.81,.81,1;concrete wall;.062
 finish;cglass;.13,.2,.26,.62;;1
 finish;clite;.86,.95,1,1;;1
@@ -38,7 +38,7 @@ cas inspection inside;inspection inside;lit,lights,3,0.10,equip,4,0.03;-10.2,-10
 HS door leaf;door inspection;door,powered,s,0.75,inspection,-5.160,-10.400,4.040;-5.16,-10.4,4.04;.8,.062,2.3;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
 HS door leaf;door inspection;door,powered,s,0.75,inspection,-5.160,-11.200,4.040;-5.16,-11.2,4.04;.8,.062,2.3;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
 HS exit light;exit light inspection;lit,exit,1,.10,escape,2,.45;-5.291,-10.8,5.41;.852,.173,.22;0,0,270;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
-prim;sign inspection;lit,lights,-1,.02;-4.56,-10.8,5.69;2,.04,.281;0,0,90;box;none;@ksign;;.499,.1387,-.25,.4297;1
+prim;sign inspection;lit,lights,-1,.02;-4.36,-10.8,5.57;1.34,.04,.188;0,0,90;box;none;@ksign;;.499,.1387,-.25,.4297;1
 HS door leaf;door inspection 0;door,staff,s,1.36,inspection-0,-11.420,-10.800,4.040;-11.42,-10.8,4.04;1.4,.062,2.3;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
 prim;light prim;light,lights,1,.95,.86,0.6918333333333333,7.418333333333333,0.6;-13.45,-10.8,5.2;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
 prim;light prim;light,lights,1,.95,.86,0.7991666666666664,8.491666666666664,0.6;-8.35,-10.8,5.2;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
@@ -61,7 +61,7 @@ cas armoury inside;armoury inside;lit,lights,3,0.10;-12.5,2.7,11.259;4.241,6.4,2
 HS door leaf;door armoury;door,staff,s,0.75,armoury,-12.900,5.840,11.040;-12.9,5.84,11.04;.8,.062,2.3;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
 HS door leaf;door armoury;door,staff,s,0.75,armoury,-12.100,5.840,11.040;-12.1,5.84,11.04;.8,.062,2.3;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
 HS exit light;exit light armoury;lit,exit,1,.10,escape,2,.45;-12.5,5.709,12.41;.852,.173,.22;0,0,0;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
-prim;sign armoury;lit,lights,-1,.02;-12.5,6.36,12.69;2,.04,.281;0,0,180;box;none;@ksign;;.499,.1387,-.25,.2891;1
+prim;sign armoury;lit,lights,-1,.02;-12.5,6.64,12.57;1.34,.04,.188;0,0,180;box;none;@ksign;;.499,.1387,-.25,.2891;1
 HS door leaf;door armoury 0;door,staff,s,1.06,armoury-0,-11.200,3.220,11.040;-11.2,3.22,11.04;1.1,.062,2.3;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
 prim;light prim;light,lights,1,.95,.86,0.6333333333333334,6.833333333333333,0.6;-12.5,4.65,12.2;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
 prim;light prim;light,lights,1,.95,.86,0.6800000000000003,7.300000000000002,0.6;-12.5,1.45,12.2;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

@@ -1,4 +1,9 @@
-Castle 1 lower courts;05bd959663;4;59
-Castle 2 middle courts;2036f78a5b;3;56
+Castle 1 lower courts;e55f77d64d;4;59
+Castle 2 middle courts;3020070810;3;56
 Castle 3 upper court;d3de2c2dc0;3;49
-Castle 4 keep;404df674ea;3;51
+Castle 4 keep;9cab91860e;3;50
+Castle 5 residence sleeping;27b6cb196a;4;62
+Castle 6 residence living;df354dbe91;3;50
+Castle 7 residence dining;db8b1ac979;4;63
+Castle 8 lift and stairs;ba671d5a6a;2;45
+Castle lift car;c7565e1e17;1;12

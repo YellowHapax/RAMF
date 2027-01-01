@@ -1,0 +1,21 @@
+# Castle lift car, v0.1, for room_builder v2.0
+finish;csteel;.19,.2,.22,1;steel;.5
+finish;hid;1,1,1,0;;1
+finish;ifloor;.8,.8,.79,1;dark terrazzo;.5
+finish;igold;.66,.56,.28,1;;1
+finish;ilite;1,.97,.86,1;;1
+finish;isoft;.86,.8,.74,1;timber;.5
+finish;rsign;1,1,.99,1;residence signs;0
+align;Sim centre;34.85,101.825,8.69
+prim;Castle lift car;car,keep,0,17.53,20.93,24.33,43.31,47.89,52.17,57.57;0,0,0;2.66,1.81,.1;0,0,0;box;hull;@ifloor;;1.33,.905,0,0;1
+prim;car roof;;0,0,2.51;2.66,1.81,.08;0,0,0;box;hull;@csteel;;1.33,.905,0,0;1
+prim;car back;;1.315,0,1.26;.03,1.81,2.42;0,0,0;box;hull;@isoft;;.905,1.21,0,0;1
+prim;car side n;;-.015,.89,1.26;2.63,.03,2.42;0,0,0;box;hull;@isoft;;1.315,1.21,0,0;1
+prim;car side s;;-.015,-.89,1.26;2.63,.03,2.42;0,0,0;box;hull;@isoft;;1.315,1.21,0,0;1
+prim;car rail;;1.26,0,.975;.04,1.41,.05;0,0,0;box;none;@igold;;1.41,.05,0,0;1
+prim;car front n;;-1.315,.855,1.26;.03,.04,2.42;0,0,0;box;hull;@csteel;;.02,1.21,0,0;1
+prim;car front s;;-1.315,-.735,1.26;.03,.28,2.42;0,0,0;box;hull;@csteel;;.14,1.21,0,0;1
+prim;car head;;-1.315,.12,2.41;.03,1.43,.12;0,0,0;box;hull;@csteel;;.715,.06,0,0;1
+prim;car lamp;lit,lights,-1,.06;0,0,2.445;1.86,1.11,.03;0,0,0;box;none;@ilite;;1.86,1.11,0,0;1
+prim;car light;light,lights,1,.95,.86,0.6,5,0.6;0,.005,2.2;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;car panel;lit,lights,-1,.02;-.55,.84,1.5;.42,.04,.42;0,0,0;box;none;@rsign;;.1846,.3691,-.4072,-.2246;1

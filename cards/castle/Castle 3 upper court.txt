@@ -1,4 +1,4 @@
-# Castle 3 upper court, v0.2, for room_builder v2.0
+# Castle 3 upper court, v0.3, for room_builder v2.0
 finish;cconc;.8,.81,.81,1;concrete wall;.062
 finish;cglass;.13,.2,.26,.62;;1
 finish;clite;.86,.95,1,1;;1
