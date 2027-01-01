@@ -1,0 +1,31 @@
+prim;ring;lit,equip,-1,.20;3.1,-5.5,2.91;.54,.54,.07;0,0,0;cyl;none;@ncyan;;1.696,.07,0,0;1
+prim;floor power;;-4.9,-1.475,.126;.18,7.25,.011;0,0,0;box;none;@brass;;.18,7.25,0,0;1
+prim;floor power light;lit,equip,-1,.10;-4.9,-1.475,.128;.024,7.15,.011;0,0,0;box;none;@go;;.024,7.15,0,0;1
+prim;floor power;;-.9,-1.475,.126;.18,7.25,.011;0,0,0;box;none;@brass;;.18,7.25,0,0;1
+prim;floor power light;lit,equip,-1,.10;-.9,-1.475,.128;.024,7.15,.011;0,0,0;box;none;@go;;.024,7.15,0,0;1
+prim;floor power;;3.1,-1.475,.126;.18,7.25,.011;0,0,0;box;none;@brass;;.18,7.25,0,0;1
+prim;floor power light;lit,equip,-1,.10;3.1,-1.475,.128;.024,7.15,.011;0,0,0;box;none;@go;;.024,7.15,0,0;1
+prim;floor power;;-5.6,-8.9,.126;.32,.32,.011;0,0,0;box;none;@brass;;.32,.32,0,0;1
+prim;floor power light;lit,equip,-1,.10;-5.6,-8.9,.128;.1,.1,.011;0,0,0;box;none;@go;;.1,.1,0,0;1
+prim;floor power;;-.9,-8.9,.126;.32,.32,.011;0,0,0;box;none;@brass;;.32,.32,0,0;1
+prim;floor power light;lit,equip,-1,.10;-.9,-8.9,.128;.1,.1,.011;0,0,0;box;none;@go;;.1,.1,0,0;1
+prim;wall power north;;-.8,14.975,.475;14.2,.05,.1;0,0,0;box;none;@brass;;14.2,.1,0,0;1
+prim;wall power light;lit,equip,-1,.10;-.8,14.945,.475;14.1,.01,.02;0,0,0;box;none;@go;;14.1,.02,0,0;1
+prim;wall power west;;-9.975,-4.95,.475;.05,10.3,.1;0,0,0;box;none;@brass;;10.3,.1,0,0;1
+prim;wall power light;lit,equip,-1,.10;-9.945,-4.95,.475;.01,10.2,.02;0,0,0;box;none;@go;;10.2,.02,0,0;1
+prim;wall power south;;-1.65,-14.975,.475;7.5,.05,.1;0,0,0;box;none;@brass;;7.5,.1,0,0;1
+prim;wall power light;lit,equip,-1,.10;-1.65,-14.945,.475;7.4,.01,.02;0,0,0;box;none;@go;;7.4,.02,0,0;1
+prim;wall store n over;;-7.9,-10.9,2.963;4.2,.2,.725;0,0,0;box;hull;@plum;;1.05,.181,0,0;1
+prim;wall store n;;-9.25,-10.9,1.363;1.5,.2,2.475;0,0,0;box;hull;@plum;;.375,.619,0,0;1
+prim;wall store n;;-6.55,-10.9,1.363;1.5,.2,2.475;0,0,0;box;hull;@plum;;.375,.619,0,0;1
+prim;wall store e;;-5.9,-13,1.725;.2,4,3.2;0,0,0;box;hull;@plum;;1,.8,0,0;1
+prim;store ceiling;;-7.9,-12.9,3.4;4.2,4.2,.15;0,0,0;box;hull;@night;;4.2,4.2,0,0;1
+hab frame;door frame;;-7.975,-10.9,1.363;1.35,.19,2.475;0,0,180;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;staff door store;door,staff,s,1.05,arcade-store,-7.900,-10.900,1.328;-7.9,-10.9,1.328;1.08,.05,2.39;0,0,180;mesh;hull;@brass/dark/timber;;1,1,0,0;1
+prim;sign staff;;-7.9,-10.78,2.845;1.3,.04,.277;0,0,180;box;none;@ssign;;.1455,.0605,-.4268,-.0781;1
+prim;light prim;light,lights,1,.95,.86,0.6,6,0.6;-7.9,-13,3.025;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+eng shelving;shelving;;-9.37,-12.1,1.225;1.9,.6,2.2;0,0,90;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+eng shelving;shelving;;-9.37,-14,1.225;1.9,.6,2.2;0,0,90;mesh;hull;@amber/blue/bright/card/gear/ink;;1,1,0,0;1
+prim;table room sill n;;6.25,-6.16,.375;7.5,.12,.5;0,0,0;box;hull;@timber;;3.75,.25,0,0;1
+prim;table room glass n;;6.25,-6.16,1.825;7.5,.03,2.4;0,0,0;box;hull;@glass;;7.5,2.4,0,0;1
+prim;table room sill w;;2.56,-6.71,.375;.12,.98,.5;0,0,0;box;hull;@timber;;.49,.25,0,0;1

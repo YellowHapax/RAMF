@@ -1,4 +1,4 @@
-# Street 7 ceiling north, v0.1, for room_builder v2.0
+# Street 7 ceiling north, v0.2, for room_builder v2.0
 finish;hid;1,1,1,0;;1
 finish;ink2;.1,.11,.13,1;;1
 finish;lamp;1,.94,.82,1;;1

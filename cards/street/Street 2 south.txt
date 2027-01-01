@@ -1,4 +1,4 @@
-# Street 2 south, v0.1, for room_builder v2.0
+# Street 2 south, v0.2, for room_builder v2.0
 finish;brass;1,.95,.85,1;brass;1
 finish;dark;.2,.21,.23,1;;1
 finish;ddchapel;.96,.86,.42,1;;1

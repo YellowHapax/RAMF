@@ -1,4 +1,4 @@
-# Street 5 gallery north, v0.1, for room_builder v2.0
+# Street 5 gallery north, v0.2, for room_builder v2.0
 finish;brass;1,.95,.85,1;brass;1
 finish;cloth;.86,.52,.36,1;plaster;.5
 finish;dark;.2,.21,.23,1;;1

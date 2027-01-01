@@ -1,4 +1,4 @@
-# Street 12 planting and seats north, v0.1, for room_builder v2.0
+# Street 12 planting and seats north, v0.2, for room_builder v2.0
 finish;crate;.3,.55,.32,1;;1
 finish;crop;1,1,1,1;crops;0
 finish;daadmin;.16,.3,.68,1;;1

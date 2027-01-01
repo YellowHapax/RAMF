@@ -3,6 +3,7 @@ Engineering;engineering
 Arrivals;arrivals
 Hub Hall;hub
 Main Street;street
+Arcade;arcade
 Habitation;habitation
 Botany;botany
 Southeast woods;woods

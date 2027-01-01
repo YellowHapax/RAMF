@@ -1,4 +1,4 @@
-# Street 11 department corridor, v0.1, for room_builder v2.0
+# Street 11 department corridor, v0.2, for room_builder v2.0
 finish;dgworks;.95,.55,.1,1;;1
 finish;dhcare;.84,.16,.16,1;;1
 finish;edge;.8,.79,.75,1;;1

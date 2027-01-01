@@ -1,4 +1,4 @@
-# Street 9 lines north, v0.1, for room_builder v2.0
+# Street 9 lines north, v0.2, for room_builder v2.0
 finish;daadmin;.16,.3,.68,1;;1
 finish;darcade;1,.36,.66,1;;1
 finish;dbscience;.55,.32,.78,1;;1

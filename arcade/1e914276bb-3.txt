@@ -1,0 +1,31 @@
+prim;cooler;;-15.96,6.57,.715;.78,.98,1.98;0,0,0;box;hull;@p_pink;;.98,1.98,0,0;1
+prim;cooler window;lit,equip,-1,.05;-15.565,6.69,.855;.01,.58,1.42;0,0,0;box;none;@lamp;;.58,1.42,0,0;1
+prim;cooler buttons;;-15.562,6.24,.975;.015,.2,.7;0,0,0;box;none;@ink2;;.2,.7,0,0;1
+prim;sign drinks;lit,equip,-1,.05;-16.325,7.6,2.145;2.2,.04,.55;0,0,90;box;none;@csign;;.3115,.1543,-.3438,-.2344;1
+hab table;table;;-15.45,4.7,.175;.8,1.84,.9;0,0,0;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+prim;round table foot;;.05,-16.4,.075;.64,.64,.7;0,0,0;cyl;hull;@ink2;;2.011,.7,0,0;1
+prim;round table;;.05,-16.4,.465;2.7,2.7,.08;0,0,0;cyl;hull;@timber;;4.241,.04,0,0;1
+prim;round table felt;;.05,-16.4,.505;2.36,2.36,.012;0,0,0;cyl;none;@leafcloth;;3.707,.006,0,0;1
+pwr chair;chair;;.898,-18.16,.301;.63,.633,1.089;0,0,26;mesh;none;@cloth/ink;;1,1,0,0;1
+pwr chair;chair;;1.955,-16.835,.301;.63,.633,1.089;0,0,77;mesh;none;@cloth/ink;;1,1,0,0;1
+pwr chair;chair;;1.577,-15.182,.301;.63,.633,1.089;0,0,129;mesh;none;@cloth/ink;;1,1,0,0;1
+pwr chair;chair;;.05,-14.446,.301;.63,.633,1.089;0,0,180;mesh;none;@cloth/ink;;1,1,0,0;1
+pwr chair;chair;;-1.477,-15.182,.301;.63,.633,1.089;0,0,231;mesh;none;@cloth/ink;;1,1,0,0;1
+pwr chair;chair;;-1.855,-16.835,.301;.63,.633,1.089;0,0,283;mesh;none;@cloth/ink;;1,1,0,0;1
+pwr chair;chair;;-.798,-18.16,.301;.63,.633,1.089;0,0,334;mesh;none;@cloth/ink;;1,1,0,0;1
+prim;map;;.05,-16.4,.509;1.2,.9,.012;0,0,0;box;none;@p_white;;1.2,.9,0,0;1
+prim;screen for secrets;;.05,-15.135,.648;1.1,.03,.274;0,0,0;box;none;@plum2;;.275,.0685,0,0;1
+prim;piece;;-.25,-16.2,.55;.05,.05,.07;0,0,0;box;none;@p_amber;;.05,.07,0,0;1
+prim;piece;;.1,-16.45,.565;.05,.05,.1;0,0,0;box;none;@p_teal;;.05,.1,0,0;1
+prim;piece;;.35,-16.3,.545;.05,.05,.06;0,0,0;box;none;@p_violet;;.05,.06,0,0;1
+prim;piece;;-.1,-16.65,.555;.05,.05,.08;0,0,0;box;none;@p_pink;;.05,.08,0,0;1
+hab table;table;;-1.95,-13,.175;.8,1.84,.9;0,0,90;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+hab table;table;;2.05,-13,.175;.8,1.84,.9;0,0,90;mesh;hull;@cloth/dark/timber;;1,1,0,0;1
+prim;games shelf;;3.47,-16.9,.055;.36,6.2,.04;0,0,0;box;none;@timber;;.18,3.1,0,0;1
+arc games;board games;;3.479,-14.888,.264;1.971,.283,.378;0,0,270;mesh;none;@p_amber/p_pink/p_teal/p_violet/p_white;;1,1,0,0;1
+arc games;board games;;3.479,-16.888,.264;1.971,.283,.378;0,0,270;mesh;none;@p_amber/p_pink/p_teal/p_violet/p_white;;1,1,0,0;1
+arc games;board games;;3.479,-18.888,.264;1.971,.283,.378;0,0,270;mesh;none;@p_amber/p_pink/p_teal/p_violet/p_white;;1,1,0,0;1
+prim;games shelf;;3.47,-16.9,.555;.36,6.2,.04;0,0,0;box;none;@timber;;.18,3.1,0,0;1
+arc games;board games;;3.479,-14.888,.764;1.971,.283,.378;0,0,270;mesh;none;@p_amber/p_pink/p_teal/p_violet/p_white;;1,1,0,0;1
+arc games;board games;;3.479,-16.888,.764;1.971,.283,.378;0,0,270;mesh;none;@p_amber/p_pink/p_teal/p_violet/p_white;;1,1,0,0;1
+arc games;board games;;3.479,-18.888,.764;1.971,.283,.378;0,0,270;mesh;none;@p_amber/p_pink/p_teal/p_violet/p_white;;1,1,0,0;1

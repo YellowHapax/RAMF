@@ -1,4 +1,4 @@
-# Street 13 planting and seats south, v0.1, for room_builder v2.0
+# Street 13 planting and seats south, v0.2, for room_builder v2.0
 finish;cloth;.86,.52,.36,1;plaster;.5
 finish;crop;1,1,1,1;crops;0
 finish;dark;.2,.21,.23,1;;1

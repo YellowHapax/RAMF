@@ -1,4 +1,4 @@
-# Street belts north, v0.1, for room_builder v2.0
+# Street belts north, v0.2, for room_builder v2.0
 finish;belt;.16,.17,.19,1;street belt;.5
 align;Sim centre;-10.25,24.85,-25.218
 prim;Street belts north;;0,0,0;1.58,37.64,.235;0,0,0;box;hull;@belt;;1,19.15,0,0;1

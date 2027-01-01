@@ -1,4 +1,3 @@
-hab leaf;door wc118;door,home,s,1.05,wc118,25.100,-20.120,1.328;25.1,-20.12,1.328;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
 hab frame;door frame;;25.1,-24.475,1.363;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
 hab leaf;door wc123;door,home,s,1.05,wc123,25.100,-24.550,1.328;25.1,-24.55,1.328;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1
 prim;sign wc;;25.22,-22,2.775;1.6,.04,.41;0,0,90;box;none;@ssign;;.1211,.0605,-.2905,-.0781;1

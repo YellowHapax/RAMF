@@ -1,0 +1,12 @@
+prim;games shelf;;3.47,-16.9,1.055;.36,6.2,.04;0,0,0;box;none;@timber;;.18,3.1,0,0;1
+arc games;board games;;3.479,-14.888,1.264;1.971,.283,.378;0,0,270;mesh;none;@p_amber/p_pink/p_teal/p_violet/p_white;;1,1,0,0;1
+arc games;board games;;3.479,-16.888,1.264;1.971,.283,.378;0,0,270;mesh;none;@p_amber/p_pink/p_teal/p_violet/p_white;;1,1,0,0;1
+arc games;board games;;3.479,-18.888,1.264;1.971,.283,.378;0,0,270;mesh;none;@p_amber/p_pink/p_teal/p_violet/p_white;;1,1,0,0;1
+prim;games shelf;;3.47,-16.9,1.555;.36,6.2,.04;0,0,0;box;none;@timber;;.18,3.1,0,0;1
+prim;games shelf side;;3.46,-13.78,.675;.38,.04,1.9;0,0,0;box;none;@timber;;.19,.95,0,0;1
+prim;games shelf side;;3.46,-20.02,.675;.38,.04,1.9;0,0,0;box;none;@timber;;.19,.95,0,0;1
+hab pendant;pendant;lit,lights,0,0.12;.05,-16.4,2.3;.8,.8,.75;0,0,0;mesh;none;@lamp/steel;;1,1,0,0;1
+prim;pendant rod;;.05,-16.4,2.815;.03,.03,.32;0,0,0;box;none;@ink2;;.03,.32,0,0;1
+prim;light prim;light,lights,1,.88,.68,0.8,7,0.6;.05,-16.4,1.825;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.88,.68,0.4,5,0.6;.15,-12.9,2.525;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS apc;apc;apc,arcade-3,2,0.3,2.5,0;-16.278,-4.6,1.225;.44,.14,.64;0,0,90;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1

@@ -1,4 +1,4 @@
-# Street 6 gallery south, v0.1, for room_builder v2.0
+# Street 6 gallery south, v0.2, for room_builder v2.0
 finish;brass;1,.95,.85,1;brass;1
 finish;cloth;.86,.52,.36,1;plaster;.5
 finish;edge;.8,.79,.75,1;;1

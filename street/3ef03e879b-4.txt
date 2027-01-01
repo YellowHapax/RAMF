@@ -1,5 +1,3 @@
-prim;column arm;;26.15,-10.012,8.07;1.874,.2,.22;0,-46,0;box;none;@plaster;;1,1,0,0;1
-prim;column;;25.5,-18,4.46;.6,.6,8.67;0,0,0;cyl;hull;@plaster;;.471,2.167,0,0;1
 prim;column band;;25.5,-18,3.185;.68,.68,.12;0,0,0;cyl;none;@brass;;2.136,.12,0,0;1
 prim;column arm;;24.55,-18,8.07;2.331,.2,.22;0,35,0;box;none;@plaster;;1,1,0,0;1
 prim;column arm;;26.15,-18.012,8.07;1.874,.2,.22;0,-46,0;box;none;@plaster;;1,1,0,0;1
@@ -31,3 +29,4 @@ hab basins;basins;;23.815,-25.43,1.425;2.318,.54,1.5;0,0,180;mesh;none;@lamp/mir
 hab lamp;lamp;lit,lights,1,0.10;23.1,-23.9,2.975;.44,.44,.1;0,0,0;mesh;none;@brass/lamp;;1,1,0,0;1
 prim;light prim;light,lights,1,.95,.86,0.7,5,0.6;23.1,-23.9,2.525;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
 hab frame;door frame;;25.1,-20.045,1.363;1.35,.19,2.475;0,0,90;mesh;none;@brass/timber;;1,1,0,0;1
+hab leaf;door wc118;door,home,s,1.05,wc118,25.100,-20.120,1.328;25.1,-20.12,1.328;1.08,.05,2.39;0,0,90;mesh;hull;@brass/dark/timber;;1,1,0,0;1

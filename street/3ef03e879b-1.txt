@@ -34,10 +34,11 @@ prim;wall north over;;12.8,26.15,7.355;37,.3,4.86;0,0,0;box;hull;@hubwall;;p,.06
 prim;wall north;;10.295,26.15,2.525;31.99,.3,4.8;0,0,0;box;hull;@hubwall;;p,.0625,.0534,.3371,-.2439;1
 prim;wall to Medical until it is built;;-5.95,22,1.725;.1,5,3.2;0,0,0;box;hull;@timber;;2.5,1.6,0,0;1
 prim;wall to the science walk until it is built;;31.55,10,2.325;.1,5,4.4;0,0,0;box;hull;@timber;;2.5,2.2,0,0;1
-prim;wall to the Arcade until it is built;;31.55,-5.8,1.725;.1,3.6,3.2;0,0,0;box;hull;@timber;;1.8,1.6,0,0;1
 prim;wall to Administration until it is built;;28.79,26.25,2.525;5,.1,4.8;0,0,0;box;hull;@timber;;2.5,2.4,0,0;1
 prim;frame medical;;-5.5,24.75,1.95;.4,.5,3.65;0,0,0;box;hull;@dhcare;;.5,3.65,0,0;1
 prim;frame medical;;-5.5,19.25,1.95;.4,.5,3.65;0,0,0;box;hull;@dhcare;;.5,3.65,0,0;1
 prim;frame medical;;-5.5,22,3.55;.4,5,.45;0,0,0;box;hull;@dhcare;;5,.45,0,0;1
 prim;sign door h_care;;-5.66,22,4.325;6.1,.04,.953;0,0,90;box;none;@ssign;;.3086,.0947,-.3452,.4517;1
 prim;frame science;;31.1,12.75,2.55;.4,.5,4.85;0,0,0;box;hull;@dbscience;;.5,4.85,0,0;1
+prim;frame science;;31.1,7.25,2.55;.4,.5,4.85;0,0,0;box;hull;@dbscience;;.5,4.85,0,0;1
+prim;frame science;;31.1,10,4.75;.4,5,.45;0,0,0;box;hull;@dbscience;;5,.45,0,0;1

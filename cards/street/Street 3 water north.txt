@@ -1,4 +1,4 @@
-# Street 3 water north, v0.1, for room_builder v2.0
+# Street 3 water north, v0.2, for room_builder v2.0
 finish;brass;1,.95,.85,1;brass;1
 finish;falls;.8,.92,.97,.75;falls;.5
 finish;glass;.62,.8,.84,.28;;1

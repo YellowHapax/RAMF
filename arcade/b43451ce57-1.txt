@@ -1,0 +1,52 @@
+finish;acarpet;1,1,1,1;arcade carpet;.25
+finish;amber;.88,.52,.14,1;;1
+finish;blue;.16,.36,.62,1;;1
+finish;brass;1,.95,.85,1;brass;1
+finish;bright;.7,.72,.74,1;steel;1
+finish;card;.72,.56,.38,1;;1
+finish;csign;1,1,1,1;arcade signs;0
+finish;darc;1,.36,.66,1;;1
+finish;dark;.2,.21,.23,1;;1
+finish;gear;.45,.53,.47,1;;1
+finish;glass;.62,.8,.84,.28;;1
+finish;go;.35,.88,.52,1;;1
+finish;hid;1,1,1,0;;1
+finish;ink;.12,.13,.15,1;;1
+finish;ink2;.1,.11,.13,1;;1
+finish;ncyan;.16,.86,1,1;;1
+finish;night;.08,.08,.12,1;;1
+finish;npink;1,.2,.58,1;;1
+finish;pad;.42,.1,.18,1;plaster;.5
+finish;plum;.2,.15,.3,1;plaster;.25
+finish;plum2;.34,.16,.42,1;plaster;.25
+finish;ssign;1,1,1,1;street signs;0
+finish;stone;1,1,1,1;dark terrazzo;.5
+finish;timber;1,1,1,1;timber;.5
+align;Sim centre;25.5,18.5,-25.245
+prim;Arcade floor;;0,0,0;21,31,.25;0,0,0;box;hull;@acarpet;;p,.125,.125,-.125,.125;1
+prim;lobby floor;;-12.6,5.7,0;4.2,5.8,.25;0,0,0;box;hull;@acarpet;;p,.125,.125,-.275,-.45;1
+prim;threshold;;-14.85,5.7,0;.3,3.6,.25;0,0,0;box;hull;@stone;;.15,1.8,0,0;1
+prim;way out floor;;8.4,17.1,0;2.2,3.2,.25;0,0,0;box;hull;@acarpet;;p,.125,.125,-.025,.4;1
+prim;wall west over;;-10.25,0,4.455;.5,31,3.34;0,0,0;box;hull;@plum;;7.75,.835,0,0;1
+prim;wall west;;-10.25,11.3,1.455;.5,8.4,2.66;0,0,0;box;hull;@plum;;2.1,.665,0,0;1
+prim;wall west;;-10.25,-5.6,1.455;.5,19.8,2.66;0,0,0;box;hull;@plum;;4.95,.665,0,0;1
+prim;wall east;;10.25,0,3.125;.5,31,6;0,0,0;box;hull;@plum;;7.75,1.5,0,0;1
+prim;wall north over;;0,15.25,4.375;20,.5,3.5;0,0,0;box;hull;@plum;;5,.875,0,0;1
+prim;wall north;;-1.2,15.25,1.375;17.6,.5,2.5;0,0,0;box;hull;@plum;;4.4,.625,0,0;1
+prim;wall north;;9.6,15.25,1.375;.8,.5,2.5;0,0,0;box;hull;@plum;;.2,.625,0,0;1
+prim;wall south;;0,-15.25,3.125;20,.5,6;0,0,0;box;hull;@plum;;5,1.5,0,0;1
+prim;lobby n;;-12.6,8.45,1.825;4.2,.3,3.4;0,0,0;box;hull;@plum;;1.05,.85,0,0;1
+prim;lobby s;;-12.6,2.95,1.825;4.2,.3,3.4;0,0,0;box;hull;@plum;;1.05,.85,0,0;1
+prim;lobby ceiling;;-12.6,5.7,3.625;4.2,5.8,.2;0,0,0;box;hull;@night;;4.2,5.8,0,0;1
+prim;pad;;-14.18,8.24,1.8;.74,.12,2.85;0,0,0;box;none;@pad;;.37,1.425,0,0;1
+prim;pad;;-14.18,3.16,1.8;.74,.12,2.85;0,0,0;box;none;@pad;;.37,1.425,0,0;1
+prim;pad;;-13.38,8.24,1.8;.74,.12,2.85;0,0,0;box;none;@pad;;.37,1.425,0,0;1
+prim;pad;;-13.38,3.16,1.8;.74,.12,2.85;0,0,0;box;none;@pad;;.37,1.425,0,0;1
+prim;pad;;-12.58,8.24,1.8;.74,.12,2.85;0,0,0;box;none;@pad;;.37,1.425,0,0;1
+prim;pad;;-12.58,3.16,1.8;.74,.12,2.85;0,0,0;box;none;@pad;;.37,1.425,0,0;1
+prim;pad;;-11.78,8.24,1.8;.74,.12,2.85;0,0,0;box;none;@pad;;.37,1.425,0,0;1
+prim;pad;;-11.78,3.16,1.8;.74,.12,2.85;0,0,0;box;none;@pad;;.37,1.425,0,0;1
+prim;pad;;-10.98,8.24,1.8;.74,.12,2.85;0,0,0;box;none;@pad;;.37,1.425,0,0;1
+prim;pad;;-10.98,3.16,1.8;.74,.12,2.85;0,0,0;box;none;@pad;;.37,1.425,0,0;1
+prim;lobby neon;lit,equip,-1,.20;-12.6,8.27,3.375;4.1,.06,.06;0,0,0;box;none;@npink;;4.1,.06,0,0;1
+prim;lobby neon;lit,equip,-1,.20;-12.6,3.13,3.375;4.1,.06,.06;0,0,0;box;none;@ncyan;;4.1,.06,0,0;1
