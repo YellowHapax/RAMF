@@ -1,0 +1,30 @@
+align;Sim centre;-114.216,-59.147,12.319
+finish;pine1;.88,.95,.84,1;shortleaf pine;1
+finish;pine3;.98,.96,.78,1;shortleaf pine;1
+finish;pine4;.88,.84,.68,1;shortleaf pine;1
+finish;hard0;.8,.78,.78,1;hardwood;1
+finish;hard1;.9,.88,.88,1;hardwood;1
+finish;hard3;1,.92,.82,1;hardwood;1
+finish;scrub0;1,1,1,1;brush;1
+finish;scrub1;.9,.88,.84,1;brush;1
+finish;peg;.35,.28,.2,1;;1
+finish;cedar;.72,.8,.7,1;shortleaf pine;1
+prim;Trees A4;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Bare hardwood;oak;;30.356,-2.123,6.427;17.292,18.015,18.311;0,0,176.6;mesh;none;@hard3;;1,1,0,0;1
+Bare hardwood;oak;;2.856,.797,7.726;14.484,15.09,15.338;0,0,-48.1;mesh;none;@hard3;;1,1,0,0;1
+Bare sapling;sapling;;5.427,4.8,3.249;5.224,5.399,6.874;0,0,-171.1;mesh;none;@hard1;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-6.009,.349,2.238;3.664,2.645,1.721;-12.2,5.8,16.1;mesh;none;@scrub1;;1,1,0,0;1
+Bare hardwood;oak;;-7.394,.167,8.438;13.593,14.162,14.394;0,0,-7.9;mesh;none;@hard1;;1,1,0,0;1
+Bluestem patch;bluestem;;-.934,-3.162,2.195;4.175,3.506,1.504;-8.7,7.9,-91.8;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine tall;pine;;-1.273,.746,8.229;6.108,6.268,15.227;0,0,-152.8;mesh;none;@pine1;;1,1,0,0;1
+Bare sapling;sapling;;-1.896,-3.835,4.671;4.89,5.055,6.436;0,0,-115.4;mesh;none;@hard0;;1,1,0,0;1
+Shortleaf pine tall;pine;;-9.255,4.407,7.16;6.154,6.316,15.343;0,0,117.6;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;-11.518,1.493,9.553;6.919,7.101,17.25;0,0,12.7;mesh;none;@pine3;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-7.253,4.098,.469;1.873,1.352,.88;-22.1,-9.5,36.0;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine tall;pine;;-6.175,3.539,7.497;5.74,5.891,14.311;0,0,-54.5;mesh;none;@pine1;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-6.319,-2.473,3.088;4.605,3.325,2.164;-11.1,6.6,-14.0;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-4.952,-2.102,4.252;2.534,2.559,5.16;0,0,163.5;mesh;none;@cedar;;1,1,0,0;1
+Scrub oak patch;scrub oak;;-2.031,-1.513,3.159;4.538,3.822,3.681;-8.9,6.3,150.3;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;-7.596,-.118,3.449;4.634,3.903,3.759;-15.5,5.1,137.2;mesh;none;@scrub0;;1,1,0,0;1
+Bramble patch;bramble;;.285,-.014,1.758;3.284,2.684,1.873;-9.8,10.6,-133.8;mesh;none;@scrub0;;1,1,0,0;1
+Bare sapling;sapling;;33.81,-3.923,-.513;4.138,4.278,5.446;0,0,1.7;mesh;none;@hard1;;1,1,0,0;1

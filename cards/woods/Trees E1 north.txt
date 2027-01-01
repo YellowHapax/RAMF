@@ -1,0 +1,142 @@
+# Trees E1 north v0.1: 127 parts, about 133 land impact
+align;Sim centre;87.283,117.043,39.67
+finish;pine0;.78,.88,.86,1;shortleaf pine;1
+finish;pine1;.88,.95,.84,1;shortleaf pine;1
+finish;pine2;1,1,.96,1;shortleaf pine;1
+finish;pine3;.98,.96,.78,1;shortleaf pine;1
+finish;pine4;.88,.84,.68,1;shortleaf pine;1
+finish;hard1;.9,.88,.88,1;hardwood;1
+finish;hard2;1,1,1,1;hardwood;1
+finish;hard3;1,.92,.82,1;hardwood;1
+finish;scrub0;1,1,1,1;brush;1
+finish;scrub1;.9,.88,.84,1;brush;1
+finish;floor0;1,1,1,1;forest floor;1
+finish;peg;.35,.28,.2,1;;1
+finish;cedar;.72,.8,.7,1;shortleaf pine;1
+prim;Trees E1 north;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Shortleaf pine tall;pine;;-.661,10.19,9.155;6.868,7.049,17.124;0,0,144.7;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-4.254,10.066,3.367;2.629,2.654,5.353;0,0,-78.4;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;23.102,10.06,6.1;6.1,6.26,15.208;0,0,124.3;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-10.809,9.973,5.796;4.265,4.306,8.683;0,0,-114.0;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;-16.82,9.785,10.011;6.16,6.322,15.359;0,0,20.5;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;3.072,9.669,8.788;6.206,6.369,15.472;0,0,-110.4;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;15.063,9.751,7.049;6.138,6.3,15.304;0,0,179.7;mesh;none;@pine0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-8.815,9.398,1.996;2.884,2.082,1.355;1.2,10.5,0.8;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine tall;pine;;11.267,9.734,8.366;6.537,6.709,16.299;0,0,136.9;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;-13.15,8.932,9.117;5.784,5.936,14.421;0,0,49.3;mesh;none;@pine3;;1,1,0,0;1
+Fallen log;log;;4.827,8.701,1.593;5.554,.618,.703;-0.2,-0.8,175.5;mesh;hull;@floor0;;1,1,0,0;1
+Shortleaf pine tall;pine;;18.812,8.363,5.785;5.515,5.66,13.749;0,0,-166.5;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;7.618,8.389,8.184;5.774,5.926,14.395;0,0,140.8;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;21.406,8.112,2.796;4.061,4.1,8.268;0,0,-44.8;mesh;none;@pine3;;1,1,0,0;1
+Bare hardwood;oak;;-7.463,7.667,8.587;14.796,15.415,15.669;0,0,-174.1;mesh;none;@hard2;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;16.674,7.594,2.598;3.233,3.264,6.583;0,0,-102.4;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;-18.871,7.503,9.794;5.857,6.011,14.602;0,0,119.9;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-12.261,7.264,5.422;3.573,3.607,7.274;0,0,-132.4;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;-3.915,6.704,9.323;7.047,7.233,17.57;0,0,-101.5;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;24.261,6.311,5.373;5.988,6.146,14.929;0,0,-31.7;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-9.729,6.386,4.377;3.051,3.08,6.212;0,0,136.7;mesh;none;@pine4;;1,1,0,0;1
+Bramble patch;bramble;;-22.166,6.244,3.704;1.375,1.124,.784;16.9,17.3,63.6;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine tall;pine;;4.58,6.125,8.01;5.693,5.843,14.195;0,0,29.6;mesh;none;@pine4;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-5.569,6.451,1.804;3.056,2.206,1.436;-6.2,1.1,177.2;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine tall;pine;;-15.562,6.127,9.509;5.866,6.02,14.624;0,0,36.3;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;.043,6.124,3.602;2.766,2.793,5.632;0,0,-151.8;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;7.105,5.952,3.664;2.724,2.75,5.546;0,0,121.4;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-19.863,5.707,6.312;3.557,3.591,7.242;0,0,-18.8;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;11.889,5.572,5.368;5.204,5.254,10.596;0,0,-178.3;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;19.322,5.418,2.577;3.788,3.824,7.712;0,0,-116.5;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;-11.995,5.344,10.101;6.731,6.908,16.781;0,0,77.2;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;14.162,4.781,7.816;6.616,6.791,16.496;0,0,66.9;mesh;none;@pine1;;1,1,0,0;1
+Cut stump;stump;;-3.646,4.822,1.148;1.66,1.588,.778;0,0,4.0;mesh;hull;@floor0;;1,1,0,0;1
+Shortleaf pine tall;pine;;9.433,4.784,9.114;7.046,7.231,17.566;0,0,143.1;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-21.119,3.977,6.337;3.306,3.337,6.73;0,0,-39.4;mesh;none;@cedar;;1,1,0,0;1
+Bluestem patch;bluestem;;23.325,3.864,-1.14;3.57,2.997,1.285;5.3,12.3,90.7;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-2.03,3.869,3.591;2.78,2.807,5.661;0,0,144.1;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;21.16,3.771,5.376;5.603,5.75,13.968;0,0,-10.0;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-7.044,3.825,8.259;5.694,5.844,14.197;0,0,168.9;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-17.923,3.478,10.244;6.223,6.387,15.515;0,0,-94.1;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;17.063,3.522,2.296;3.282,3.314,6.683;0,0,12.8;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-12.839,3.519,5.382;3.194,3.225,6.503;0,0,-1.1;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-10.473,3.328,5.733;4.105,4.144,8.357;0,0,36.5;mesh;none;@pine4;;1,1,0,0;1
+Scrub oak patch;scrub oak;;6.474,3,2.482;4.326,3.644,3.509;4.1,2.0,51.1;mesh;none;@scrub1;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-22.793,3.113,6.602;3.323,3.354,6.765;0,0,-87.4;mesh;none;@cedar;;1,1,0,0;1
+Bluestem patch;bluestem;;4.157,2.91,1.489;3.481,2.923,1.253;4.3,4.4,-127.1;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;19.439,2.942,-.008;3.135,2.64,2.542;4.7,7.9,146.8;mesh;none;@scrub0;;1,1,0,0;1
+Bramble patch;bramble;;9.606,2.453,1.752;3.753,3.067,2.141;-3.9,2.8,-24.1;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine tall;pine;;1.504,2.448,7.956;5.848,6.001,14.579;0,0,-103.2;mesh;none;@pine2;;1,1,0,0;1
+Scrub oak patch;scrub oak;;14.583,2.394,1.051;3.141,2.646,2.548;-0.7,16.8,114.9;mesh;none;@scrub1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-19.27,2.109,5.742;2.846,2.873,5.795;0,0,143.2;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-14.71,2.071,4.582;2.151,2.171,4.379;0,0,-33.5;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;-3.515,1.861,8.783;6.417,6.586,15.998;0,0,-177.4;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-8.277,1.714,6.626;5.054,5.103,10.291;0,0,66.8;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-.813,1.406,4.148;3.285,3.316,6.688;0,0,-153.7;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-12.619,1.46,9.704;6.336,6.503,15.798;0,0,144.1;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;11.723,1.162,7.826;6.154,6.316,15.344;0,0,-90.3;mesh;none;@pine4;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-10.802,1.142,2.667;3.655,2.639,1.717;1.9,4.3,-66.6;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;8.199,.886,3.997;3.251,3.282,6.619;0,0,30.7;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;18.139,.741,2.012;3.195,3.226,6.505;0,0,-134.0;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;4.804,.663,7.808;5.828,5.981,14.529;0,0,-131.8;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-21.521,.379,10.772;6.108,6.269,15.228;0,0,-13.0;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;22.029,.245,4.617;5.561,5.708,13.866;0,0,72.2;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-19.421,.146,5.973;3.141,3.171,6.395;0,0,-64.4;mesh;none;@cedar;;1,1,0,0;1
+Bare hardwood;oak;;15.617,-.033,5.456;11.551,12.035,12.233;0,0,-13.6;mesh;none;@hard1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-17.441,-.103,9.077;5.603,5.751,13.97;0,0,-118.4;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;-6.555,-.31,8.903;6.095,6.256,15.196;0,0,43.3;mesh;none;@pine0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-15.295,-.291,3.026;4.236,3.058,1.99;7.9,4.9,-122.9;mesh;none;@scrub1;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-4.071,-.569,4.354;3.09,3.119,6.291;0,0,-166.0;mesh;none;@cedar;;1,1,0,0;1
+Bramble patch;bramble;;.785,-.577,1.691;3,2.452,1.712;-2.1,4.3,-142.9;mesh;none;@scrub0;;1,1,0,0;1
+Bluestem patch;bluestem;;-21.356,-1.18,3.966;3.564,2.993,1.283;1.9,11.6,136.1;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;7.165,-1.247,4.581;3.853,3.89,7.845;0,0,-30.3;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;19.45,-1.642,.255;2.028,2.047,4.128;0,0,-154.8;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;3.685,-1.75,3.609;2.925,2.953,5.955;0,0,118.7;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;-10.472,-1.891,8.807;6.041,6.2,15.062;0,0,-87.5;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;-.802,-1.922,9.232;6.797,6.976,16.947;0,0,-86.7;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-18.769,-1.912,5.616;2.984,3.012,6.075;0,0,141.9;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;-13.513,-1.805,8.418;5.569,5.716,13.886;0,0,136.1;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;22.691,-2.098,-1.425;1.968,1.987,4.008;0,0,-2.8;mesh;none;@cedar;;1,1,0,0;1
+Buckbrush patch;buckbrush;;14.343,-2.238,.513;4.461,3.221,2.096;13.3,13.0,-63.6;mesh;none;@scrub1;;1,1,0,0;1
+Bramble patch;bramble;;-7.985,-2.251,2.721;4.783,3.909,2.729;7.8,-0.3,172.5;mesh;none;@scrub1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-16.774,-2.376,5.208;3.289,3.321,6.697;0,0,-106.0;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;11.43,-2.537,6.761;5.591,5.738,13.938;0,0,129.5;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;-21.048,-2.966,10.226;5.894,6.049,14.695;0,0,100.9;mesh;none;@pine0;;1,1,0,0;1
+Bare hardwood;oak;;5.987,-3.283,7.94;13.949,14.533,14.772;0,0,-161.3;mesh;none;@hard3;;1,1,0,0;1
+Buckbrush patch;buckbrush;;7.921,-4.037,1.431;3.885,2.805,1.826;4.5,7.1,14.9;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;-4.612,-3.872,2.64;3.23,2.721,2.62;4.3,-0.4,-3.1;mesh;none;@scrub1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-12.901,-3.779,5.697;4.204,4.245,8.56;0,0,134.9;mesh;none;@pine3;;1,1,0,0;1
+Scrub oak patch;scrub oak;;2.84,-3.572,2.329;3.406,2.868,2.762;-6.0,4.8,163.3;mesh;none;@scrub1;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;20.42,-3.899,-.709;3.376,3.409,6.874;0,0,99.4;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine edge;young pine;;.517,-4.086,5.398;4.363,4.404,8.882;0,0,124.8;mesh;none;@pine1;;1,1,0,0;1
+Bare sapling;sapling;;16.351,-4.183,.115;4.036,4.171,5.311;0,0,-3.1;mesh;none;@hard1;;1,1,0,0;1
+Buckbrush patch;buckbrush;;9.801,-4.824,1.015;4.42,3.191,2.077;11.0,13.4,-21.4;mesh;none;@scrub1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-16.462,-4.679,8.95;5.968,6.125,14.88;0,0,-63.4;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;24.245,-4.62,-2.926;2.918,2.946,5.942;0,0,118.6;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine edge;young pine;;13.207,-4.807,2.462;3.912,3.95,7.965;0,0,5.5;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;-10.341,-5.076,7.757;5.586,5.733,13.926;0,0,151.0;mesh;none;@pine4;;1,1,0,0;1
+Bluestem patch;bluestem;;22.635,-5.409,-5.722;1.947,1.635,.701;21.7,10.5,56.7;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine tall;pine;;-2.486,-5.336,9.102;6.664,6.839,16.613;0,0,129.4;mesh;none;@pine2;;1,1,0,0;1
+Bramble patch;bramble;;6.054,-5.469,1.607;2.879,2.353,1.643;-1.6,8.1,80.3;mesh;none;@scrub1;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;18.437,-5.66,-2.476;2.493,2.517,5.075;0,0,0.1;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;-19.358,-5.786,9.24;5.74,5.891,14.312;0,0,-15.3;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;-6.329,-5.89,7.478;5.508,5.653,13.732;0,0,-83.6;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;-13.221,-6.242,8.424;6.082,6.242,15.163;0,0,-37.9;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;3.955,-6.407,3.96;2.985,3.014,6.079;0,0,89.7;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;7.915,-6.502,3.476;3.308,3.34,6.735;0,0,-147.0;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;1.593,-6.569,7.908;5.736,5.887,14.301;0,0,-177.5;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-21.48,-6.689,7.51;5.062,5.111,10.307;0,0,154.7;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;21.058,-6.793,-4.444;2.508,2.532,5.107;0,0,46.6;mesh;none;@cedar;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-4.15,-6.994,1.547;3.533,2.55,1.66;16.0,-3.6,128.9;mesh;none;@scrub0;;1,1,0,0;1
+Fallen log;log;;-9.245,-7.019,1.032;4.752,.528,.601;7.9,2.3,48.8;mesh;hull;@floor0;;1,1,0,0;1
+Bare sapling;sapling;;11.985,-7.237,.002;3.917,4.049,5.155;0,0,119.9;mesh;none;@hard3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-18.925,-8.004,5.272;3.603,3.638,7.336;0,0,67.8;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-15.635,-8.045,8.014;5.9,6.056,14.711;0,0,30.5;mesh;none;@pine2;;1,1,0,0;1
+Buckbrush patch;buckbrush;;18.135,-8.193,-6.413;1.436,1.037,.675;20.5,12.8,114.6;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-2.742,-8.22,2.419;1.994,2.013,4.059;0,0,75.4;mesh;none;@cedar;;1,1,0,0;1
+Buckbrush patch;buckbrush;;10.603,-8.285,-1.813;1.418,1.024,.666;17.9,16.3,128.2;mesh;none;@scrub1;;1,1,0,0;1
+Shortleaf pine tall;pine;;5.373,-8.086,9.177;7.062,7.248,17.608;0,0,164.3;mesh;none;@pine0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-23.329,-8.913,3.282;4.66,3.364,2.189;17.2,7.6,-20.1;mesh;none;@scrub1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-11.246,-8.572,8.393;6.511,6.682,16.232;0,0,47.6;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-8.991,-8.791,5.179;5.049,5.097,10.28;0,0,-111.3;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;16.202,-8.946,-4.488;2.008,2.028,4.089;0,0,-172.6;mesh;none;@cedar;;1,1,0,0;1
+Bare hardwood;hickory;;-21.663,-9.173,7.818;11.551,12.035,12.233;0,0,164.1;mesh;none;@hard3;;1,1,0,0;1
+Bramble patch;bramble;;2.507,-9.205,1.818;3.999,3.268,2.281;3.4,-1.1,178.4;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-.803,-9.467,2.378;2.003,2.022,4.078;0,0,107.3;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;-5.75,-9.647,6.875;5.765,5.916,14.372;0,0,-4.9;mesh;none;@pine3;;1,1,0,0;1

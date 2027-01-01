@@ -1,0 +1,3 @@
+Bluestem patch;reeds;;-15.256,-10.878,8.512;2.632,2.21,.948;-5.4,14.6,-99.5;mesh;none;@reed;;1,1,0,0;1
+Shortleaf pine tall;pine;;-15.938,8.344,17.716;6.15,6.312,15.334;0,0,73.4;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-15.158,4.98,13.452;4.195,4.235,8.541;0,0,-54.5;mesh;none;@pine2;;1,1,0,0;1

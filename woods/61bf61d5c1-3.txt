@@ -1,0 +1,5 @@
+Scrub oak patch;scrub oak;;-6.166,16.135,7.443;3.705,3.121,3.005;2.1,19.6,97.1;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;3.899,11.349,4.313;4.148,3.494,3.365;3.2,12.8,42.7;mesh;none;@scrub1;;1,1,0,0;1
+Buckbrush patch;buckbrush;;2.368,15.511,4.103;4.144,2.992,1.947;2.3,11.6,127.1;mesh;none;@scrub1;;1,1,0,0;1
+Bramble patch;bramble;;-.923,17.336,5.217;4.691,3.834,2.676;-1.0,16.8,69.2;mesh;none;@scrub1;;1,1,0,0;1
+Buckbrush patch;buckbrush;;.096,-2.853,.605;3.464,2.501,1.627;20.4,-13.0,-129.8;mesh;none;@scrub1;;1,1,0,0;1

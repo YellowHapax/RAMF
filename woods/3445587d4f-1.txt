@@ -1,0 +1,39 @@
+align;Sim centre;81.719,58.576,20.54
+finish;pine0;.78,.88,.86,1;shortleaf pine;1
+finish;pine1;.88,.95,.84,1;shortleaf pine;1
+finish;pine2;1,1,.96,1;shortleaf pine;1
+finish;pine3;.98,.96,.78,1;shortleaf pine;1
+finish;pine4;.88,.84,.68,1;shortleaf pine;1
+finish;hard1;.9,.88,.88,1;hardwood;1
+finish;hard2;1,1,1,1;hardwood;1
+finish;hard3;1,.92,.82,1;hardwood;1
+finish;scrub0;1,1,1,1;brush;1
+finish;scrub1;.9,.88,.84,1;brush;1
+finish;floor0;1,1,1,1;forest floor;1
+finish;peg;.35,.28,.2,1;;1
+finish;cedar;.72,.8,.7,1;shortleaf pine;1
+prim;Trees E2;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Bare hardwood;oak;;26.421,-3.716,1.729;11.551,12.035,12.233;0,0,-129.6;mesh;none;@hard2;;1,1,0,0;1
+prim;trunk;;26.421,-3.716,-2.835;.302,.302,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Bare hardwood;oak;;15.931,-4.416,4.263;13.147,13.697,13.922;0,0,-126.3;mesh;none;@hard2;;1,1,0,0;1
+prim;trunk;;15.931,-4.416,-1.111;.344,.344,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Shortleaf pine tall;pine;;2.554,-15.269,4.682;5.852,6.006,14.59;0,0,94.2;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;20.915,-1.236,5.347;6.175,6.337,15.394;0,0,-31.8;mesh;none;@pine4;;1,1,0,0;1
+Bare hardwood;oak;;30.001,-.376,.698;12.657,13.187,13.403;0,0,140.9;mesh;none;@hard1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-10.8,2.174,12.514;5.996,6.154,14.948;0,0,-98.0;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-7.972,-8.161,2.59;2.057,2.077,4.189;0,0,-133.6;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;-6.542,3.916,11.71;5.768,5.92,14.381;0,0,137.8;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;-6.902,-3.348,9.539;6.773,6.951,16.886;0,0,-150.1;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-12.084,-12.014,3.665;2.686,2.712,5.469;0,0,31.9;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;-1.92,-.718,10.062;6.941,7.123,17.304;0,0,-51.9;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;4.394,-19.766,3.336;5.734,5.885,14.296;0,0,-75.4;mesh;none;@pine2;;1,1,0,0;1
+prim;trunk;;4.461,-19.676,-2.222;.339,.339,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Shortleaf pine tall;pine;;-12.421,7.929,16.305;5.584,5.731,13.922;0,0,0.4;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;.217,-13.011,5.026;5.946,6.103,14.825;0,0,-3.5;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;-9.828,12.89,18.109;6.456,6.626,16.095;0,0,140.6;mesh;none;@pine1;;1,1,0,0;1
+Fallen log;log;;-1.001,4.778,3.47;2.484,.276,.314;15.5,18.6,-41.8;mesh;hull;@floor0;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-11.305,-5.153,4.488;2.595,2.62,5.284;0,0,113.1;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-16.065,4.765,11.587;3.063,3.093,6.237;0,0,-142.7;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine tall;pine;;11.976,-19.231,4.162;5.904,6.059,14.718;0,0,49.1;mesh;none;@pine2;;1,1,0,0;1
+prim;trunk;;11.861,-19.226,-1.598;.349,.349,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Shortleaf pine tall;pine;;-.854,-9.445,5.683;5.967,6.124,14.877;0,0,1.9;mesh;none;@pine4;;1,1,0,0;1

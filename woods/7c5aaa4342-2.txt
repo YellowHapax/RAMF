@@ -1,0 +1,9 @@
+Shortleaf pine tall;pine;;-6.819,4.343,9.168;5.912,6.067,14.739;0,0,46.5;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;-5.582,-5.956,8.89;5.81,5.963,14.485;0,0,-167.6;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-5.042,-2.321,8.761;5.547,5.694,13.831;0,0,-132.0;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-11.436,2.559,7.531;4.678,4.723,9.525;0,0,18.2;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-13.521,4.273,7.444;4.538,4.581,9.239;0,0,-166.9;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-12.821,-4.452,6.311;3.922,3.96,7.986;0,0,171.4;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-15.219,2.089,6.448;3.191,3.222,6.497;0,0,-120.5;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-9.325,-7.511,9.664;6.349,6.516,15.829;0,0,14.7;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-15.007,-.364,8.17;5.082,5.131,10.347;0,0,-104.3;mesh;none;@pine0;;1,1,0,0;1

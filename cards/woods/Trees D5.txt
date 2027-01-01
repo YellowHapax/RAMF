@@ -1,0 +1,22 @@
+# Trees D5 v0.1: 11 parts, about 17 land impact
+align;Sim centre;58.096,-92.258,7.864
+finish;pine0;.78,.88,.86,1;shortleaf pine;1
+finish;pine1;.88,.95,.84,1;shortleaf pine;1
+finish;pine2;1,1,.96,1;shortleaf pine;1
+finish;pine3;.98,.96,.78,1;shortleaf pine;1
+finish;pine4;.88,.84,.68,1;shortleaf pine;1
+finish;hard0;.8,.78,.78,1;hardwood;1
+finish;scrub0;1,1,1,1;brush;1
+finish;scrub1;.9,.88,.84,1;brush;1
+finish;peg;.35,.28,.2,1;;1
+prim;Trees D5;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Bare hardwood;oak;;5.134,-18.282,10.748;17.969,18.721,19.029;0,0,25.0;mesh;none;@hard0;;1,1,0,0;1
+Shortleaf pine tall;pine;;3.994,3.642,8.221;5.788,5.941,14.431;0,0,79.9;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;-3.581,-17.999,6.478;6.445,6.614,16.068;0,0,92.8;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;-2.221,1.965,6.162;5.773,5.925,14.392;0,0,-62.5;mesh;none;@pine0;;1,1,0,0;1
+Bluestem patch;bluestem;;-3.855,20.735,.84;1.483,1.245,.534;-11.0,-21.5,124.1;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;1.877,26.851,2.556;3.428,2.887,2.78;-22.0,-9.9,-122.4;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;.301,-17.343,1.319;2.05,1.727,1.663;20.9,-12.0,-93.4;mesh;none;@scrub1;;1,1,0,0;1
+Shortleaf pine tall;pine;;2.359,.826,7.851;5.67,5.82,14.137;0,0,83.1;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-4.391,-.269,7.147;6.881,7.063,17.157;0,0,-19.2;mesh;none;@pine2;;1,1,0,0;1
+prim;trunk;;-4.436,-.142,.217;.407,.407,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0

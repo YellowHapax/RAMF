@@ -1,0 +1,40 @@
+align;Sim centre;-.697,-38.649,7.416
+finish;pine0;.78,.88,.86,1;shortleaf pine;1
+finish;pine1;.88,.95,.84,1;shortleaf pine;1
+finish;pine2;1,1,.96,1;shortleaf pine;1
+finish;pine3;.98,.96,.78,1;shortleaf pine;1
+finish;pine4;.88,.84,.68,1;shortleaf pine;1
+finish;hard0;.8,.78,.78,1;hardwood;1
+finish;hard1;.9,.88,.88,1;hardwood;1
+finish;hard2;1,1,1,1;hardwood;1
+finish;hard3;1,.92,.82,1;hardwood;1
+finish;scrub0;1,1,1,1;brush;1
+finish;scrub1;.9,.88,.84,1;brush;1
+finish;floor0;1,1,1,1;forest floor;1
+finish;peg;.35,.28,.2,1;;1
+finish;cedar;.72,.8,.7,1;shortleaf pine;1
+finish;reed;.86,.84,.7,1;brush;1
+prim;Trees C4;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Shortleaf pine tall;pine;;-30.268,-15.176,5.445;6.118,6.279,15.254;0,0,-66.1;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-26.222,-9.285,2.738;2.568,2.593,5.229;0,0,176.2;mesh;none;@cedar;;1,1,0,0;1
+Bare hardwood;hickory;;-23.533,6.019,8.189;11.551,12.035,12.233;0,0,-69.4;mesh;none;@hard0;;1,1,0,0;1
+prim;trunk;;-23.533,6.019,3.625;.302,.302,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Shortleaf pine tall;pine;;-24.014,1.522,9.209;5.811,5.964,14.488;0,0,-140.0;mesh;none;@pine3;;1,1,0,0;1
+Cut stump;stump;;-23.118,-1.076,1.761;1.66,1.588,.778;0,0,-174.4;mesh;hull;@floor0;;1,1,0,0;1
+Bare hardwood;hickory;;-31.143,-19.481,2.76;11.551,12.035,12.233;0,0,-91.0;mesh;none;@hard1;;1,1,0,0;1
+prim;trunk;;-31.143,-19.481,-1.805;.302,.302,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Shortleaf pine tall;pine;;-31.15,-6.21,7.008;5.64,5.788,14.061;0,0,-32.0;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;-25.059,-14.829,4.492;5.528,5.674,13.783;0,0,-14.9;mesh;none;@pine3;;1,1,0,0;1
+prim;trunk;;-25.103,-14.731,-.82;.327,.327,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Bluestem patch;bluestem;;-22.763,21.459,3.855;4.843,4.066,1.744;5.9,16.4,-151.5;mesh;none;@scrub0;;1,1,0,0;1
+Bluestem patch;reeds;;13.92,21.586,-4.442;1.407,1.182,.507;-17.9,16.3,-177.2;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;15.092,9.318,-4.459;1.344,1.129,.484;-14.3,19.5,172.2;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;15.085,14.921,-4.781;1.812,1.521,.652;-0.3,24.0,-5.6;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;14.002,11.008,-4.107;1.048,.88,.377;-4.1,23.7,118.2;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;13.672,13.018,-3.819;1.535,1.288,.553;-2.4,23.9,74.3;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;15.656,12.217,-5.184;1.715,1.44,.618;0,24.0,158.9;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;16.288,7.167,-4.168;1.937,1.626,.697;-14.0,19.7,-29.2;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;15.702,8.229,-4.213;1.622,1.362,.584;-14.8,19.1,-48.5;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;13.804,10.028,-3.776;1.546,1.298,.557;-4.8,23.5,29.3;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;16.178,9.333,-5.175;1.424,1.196,.513;-15.7,18.4,162.6;mesh;none;@reed;;1,1,0,0;1
+Bare hardwood;oak;;4.197,-1.351,9.603;17.969,18.721,19.029;0,0,144.9;mesh;none;@hard1;;1,1,0,0;1

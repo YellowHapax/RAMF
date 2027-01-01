@@ -1,0 +1,20 @@
+Shortleaf pine tall;pine;;6.113,5.554,5.81;5.592,5.739,13.942;0,0,177.3;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;11.808,22.138,11.547;6.792,6.97,16.932;0,0,140.6;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;-.091,-15.778,9.095;5.658,5.807,14.106;0,0,9.6;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-17.197,21.415,5.934;3.887,3.924,7.914;0,0,-83.9;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;-2.411,-17.884,9.968;5.727,5.877,14.277;0,0,-113.2;mesh;none;@pine1;;1,1,0,0;1
+prim;trunk;;-2.303,-17.855,4.419;.339,.339,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Shortleaf pine edge;young pine;;-6.507,21.723,4.667;5.141,5.19,10.467;0,0,-14.9;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;-11.886,20.159,7.73;5.517,5.663,13.756;0,0,26.0;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;4.045,8.902,6.204;5.699,5.849,14.209;0,0,39.1;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;5.311,-8.521,6.135;5.866,6.021,14.625;0,0,149.0;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-20.794,17.767,7.734;5.205,5.255,10.598;0,0,-64.8;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;-9.443,-1.427,11.34;6.517,6.689,16.249;0,0,32.1;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;15.64,16.53,6.71;4.166,4.206,8.483;0,0,77.1;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;14.732,-.785,-.295;3.834,3.871,7.807;0,0,-160.8;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;3.005,-13.552,3.762;3.347,3.379,6.815;0,0,88.1;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;8.201,-4.465,2.21;3.965,4.004,8.074;0,0,-80.2;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;12.282,-.229,1.2;5.12,5.17,10.425;0,0,-72.9;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;-14.726,-7.197,14.935;6.127,6.288,15.276;0,0,40.5;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;12.036,-9.088,1.336;4.274,4.315,8.702;0,0,-107.5;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;4.773,-2.14,6.446;5.826,5.979,14.525;0,0,99.5;mesh;none;@pine4;;1,1,0,0;1

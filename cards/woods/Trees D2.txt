@@ -1,0 +1,16 @@
+# Trees D2 v0.1: 8 parts, about 7 land impact
+align;Sim centre;63.537,57.151,25.578
+finish;pine0;.78,.88,.86,1;shortleaf pine;1
+finish;pine1;.88,.95,.84,1;shortleaf pine;1
+finish;pine4;.88,.84,.68,1;shortleaf pine;1
+finish;scrub0;1,1,1,1;brush;1
+finish;peg;.35,.28,.2,1;;1
+finish;cedar;.72,.8,.7,1;shortleaf pine;1
+prim;Trees D2;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Shortleaf pine tall;pine;;.04,-7.585,4.014;6.019,6.177,15.006;0,0,-112.0;mesh;none;@pine0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;-1.189,-11.436,-5.183;1.575,1.327,1.277;23.7,3.7,80.7;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;.406,17.499,13.079;4.298,4.34,8.752;0,0,-19.3;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;.518,10.409,12.752;5.717,5.867,14.252;0,0,105.6;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;.232,5.593,7.6;4.054,4.093,8.254;0,0,-42.8;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-.194,-13.241,-5.482;2.364,2.387,4.813;0,0,80.5;mesh;none;@cedar;;1,1,0,0;1
+Buckbrush patch;buckbrush;;.302,-2.087,.926;4.26,3.076,2.002;19.8,13.8,29.0;mesh;none;@scrub0;;1,1,0,0;1

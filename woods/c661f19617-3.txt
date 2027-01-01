@@ -1,0 +1,19 @@
+Shortleaf pine edge;redcedar;;-6.118,-9.228,6.859;2.901,2.929,5.907;0,0,14.7;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine edge;young pine;;2.106,13.375,10.962;3.868,3.905,7.876;0,0,-55.1;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;1.538,-9.992,5.129;4.298,4.339,8.751;0,0,150.5;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;6.12,-4.752,5.109;2.66,2.686,5.417;0,0,-25.5;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-.456,-6.302,5.154;5.114,5.163,10.412;0,0,-96.9;mesh;none;@pine3;;1,1,0,0;1
+Scrub oak patch;scrub oak;;-4.888,-5.977,2.968;2.035,1.714,1.651;-19.6,14.1,-15.1;mesh;none;@scrub0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-1.692,-7.504,1.902;1.971,1.423,.926;-17.9,16.3,-158.1;mesh;none;@scrub0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-4.319,-8.085,3.344;1.873,1.352,.88;-17.9,16.2,-169.6;mesh;none;@scrub0;;1,1,0,0;1
+Bramble patch;bramble;;-6.053,-7.128,3.881;2.416,1.974,1.378;-18.6,15.4,152.5;mesh;none;@scrub1;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-5.699,3.658,7.742;1.502,1.084,.706;17.4,16.8,143.4;mesh;none;@scrub1;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-7.451,-4.327,3.328;2.819,2.035,1.325;-8.9,22.4,-162.6;mesh;none;@scrub0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-4.159,9.303,9.935;1.418,1.024,.666;13.7,19.9,-175.4;mesh;none;@scrub0;;1,1,0,0;1
+Bluestem patch;bluestem;;.836,-11.217,2.26;2.05,1.721,.738;-16.7,17.5,10.6;mesh;none;@scrub0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-2.696,-9.053,3.058;2.071,1.495,.973;-17.9,16.2,-23.6;mesh;none;@scrub1;;1,1,0,0;1
+Scrub oak patch;scrub oak;;-2.316,-1.639,1.94;1.678,1.413,1.361;15.6,18.5,-104.5;mesh;none;@scrub1;;1,1,0,0;1
+Bramble patch;bramble;;4.677,8.736,8.625;2.31,1.887,1.318;15.1,-14.4,-165.6;mesh;none;@scrub1;;1,1,0,0;1
+Buckbrush patch;buckbrush;;4.284,-9.143,.244;2.433,1.757,1.143;-21.8,10.3,121.7;mesh;none;@scrub1;;1,1,0,0;1
+Scrub oak patch;scrub oak;;-.114,-.57,1.509;1.97,1.659,1.598;20.9,12.0,-68.3;mesh;none;@scrub1;;1,1,0,0;1
+Fallen log;log;;4.236,-11.04,.913;2.652,.295,.336;-23.4,5.7,-19.5;mesh;hull;@floor0;;1,1,0,0;1

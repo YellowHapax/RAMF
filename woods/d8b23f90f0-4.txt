@@ -1,0 +1,28 @@
+Shortleaf pine edge;young pine;;-15.126,-1.739,4.592;2.629,2.654,5.352;0,0,85.8;mesh;none;@pine1;;1,1,0,0;1
+Bare sapling;sapling;;2.863,5.37,5.467;4.939,5.105,6.5;0,0,-103.3;mesh;none;@hard0;;1,1,0,0;1
+Bare sapling;sapling;;-7.888,-5.9,3.05;2.235,2.31,2.941;0,0,19.9;mesh;none;@hard2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-5.256,5.887,4.804;2.242,2.263,4.565;0,0,-163.4;mesh;none;@pine1;;1,1,0,0;1
+Bare sapling;sapling;;5.111,-14.168,.756;2.211,2.285,2.909;0,0,-117.2;mesh;none;@hard0;;1,1,0,0;1
+Bare sapling;sapling;;-6.732,-6.669,2.996;2.507,2.591,3.299;0,0,33.1;mesh;none;@hard1;;1,1,0,0;1
+Bare sapling;sapling;;14.499,11.189,4.405;2.104,2.175,2.769;0,0,157.7;mesh;none;@hard1;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-10.086,16.202,3.726;4.643,3.352,2.181;-8.7,2.2,-110.3;mesh;none;@scrub1;;1,1,0,0;1
+Buckbrush patch;buckbrush;;7.865,12.893,3.865;3.25,2.346,1.527;-4.9,11.9,99.6;mesh;none;@scrub0;;1,1,0,0;1
+Bramble patch;brambles;;-9.632,11.813,4.157;3.886,3.175,2.217;0.9,-1.6,-87.2;mesh;none;@scrub0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;7.318,7.122,3.746;3.419,2.469,1.606;12.4,3.1,57.7;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;-12.007,11.237,4.482;3.88,3.268,3.147;-2.0,-4.1,-94.6;mesh;none;@scrub0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-1.705,6.193,3.389;3.195,2.307,1.501;7.8,1.0,0.6;mesh;none;@scrub0;;1,1,0,0;1
+Bluestem patch;bluestem;;-9.738,11.093,3.765;3.961,3.325,1.426;-0.1,-1.5,-107.7;mesh;none;@scrub0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-10.136,8.265,3.974;3.894,2.811,1.829;-0.1,0.1,-61.8;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;-9.723,14.765,4.232;3.27,2.754,2.652;-10.0,-0.7,-124.2;mesh;none;@scrub1;;1,1,0,0;1
+Scrub oak patch;scrub oak;;9.898,9.487,4.463;3.151,2.654,2.556;2.1,1.9,57.1;mesh;none;@scrub0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;1.154,5.598,3.228;3.335,2.408,1.567;18.3,-0.1,27.4;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;2.249,6.139,4.011;3.298,2.778,2.675;17.8,-0.3,43.9;mesh;none;@scrub1;;1,1,0,0;1
+Bluestem patch;bluestem;;-8.779,7.98,3.654;3.358,2.819,1.209;4.6,4.6,-52.7;mesh;none;@scrub1;;1,1,0,0;1
+Buckbrush patch;buckbrush;;9.12,8.348,3.932;3.828,2.764,1.799;7.2,2.7,78.8;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;9.254,15.721,4.187;3.725,3.138,3.022;-5.1,9.1,90.3;mesh;none;@scrub1;;1,1,0,0;1
+Bluestem patch;bluestem;;1.049,7.243,3.659;4.531,3.804,1.632;12.4,-3.0,13.3;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;-8.94,3.841,4.267;4.104,3.457,3.329;9.6,5.7,-40.4;mesh;none;@scrub1;;1,1,0,0;1
+Bramble patch;brambles;;-12.377,13.507,4.157;4.595,3.755,2.622;-1.3,-0.3,-50.5;mesh;none;@scrub0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-13.01,-10.679,.872;1.86,1.343,.874;7.3,-22.9,-91.9;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;-10.885,13.327,4.846;4.845,4.081,3.93;-2.7,-4.2,-101.7;mesh;none;@scrub0;;1,1,0,0;1
+Buckbrush patch;buckbrush;;-14.736,11.087,3.707;4.124,2.978,1.938;4.7,-3.2,-47.3;mesh;none;@scrub1;;1,1,0,0;1
