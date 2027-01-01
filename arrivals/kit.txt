@@ -1,5 +1,5 @@
 Arrivals kit
-mesh;1 Shared pieces v0.2;HS apc;HS door leaf@202701011950;HS exit light;Shortleaf pine edge;bot orange@202701011950;hab basins@202701011950;hab desk@202701011950;hab frame@202701011950;hab lamp;hab leaf@202701011950;hab planter@202701011950;hab seat;hab shelves@202701011950;hab sofa@202701011950;hab stair@202701011950;hab stalls@202701011950;hab table@202701011950;pwr chair@202701011950
+mesh;1 Shared pieces v0.3;HS apc;HS door leaf@202701012043;HS exit light@202701012043;Shortleaf pine edge;bot orange@202701011950;hab basins@202701011950;hab desk@202701011950;hab frame@202701011950;hab lamp;hab leaf@202701011950;hab planter@202701011950;hab seat;hab shelves@202701011950;hab sofa@202701011950;hab stair@202701011950;hab stalls@202701011950;hab table@202701011950;pwr chair@202701011950
 mesh;a plain box named prim;prim
 texture;2 Textures;arrivals signs;brass;concrete paving;concrete roof;concrete wall;crops;dark terrazzo;foliage;plaster;shortleaf pine;steel;terrazzo;timber
 script;3 Scripts;room_builder;room_library;room_apc;room_door;lift_car

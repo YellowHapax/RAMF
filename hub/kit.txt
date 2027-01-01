@@ -1,6 +1,6 @@
 Hub Hall kit
 mesh;1 Hub kit v0.1;hub whale
-mesh;2 Shared pieces v0.2;HS apc;HS door leaf@202701011950;HS exit light;bot trellis@202701011950;hab frame@202701011950;hab leaf@202701011950;hab palm@202701011950;hab pendant;hab planter@202701011950;hab table@202701011950;pwr chair@202701011950
+mesh;2 Shared pieces v0.3;HS apc;HS door leaf@202701012043;HS exit light@202701012043;bot trellis@202701011950;hab frame@202701011950;hab leaf@202701011950;hab palm@202701011950;hab pendant;hab planter@202701011950;hab table@202701011950;pwr chair@202701011950
 mesh;a plain box named prim;prim
 texture;2 Textures;arrivals signs;basin mosaic;brass;crops;dark terrazzo;falls;foliage;plaster;sky;steel;street signs;street wall;street water;terrazzo;timber
 script;3 Scripts;room_builder;room_library;room_apc;room_door

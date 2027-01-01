@@ -1,11 +1,11 @@
 Surface buildings kit
-mesh;1 Secure garage v0.2;srf blast leaf;srf portal;srf secure garage@202701011952
+mesh;1 Secure garage v0.3;srf blast leaf;srf portal;srf secure garage@202701012043
 mesh;2 Garage and fuel v0.1;srf fuel hall;srf fuel roof;srf fuel shell
 mesh;3 South head-house v0.1;srf south hall;srf south roof;srf south shell
-mesh;4 North head-house v0.1;srf north hall;srf north roof;srf north shell
+mesh;4 North head-house v0.2;srf north hall;srf north roof;srf north shell@202701012043
 mesh;5 Mine v0.1;srf mine hall;srf mine roof;srf mine shell
 mesh;6 Lot stones v0.1;srf lot pipe end;srf lot riprap
-mesh;7 Shared pieces v0.1;HS apc;HS door leaf@202701011950;HS exit light;eng roller@202701011950
+mesh;7 Shared pieces v0.2;HS apc;HS door leaf@202701012043;HS exit light@202701012043;eng roller@202701012043
 mesh;a plain box named prim;prim
 texture;2 Textures;asphalt lot;concrete paving;concrete roof;concrete wall;dark terrazzo;gorge rock;limestone wall;maintenance floor;plaster;steel;terrazzo;timber;yard signs
 script;3 Scripts;room_builder;room_library;room_apc;room_door
