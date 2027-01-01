@@ -1,5 +1,5 @@
 Main Street kit
-mesh;1 Shared pieces v0.1;HS apc;HS door leaf;bot cart;bot orange;hab basins;hab frame;hab grand stair;hab kiosk;hab lamp;hab leaf;hab palm;hab pendant;hab planter;hab seat;hab stalls;hab table
+mesh;1 Shared pieces v0.2;HS apc;HS door leaf@202701011950;bot cart@202701011950;bot orange@202701011950;hab basins@202701011950;hab frame@202701011950;hab grand stair@202701011950;hab kiosk@202701011950;hab lamp;hab leaf@202701011950;hab palm@202701011950;hab pendant;hab planter@202701011950;hab seat;hab stalls@202701011950;hab table@202701011950
 mesh;a plain box named prim;prim
 texture;2 Textures;basin mosaic;brass;crops;dark terrazzo;falls;foliage;plaster;sky;steel;street belt;street signs;street wall;street water;terrazzo;timber
 script;3 Scripts;room_builder;room_library;room_apc;room_door;lift_car

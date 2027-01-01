@@ -1,4 +1,4 @@
-# Castle lift car, v0.1, for room_builder v2.0
+# Castle lift car, v0.2, for room_builder v2.0
 finish;csteel;.19,.2,.22,1;steel;.5
 finish;hid;1,1,1,0;;1
 finish;ifloor;.8,.8,.79,1;dark terrazzo;.5

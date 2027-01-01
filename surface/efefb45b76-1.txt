@@ -1,0 +1,37 @@
+finish;amber;.88,.52,.14,1;;1
+finish;cconc;.8,.81,.81,1;concrete wall;.062
+finish;cglass;.13,.2,.26,.62;;1
+finish;clite;.86,.95,1,1;;1
+finish;cmark;.8,.42,.1,1;;1
+finish;cpanel;.37,.39,.41,1;steel;.5
+finish;cpave;.74,.75,.74,1;concrete paving;.062
+finish;cslab;.82,.83,.82,1;concrete roof;.062
+finish;duct;.66,.69,.71,1;steel;.5
+finish;hid;1,1,1,0;;1
+finish;ink;.12,.13,.15,1;;1
+finish;iwall;.95,.94,.91,1;plaster;.25
+finish;sbronze;.24,.2,.17,1;;1
+finish;screen;.1,.12,.14,1;;1
+finish;stimber;1,.96,.88,1;timber;.5
+finish;ysign;1,1,.99,1;yard signs;0
+align;Sim centre;38,-79,4.68
+prim;Surface 2 garage and fuel;;0,0,0;.2,.2,.2;0,0,0;box;none;@cconc;;1,1,0,0;1
+srf fuel shell;fuel shell;;1.55,0,2.06;17.299,15.601,5.399;0,0,0;mesh;mesh;@cconc/cglass/cpanel/cpave/sbronze;;1,1,0,0;1
+srf fuel hall;fuel hall;lit,lights,0,0.12;1.375,0,1.46;16.65,14.9,2.6;0,0,0;mesh;mesh;@clite/cmark/cpanel/sbronze/stimber;;1,1,0,0;1
+srf fuel roof;fuel roof;;.975,-.925,5.535;20.449,19.45,1.992;0,0,0;mesh;mesh;@cconc/cpanel/cslab/sbronze/iwall;;1,1,0,0;1
+eng roller;bay door 1;door,heavy,u,3.58,bay1,-1.900,-1.450,1.960;-1.9,-1.45,1.96;3.6,.071,3.58;0,0,0;mesh;hull;@amber/duct/ink/screen;;1,1,0,0;1
+prim;sign bay1;lit,lights,-1,.02;-1.9,-1.632,4.21;1.5,.04,.787;0,0,0;box;none;@ysign;;.0884,.0918,-.4553,-.334;1
+prim;light prim;light,lights,1,.95,.86,0.7,8,0.6;-1.9,3,4.06;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+eng roller;bay door 2;door,heavy,u,3.58,bay2,2.800,-1.450,1.960;2.8,-1.45,1.96;3.6,.071,3.58;0,0,0;mesh;hull;@amber/duct/ink/screen;;1,1,0,0;1
+prim;sign bay2;lit,lights,-1,.02;2.8,-1.632,4.21;1.5,.04,.746;0,0,0;box;none;@ysign;;.0933,.0918,-.2918,-.334;1
+prim;light prim;light,lights,1,.95,.86,0.7,8,0.6;2.8,3,4.06;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+eng roller;bay door 3;door,heavy,u,3.58,bay3,7.300,-1.450,1.960;7.3,-1.45,1.96;3.2,.071,3.58;0,0,0;mesh;hull;@amber/duct/ink/screen;;1,1,0,0;1
+prim;sign bay3;lit,lights,-1,.02;7.3,-1.632,4.21;1.5,.04,.742;0,0,0;box;none;@ysign;;.0938,.0918,-.1304,-.334;1
+prim;light prim;light,lights,1,.95,.86,0.7,8,0.6;7.3,3,4.06;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;sign fuel;lit,lights,-1,.02;-5.8,-7.382,3.66;1.266,.04,.5;0,0,0;box;none;@ysign;;.1177,.0918,.0593,.3555;1
+prim;sign fuel;lit,lights,-1,.02;-5.8,-7.018,3.66;1.266,.04,.5;0,0,180;box;none;@ysign;;.1177,.0918,.0593,.3555;1
+prim;light prim;light,lights,1,.95,.86,0.7,9,0.6;-5.8,-5.6,4.16;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;sign fuel;lit,lights,-1,.02;.6,-7.382,3.66;1.266,.04,.5;0,0,0;box;none;@ysign;;.1177,.0918,.0593,.3555;1
+prim;sign fuel;lit,lights,-1,.02;.6,-7.018,3.66;1.266,.04,.5;0,0,180;box;none;@ysign;;.1177,.0918,.0593,.3555;1
+prim;light prim;light,lights,1,.95,.86,0.7,9,0.6;.6,-5.6,4.16;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,12,0.6;2,3,3.76;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

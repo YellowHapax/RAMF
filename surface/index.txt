@@ -1,0 +1,6 @@
+Surface 1 secure garage;d2950ff049;3;55
+Surface 2 garage and fuel;efefb45b76;2;21
+Surface 3 south head-house;556fcfd0a8;2;24
+Surface 4 north head-house;c462ce0198;2;24
+Surface 5 mine;e2b83234bf;2;27
+Surface 6 north head-house lot;5e7bfee748;6;169

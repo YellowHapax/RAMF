@@ -11,3 +11,4 @@ Woods and trees;woods
 Southeast woods, demo;woods-demo
 Sanctuary tower;sanctuary-tower
 Castle;castle
+Surface buildings;surface

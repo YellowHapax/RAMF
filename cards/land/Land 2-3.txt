@@ -1,4 +1,4 @@
-# Land 2-3 v0.1: 4 tiles of ground, about 155 land impact
+# Land 2-3 v0.2: 4 tiles of ground, about 155 land impact
 align;Sim centre;-32,-32,1.4
 finish;asph;.80,.80,.82,1;asphalt lot;1
 finish;conc;.86,.86,.84,1;concrete wall;1
@@ -14,4 +14,3 @@ Ground 3-5;Ground 3-5;;-16,16,11.285;32,32,6.612;0,0,0;mesh;mesh;@soil35/asph/ro
 Ground 3-6;Ground 3-6;;-16,-16,7.6;32,32,11.201;0,0,0;mesh;mesh;@soil36/rock;;1,1,0,0;1
 Ground 4-5;Ground 4-5;;16,16,6.467;32,32,8.934;0,0,0;mesh;mesh;@soil45/asph/conc/line;;1,1,0,0;1
 Ground 4-6;Ground 4-6;;16,-16,6.35;32,32,8;0,0,0;mesh;mesh;@soil46/asph/conc/line/rock;;1,1,0,0;1
-prim;lid over the south head-house until it is built;;-4.8,13.5,9.375;9.1,7.5,0.31;0,0,0;box;hull;@conc;;2.275,1.875,0,0;1

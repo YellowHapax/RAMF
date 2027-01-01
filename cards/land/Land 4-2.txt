@@ -1,4 +1,4 @@
-# Land 4-2 v0.1: 4 tiles of ground, about 154 land impact
+# Land 4-2 v0.2: 4 tiles of ground, about 158 land impact
 align;Sim centre;96,32,1.4
 finish;asph;.80,.80,.82,1;asphalt lot;1
 finish;conc;.86,.86,.84,1;concrete wall;1

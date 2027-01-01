@@ -1,4 +1,4 @@
-# Castle 7 residence dining, v0.1, for room_builder v2.0
+# Castle 7 residence dining, v0.2, for room_builder v2.0
 finish;cconc;.8,.81,.81,1;concrete wall;.062
 finish;csteel;.19,.2,.22,1;steel;.5
 finish;hid;1,1,1,0;;1
@@ -14,67 +14,67 @@ finish;rglass;.8,.9,.92,.22;;1
 finish;rscreen;.1,.2,.27,1;;1
 finish;rsign;1,1,.99,1;residence signs;0
 finish;rterr;1,1,1,1;terrazzo;.25
-align;Sim centre;21,102.8,27
-prim;Castle 7 residence dining;;0,0,0;.5,.5,.5;0,0,0;box;none;@cconc;;1,1,0,0;1
-res dining shell;dining shell;;-2.05,1.95,.575;36.6,14.2,3.45;0,0,0;mesh;mesh;@iwall/rterr;;1,1,0,0;1
-res dining west;dining west;lit,lights,2,0.10,equip,7,0.03;-13.705,1.958,.725;12.309,13.204,3.05;0,0,0;mesh;mesh;@iequip/igold/ilite/isoft/isteel/rcloth/rglass/rscreen;;1,1,0,0;1
-res dining east;dining east;lit,lights,2,0.10,equip,7,0.03;1.25,1.95,.725;17.6,13.268,3.05;0,0,0;mesh;mesh;@iequip/igold/ilite/isoft/isteel/rcloth/rglass/rscreen;;1,1,0,0;1
-HS door leaf;door dining room;door,powered,s,1.96,res-d-1,-9.600,1.300,0.435;-9.6,1.3,.435;2.02,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Dining room;lit,lights,-1,.02;-9.6,1.145,1.88;1.18,.04,.181;0,0,0;box;none;@rsign;;.1963,.0586,-.001,.2041;1
-HS door leaf;door private dining;door,powered,s,1.36,res-d-2,0.600,1.300,0.435;.6,1.3,.435;1.42,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Private dining;lit,lights,-1,.02;.6,1.145,1.88;1.18,.04,.181;0,0,0;box;none;@rsign;;.1963,.0586,.1992,.2041;1
-HS door leaf;door stores for thirty days;door,powered,s,1.56,res-d-3,5.900,1.300,0.435;5.9,1.3,.435;1.62,.062,2.33;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Stores for thirty days;lit,lights,-1,.02;5.9,1.145,1.88;1.18,.04,.181;0,0,0;box;none;@rsign;;.1963,.0586,.3994,.2041;1
-HS door leaf;door water;door,powered,s,1.16,res-d-4,-11.800,-1.300,0.435;-11.8,-1.3,.435;1.22,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Water;lit,lights,-1,.02;-11.8,-1.145,1.88;1.18,.04,.181;0,0,180;box;none;@rsign;;.1963,.0586,-.4014,.1377;1
-HS door leaf;door air;door,powered,s,1.16,res-d-5,-8.000,-1.300,0.435;-8,-1.3,.435;1.22,.062,2.33;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Air;lit,lights,-1,.02;-8,-1.145,1.88;1.18,.04,.181;0,0,180;box;none;@rsign;;.1963,.0586,-.2012,.1377;1
-HS door leaf;door power;door,staff,s,1.16,res-d-6,-1.400,-1.300,0.435;-1.4,-1.3,.435;1.22,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Power;lit,lights,-1,.02;-1.4,-1.145,1.88;1.18,.04,.181;0,0,180;box;none;@rsign;;.1963,.0586,-.001,.1377;1
-HS door leaf;door cold store;door,powered,s,1.36,res-d-7,3.300,-1.300,0.435;3.3,-1.3,.435;1.42,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Cold store;lit,lights,-1,.02;3.3,-1.145,1.88;1.18,.04,.181;0,0,180;box;none;@rsign;;.1963,.0586,.1992,.1377;1
-HS door leaf;door waste and recycling;door,powered,s,1.16,res-d-8,7.800,-1.300,0.435;7.8,-1.3,.435;1.22,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Waste and recycling;lit,lights,-1,.02;7.8,-1.145,1.88;1.18,.04,.181;0,0,180;box;none;@rsign;;.1963,.0586,.3994,.1377;1
-HS door leaf;door lobby dining;door,staff,s,.86,res-lobby-dining,10.670,0.450,0.435;10.67,.45,.435;.9,.062,2.33;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-HS door leaf;door lobby dining;door,staff,s,.86,res-lobby-dining,10.670,-0.450,0.435;10.67,-.45,.435;.9,.062,2.33;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-HS exit light;exit light lobby dining;lit,exit,1,.10,escape,2,.45;9.788,0,1.92;.852,.173,.22;0,0,270;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
-HS exit light;exit light stair dining;lit,exit,1,.10,escape,2,.45;-6.1,1.089,1.92;.852,.173,.22;0,0,0;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
-HS door leaf;goods hoist dining;door,lift,s,.56,hoist1,-4.200,1.410,0.330;-4.2,1.41,.33;.6,.062,2.2;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-HS door leaf;goods hoist dining;door,lift,s,.56,hoist1,-3.600,1.410,0.330;-3.6,1.41,.33;.6,.062,2.2;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Goods hoist;lit,lights,-1,.02;-3.9,1.068,1.62;.9,.04,.138;0,0,0;box;none;@rsign;;.1963,.0586,.3994,.0713;1
-prim;light prim;light,lights,1,.95,.86,0.7166666666666668,7.666666666666668,0.6;-15,0,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.7166666666666668,7.666666666666668,0.6;-5,0,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.7166666666666668,7.666666666666668,0.6;5,0,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.8330000000000003,8.830000000000004,0.6;-17.3,5,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.9,9.816666666666666,0.6;-11.1,5,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.7960000000000006,8.460000000000006,0.6;-.6,5,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.9,10.556666666666658,0.6;5.9,5,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.7625,8.125,0.6;-15.5,-3.05,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.675,7.25,0.6;-8,-3.05,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.675,7.25,0.6;-2,-3.05,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.6341666666666665,6.841666666666665,0.6;3.3,-3.05,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.6283333333333335,6.783333333333335,0.6;7.8,-3.05,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.6,7,0.6;-6.1,5.2,1.7;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.6,6,0.6;11.3,.4,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light escape;light,escape,1,.05,.03,0.6,14,0.6;-13,0,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light escape;light,escape,1,.05,.03,0.6,14,0.6;3,0,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light escape;light,escape,1,.05,.03,0.5,8,0.6;-6.1,5,1.6;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-HS apc;apc;apc,res-dining,10,8,10,8;-3.5,-1.108,.76;.44,.14,.64;0,0,180;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1
-HS door leaf;lift landing;door,lift,s,.66,keep1,12.325,-0.500,0.400;12.325,-.5,.4;.69,.062,2.3;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-HS door leaf;lift landing;door,lift,s,.66,keep1,12.325,-1.200,0.400;12.325,-1.2,.4;.69,.062,2.3;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign L1;lit,lights,-1,.02;11.968,-.85,1.85;1.3,.04,.347;0,0,270;box;none;@rsign;;.292,.1543,.1445,-.1172;1
-res watch;watch;lit,lights,3,0.10,equip,8,0.03;13.25,3.075,.715;6.001,15.75,3.73;0,0,0;mesh;mesh;@iequip/ifloor/igold/ilite/isoft/isteel/iwall/rglass/rscreen;;1,1,0,0;1
-HS door leaf;door watch room;door,staff,s,0.56,watch-0,11.050,6.188,0.435;11.05,6.188,.435;.6,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-HS door leaf;door watch room;door,staff,s,0.56,watch-0,11.650,6.188,0.435;11.65,6.188,.435;.6,.062,2.33;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Watch room;lit,lights,-1,.02;11.35,6.045,1.88;1.05,.04,.161;0,0,0;box;none;@rsign;;.1963,.0586,-.4014,.0713;1
-HS door leaf;door threshold;door,staff,s,1.16,watch-1,13.200,6.200,0.435;13.2,6.2,.435;1.22,.062,2.33;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Threshold;lit,lights,-1,.02;13.2,6.355,1.88;1.05,.04,.161;0,0,180;box;none;@rsign;;.1963,.0586,-.2012,.0713;1
-HS door leaf;door to her;door,lift,s,.66,core1,13.550,3.075,0.395;13.55,3.075,.395;.7,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-HS door leaf;door to her;door,lift,s,.66,core1,14.250,3.075,0.395;14.25,3.075,.395;.7,.062,2.33;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Her lift;lit,lights,-1,.02;13.9,3.432,1.88;1,.04,.153;0,0,180;box;none;@rsign;;.1963,.0586,-.001,.0049;1
-prim;wall behind her door until her lift is built;;13.9,2.88,.45;1.7,.1,2.7;0,0,0;box;hull;@cconc;;.1062,.1688,0,0;1
-prim;sill at her door;;13.9,3.215,-.837;1.7,.57,.165;0,0,0;box;hull;@csteel;;.85,.285,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.6,8,0.6;13.2,8.5,1.7;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.35,5,0.6;13.9,4.7,1.6;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.5,6,0.6;11.4,3.7,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light escape;light,escape,1,.05,.03,0.5,8,0.6;13.2,8.3,1.6;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+align;Sim centre;21,102.8,26.02
+prim;Castle 7 residence dining;;0,0,0;.2,.2,.2;0,0,0;box;none;@cconc;;1,1,0,0;1
+res dining shell;dining shell;;-2.05,1.95,1.555;36.6,14.2,3.45;0,0,0;mesh;mesh;@iwall/rterr;;1,1,0,0;1
+res dining west;dining west;lit,lights,2,0.10,equip,7,0.03;-13.705,1.958,1.705;12.309,13.204,3.05;0,0,0;mesh;mesh;@iequip/igold/ilite/isoft/isteel/rcloth/rglass/rscreen;;1,1,0,0;1
+res dining east;dining east;lit,lights,2,0.10,equip,7,0.03;1.25,1.95,1.705;17.6,13.268,3.05;0,0,0;mesh;mesh;@iequip/igold/ilite/isoft/isteel/rcloth/rglass/rscreen;;1,1,0,0;1
+HS door leaf;door dining room;door,powered,s,1.96,res-d-1,-9.600,1.300,1.415;-9.6,1.3,1.415;2.02,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign Dining room;lit,lights,-1,.02;-9.6,1.145,2.86;1.18,.04,.181;0,0,0;box;none;@rsign;;.1963,.0586,-.001,.2041;1
+HS door leaf;door private dining;door,powered,s,1.36,res-d-2,0.600,1.300,1.415;.6,1.3,1.415;1.42,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign Private dining;lit,lights,-1,.02;.6,1.145,2.86;1.18,.04,.181;0,0,0;box;none;@rsign;;.1963,.0586,.1992,.2041;1
+HS door leaf;door stores for thirty days;door,powered,s,1.56,res-d-3,5.900,1.300,1.415;5.9,1.3,1.415;1.62,.062,2.33;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign Stores for thirty days;lit,lights,-1,.02;5.9,1.145,2.86;1.18,.04,.181;0,0,0;box;none;@rsign;;.1963,.0586,.3994,.2041;1
+HS door leaf;door water;door,powered,s,1.16,res-d-4,-11.800,-1.300,1.415;-11.8,-1.3,1.415;1.22,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign Water;lit,lights,-1,.02;-11.8,-1.145,2.86;1.18,.04,.181;0,0,180;box;none;@rsign;;.1963,.0586,-.4014,.1377;1
+HS door leaf;door air;door,powered,s,1.16,res-d-5,-8.000,-1.300,1.415;-8,-1.3,1.415;1.22,.062,2.33;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign Air;lit,lights,-1,.02;-8,-1.145,2.86;1.18,.04,.181;0,0,180;box;none;@rsign;;.1963,.0586,-.2012,.1377;1
+HS door leaf;door power;door,staff,s,1.16,res-d-6,-1.400,-1.300,1.415;-1.4,-1.3,1.415;1.22,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign Power;lit,lights,-1,.02;-1.4,-1.145,2.86;1.18,.04,.181;0,0,180;box;none;@rsign;;.1963,.0586,-.001,.1377;1
+HS door leaf;door cold store;door,powered,s,1.36,res-d-7,3.300,-1.300,1.415;3.3,-1.3,1.415;1.42,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign Cold store;lit,lights,-1,.02;3.3,-1.145,2.86;1.18,.04,.181;0,0,180;box;none;@rsign;;.1963,.0586,.1992,.1377;1
+HS door leaf;door waste and recycling;door,powered,s,1.16,res-d-8,7.800,-1.300,1.415;7.8,-1.3,1.415;1.22,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign Waste and recycling;lit,lights,-1,.02;7.8,-1.145,2.86;1.18,.04,.181;0,0,180;box;none;@rsign;;.1963,.0586,.3994,.1377;1
+HS door leaf;door lobby dining;door,staff,s,.86,res-lobby-dining,10.670,0.450,1.415;10.67,.45,1.415;.9,.062,2.33;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door lobby dining;door,staff,s,.86,res-lobby-dining,10.670,-0.450,1.415;10.67,-.45,1.415;.9,.062,2.33;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS exit light;exit light lobby dining;lit,exit,1,.10,escape,2,.45;9.788,0,2.9;.852,.173,.22;0,0,270;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+HS exit light;exit light stair dining;lit,exit,1,.10,escape,2,.45;-6.1,1.089,2.9;.852,.173,.22;0,0,0;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+HS door leaf;goods hoist dining;door,lift,s,.56,hoist1,-4.200,1.410,1.310;-4.2,1.41,1.31;.6,.062,2.2;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;goods hoist dining;door,lift,s,.56,hoist1,-3.600,1.410,1.310;-3.6,1.41,1.31;.6,.062,2.2;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign Goods hoist;lit,lights,-1,.02;-3.9,1.068,2.6;.9,.04,.138;0,0,0;box;none;@rsign;;.1963,.0586,.3994,.0713;1
+prim;light prim;light,lights,1,.95,.86,0.7166666666666668,7.666666666666668,0.6;-15,0,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7166666666666668,7.666666666666668,0.6;-5,0,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7166666666666668,7.666666666666668,0.6;5,0,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8330000000000003,8.830000000000004,0.6;-17.3,5,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.9,9.816666666666666,0.6;-11.1,5,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7960000000000006,8.460000000000006,0.6;-.6,5,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.9,10.556666666666658,0.6;5.9,5,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7625,8.125,0.6;-15.5,-3.05,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.675,7.25,0.6;-8,-3.05,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.675,7.25,0.6;-2,-3.05,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6341666666666665,6.841666666666665,0.6;3.3,-3.05,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6283333333333335,6.783333333333335,0.6;7.8,-3.05,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,7,0.6;-6.1,5.2,2.68;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,6,0.6;11.3,.4,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,14,0.6;-13,0,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,14,0.6;3,0,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,8,0.6;-6.1,5,2.58;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS apc;apc;apc,res-dining,10,8,10,8;-3.5,-1.108,1.74;.44,.14,.64;0,0,180;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1
+HS door leaf;lift landing;door,lift,s,.66,keep1,12.325,-0.500,1.380;12.325,-.5,1.38;.69,.062,2.3;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;lift landing;door,lift,s,.66,keep1,12.325,-1.200,1.380;12.325,-1.2,1.38;.69,.062,2.3;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign L1;lit,lights,-1,.02;11.968,-.85,2.83;1.3,.04,.347;0,0,270;box;none;@rsign;;.292,.1543,.1445,-.1172;1
+res watch;watch;lit,lights,2,0.10,equip,7,0.03;13.25,3.075,1.695;6.001,15.75,3.73;0,0,0;mesh;mesh;@ifloor/igold/ilite/isoft/isteel/iwall/rglass/rscreen;;1,1,0,0;1
+HS door leaf;door watch room;door,staff,s,0.56,watch-0,11.050,6.188,1.415;11.05,6.188,1.415;.6,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door watch room;door,staff,s,0.56,watch-0,11.650,6.188,1.415;11.65,6.188,1.415;.6,.062,2.33;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign Watch room;lit,lights,-1,.02;11.35,6.045,2.86;1.05,.04,.161;0,0,0;box;none;@rsign;;.1963,.0586,-.4014,.0713;1
+HS door leaf;door threshold;door,staff,s,1.16,watch-1,13.200,6.200,1.415;13.2,6.2,1.415;1.22,.062,2.33;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign Threshold;lit,lights,-1,.02;13.2,6.355,2.86;1.05,.04,.161;0,0,180;box;none;@rsign;;.1963,.0586,-.2012,.0713;1
+HS door leaf;door to her;door,lift,s,.66,core1,13.550,3.075,1.375;13.55,3.075,1.375;.7,.062,2.33;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door to her;door,lift,s,.66,core1,14.250,3.075,1.375;14.25,3.075,1.375;.7,.062,2.33;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign Her lift;lit,lights,-1,.02;13.9,3.432,2.86;1,.04,.153;0,0,180;box;none;@rsign;;.1963,.0586,-.001,.0049;1
+prim;wall behind her door until her lift is built;;13.9,2.88,1.43;1.7,.1,2.7;0,0,0;box;hull;@cconc;;.1062,.1688,0,0;1
+prim;sill at her door;;13.9,3.215,.143;1.7,.57,.165;0,0,0;box;hull;@csteel;;.85,.285,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,8,0.6;13.2,8.5,2.68;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.35,5,0.6;13.9,4.7,2.58;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.5,6,0.6;11.4,3.7,2.78;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.5,8,0.6;13.2,8.3,2.58;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

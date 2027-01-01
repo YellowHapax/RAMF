@@ -1,4 +1,4 @@
-# Engineering 6 control, v0.3, for room_builder v2.0
+# Engineering 6 control, v0.4, for room_builder v2.0
 finish;amber;.88,.52,.14,1;;1
 finish;batten;1,.96,.86,1;;1
 finish;blockw;1,1,1,1;engineering wall;.2
@@ -118,7 +118,7 @@ prim;board case;;2.22,-.75,2.175;.06,4.7,2.2;0,0,0;box;none;@ink;;4.7,2.2,0,0;1
 prim;reactor picture;lit,equip,-1,.15;2.175,-.75,2.175;4.5,.03,2.051;0,0,270;box;none;@psign;;.6641,.3027,-.167,0;1
 pwr board mount;board mount;;2.203,3.55,1.875;2.5,.095,1.55;0,0,270;mesh;none;@amber/ink/slatey;;1,1,0,0;1
 prim;sign reactor board;;2.235,3.55,2.845;1.1,.03,.249;0,0,270;box;none;@psign;;.1641,.0371,.4155,.2461;1
-rx model;cutaway model;lit,equip,4,.12;-1.4,-5.8,1.37;1,1,2.49;0,0,90;mesh;mesh;@bright/fglass/graph/ink/lampg/refl/rodc/rodx/shell/timber;;1,1,0,0;1
+rx model;cutaway model;lit,equip,4,.12;-1.4,-5.8,1.37;1,1,2.49;0,0,90;mesh;mesh;@bright/fglass/graph/ink/lampg/refl/rodc/shell;;1,1,0,0;1
 prim;power board;lit,equip,-1,.15;.05,-6.935,2.325;3.9,.03,1.145;0,0,180;box;none;@esign;;.998,.293,0,-.0811;1
 hab seat;bench seat;;1.88,-5.25,.615;2.2,.7,.98;0,0,270;mesh;hull;@cloth/timber;;1,1,0,0;1
 prim;visitors stand behind this;;0,-4.45,.116;4.3,.1,.042;0,0,0;box;none;@amber;;4.3,.1,0,0;1

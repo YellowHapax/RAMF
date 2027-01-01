@@ -1,0 +1,46 @@
+# Surface 5 mine, v0.1, for room_builder v2.0
+finish;amber;.88,.52,.14,1;;1
+finish;cconc;.8,.81,.81,1;concrete wall;.062
+finish;cglass;.13,.2,.26,.62;;1
+finish;clite;.86,.95,1,1;;1
+finish;cmark;.8,.42,.1,1;;1
+finish;cpanel;.37,.39,.41,1;steel;.5
+finish;cpave;.74,.75,.74,1;concrete paving;.062
+finish;cslab;.82,.83,.82,1;concrete roof;.062
+finish;csteel;.19,.2,.22,1;steel;.5
+finish;duct;.66,.69,.71,1;steel;.5
+finish;hid;1,1,1,0;;1
+finish;ink;.12,.13,.15,1;;1
+finish;iwall;.95,.94,.91,1;plaster;.25
+finish;sbronze;.24,.2,.17,1;;1
+finish;screen;.1,.12,.14,1;;1
+finish;stimber;1,.96,.88,1;timber;.5
+finish;ysign;1,1,.99,1;yard signs;0
+align;Sim centre;87,79,30.6
+prim;Surface 5 mine;;0,0,0;.2,.2,.2;0,0,0;box;none;@cconc;;1,1,0,0;1
+srf mine shell;mine shell;;1.175,.435,5.705;19.649,12.131,16.931;0,0,0;mesh;mesh;@cconc/cglass/cpanel/cpave/sbronze;;1,1,0,0;1
+srf mine hall;mine hall;lit,lights,0,0.12;1.388,.175,7.337;19.226,10.451,14.395;0,0,0;mesh;mesh;@clite/cmark/cpanel/sbronze/stimber;;1,1,0,0;1
+srf mine roof;mine roof;;2.91,.5,8.774;16.381,13.001,10.709;0,0,0;mesh;mesh;@cconc/cslab/sbronze/iwall;;1,1,0,0;1
+prim;floor over the shaft until it is built;;-6.2,-.025,-.02;4.3,4.35,.28;0,0,0;box;hull;@csteel;;2.15,2.175,0,0;1
+HS door leaf;cage gate;door,lift,s,1.1,mine1,-4.000,0.525,1.540;-4,.525,1.54;1.15,.062,2.56;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;cage gate;door,lift,s,1.1,mine1,-4.000,-0.625,1.540;-4,-.625,1.54;1.15,.062,2.56;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door lamp room;door,powered,s,1.16,mine-side,-2.000,-5.450,1.395;-2,-5.45,1.395;1.22,.062,2.27;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+eng roller;tub door;door,heavy,u,3.78,mine-tubs,4.450,-0.200,2.140;4.45,-.2,2.14;5,.071,3.78;0,0,90;mesh;hull;@amber/duct/ink/screen;;1,1,0,0;1
+HS door leaf;door winder;door,staff,s,1.16,mine-winder,8.000,2.950,1.395;8,2.95,1.395;1.22,.062,2.27;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign mine;lit,lights,-1,.02;4.632,-.2,4.59;1.275,.04,.8;0,0,90;box;none;@ysign;;.0737,.0918,-.4626,.2578;1
+prim;sign hats;lit,lights,-1,.02;-3.61,-.05,3.39;1.839,.04,.5;0,0,90;box;none;@ysign;;.1714,.0918,.0862,.2578;1
+prim;sign winder;lit,lights,-1,.02;8,2.768,2.9;1.357,.04,.36;0,0,0;box;none;@ysign;;.1758,.0918,.0884,.1602;1
+prim;landing;;-.95,-6.25,.06;4.3,1.3,.34;0,0,0;box;hull;@cconc;;.2687,.0812,0,0;1
+prim;landing rail s;;-1.3,-6.85,.765;3.6,.06,.05;0,0,0;box;hull;@csteel;;1.8,.03,0,0;1
+prim;landing rail s;;-1.3,-6.85,1.285;3.6,.06,.05;0,0,0;box;hull;@csteel;;1.8,.03,0,0;1
+prim;landing rail w;;-3.07,-6.26,.765;.06,1.12,.05;0,0,0;box;hull;@csteel;;.03,.56,0,0;1
+prim;landing rail w;;-3.07,-6.26,1.285;.06,1.12,.05;0,0,0;box;hull;@csteel;;.03,.56,0,0;1
+prim;landing post;;-3.07,-6.85,-.535;.06,.06,3.65;0,0,0;box;hull;@csteel;;.03,1.825,0,0;1
+prim;landing post;;-1.3,-6.85,-.535;.06,.06,3.65;0,0,0;box;hull;@csteel;;.03,1.825,0,0;1
+prim;landing post;;.47,-6.85,-.535;.06,.06,3.65;0,0,0;box;hull;@csteel;;.03,1.825,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,9,0.6;0,2.5,3.84;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,9,0.6;0,-2.5,3.84;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,9,0.6;8,4.6,3.04;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,10,0.6;7,-.2,4.44;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,13,0.6;0,0,3.84;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS apc;apc;apc,srf-mine,8,6,10,2;4.228,3.8,1.74;.44,.14,.64;0,0,270;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1

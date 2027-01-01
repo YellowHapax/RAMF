@@ -1,6 +1,6 @@
 Botany kit
-mesh;1 Botany kit v0.1;HS butterfly valve;HS pipe elbow down;HS pipe elbow flat;HS pipe elbow up;HS pipe hanger;HS pipe joint;HS pipe tee;HS valve handle;bot basil;bot cart;bot chard;bot column middle;bot column short;bot column tall;bot crate rack;bot dosing tank;bot fish tank;bot lettuce;bot marigolds;bot orange;bot pack table;bot potting table;bot pump;bot rack;bot redlet;bot seed drawers;bot strawb;bot trellis
-mesh;2 Shared pieces v0.1;HS apc;HS cabinet;HS door leaf;HS exit light;hab counter;hab lamp;hab planter;hab seat;hab shelves;hab stair;hab table
+mesh;1 Botany kit v0.2;HS butterfly valve@202701011950;HS pipe elbow down;HS pipe elbow flat;HS pipe elbow up;HS pipe hanger@202701011950;HS pipe joint;HS pipe tee@202701011950;HS valve handle@202701011950;bot basil;bot cart@202701011950;bot chard;bot column middle@202701011950;bot column short@202701011950;bot column tall@202701011950;bot crate rack@202701011950;bot dosing tank@202701011950;bot fish tank@202701011950;bot lettuce;bot marigolds;bot orange@202701011950;bot pack table@202701011950;bot potting table@202701011950;bot pump@202701011950;bot rack@202701011950;bot redlet;bot seed drawers@202701011950;bot strawb;bot trellis@202701011950
+mesh;2 Shared pieces v0.2;HS apc;HS cabinet@202701011950;HS door leaf@202701011950;HS exit light;hab counter@202701011950;hab lamp;hab planter@202701011950;hab seat;hab shelves@202701011950;hab stair@202701011950;hab table@202701011950
 mesh;a plain box named prim;prim
 texture;2 Textures;brass;crops;dark terrazzo;foliage;plaster;sky;steel;terrazzo;timber;water
 script;3 Scripts;room_builder;room_library;room_apc;room_door;botany

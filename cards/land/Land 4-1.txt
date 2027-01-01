@@ -1,4 +1,4 @@
-# Land 4-1 v0.1: 4 tiles of ground, about 206 land impact
+# Land 4-1 v0.2: 4 tiles of ground, about 206 land impact
 align;Sim centre;96,96,12.291
 finish;asph;.80,.80,.82,1;asphalt lot;1
 finish;conc;.86,.86,.84,1;concrete wall;1
@@ -14,4 +14,3 @@ Ground 7-1;Ground 7-1;;-16,16,27.031;32,32,12.8;0,0,0;mesh;mesh;@soil71/asph/roc
 Ground 7-2;Ground 7-2;;-16,-16,17.624;32,32,15.26;0,0,0;mesh;mesh;@soil72/asph/line/rock;;1,1,0,0;1
 Ground 8-1;Ground 8-1;;16,16,22.481;32,32,12.125;0,0,0;mesh;mesh;@soil81/asph/conc/line/rock;;1,1,0,0;1
 Ground 8-2;Ground 8-2;;16,-16,11.933;32,32,19.866;0,0,0;mesh;mesh;@soil82/asph/conc/line/rock;;1,1,0,0;1
-prim;lid over the mine until it is built;;-15.2,-17,18.434;4.1,4.3,0.31;0,0,0;box;hull;@conc;;1.025,1.075,0,0;1

@@ -1,0 +1,42 @@
+# Surface 3 south head-house, v0.1, for room_builder v2.0
+finish;cconc;.8,.81,.81,1;concrete wall;.062
+finish;cglass;.13,.2,.26,.62;;1
+finish;clite;.86,.95,1,1;;1
+finish;cpanel;.37,.39,.41,1;steel;.5
+finish;cpave;.74,.75,.74,1;concrete paving;.062
+finish;cslab;.82,.83,.82,1;concrete roof;.062
+finish;hid;1,1,1,0;;1
+finish;iwall;.95,.94,.91,1;plaster;.25
+finish;sbronze;.24,.2,.17,1;;1
+finish;sglass;.8,.9,.92,.24;;1
+finish;shaz;.93,.7,.12,1;;1
+finish;splaster;.95,.94,.91,1;plaster;.25
+finish;sstone;.9,.9,.9,1;dark terrazzo;.5
+finish;sterr;1,1,1,1;terrazzo;.25
+finish;stimber;1,.96,.88,1;timber;.5
+finish;ysign;1,1,.99,1;yard signs;0
+align;Sim centre;-38,-24,10.5
+prim;Surface 3 south head-house;;0,0,0;.2,.2,.2;0,0,0;box;none;@cconc;;1,1,0,0;1
+srf south shell;south shell;;-.401,1.885,1.2;18.4,15.93,8.44;0,0,0;mesh;mesh;@cconc/cglass/cpave/sbronze/sstone;;1,1,0,0;1
+srf south hall;south hall;lit,lights,0,0.12;0,2.425,2.78;14.801,14.849,5.28;0,0,0;mesh;mesh;@clite/cpanel/sbronze/sglass/iwall/sstone/sterr/stimber;;1,1,0,0;1
+srf south roof;south roof;;0,2.075,5.327;18.001,16.55,3.375;0,0,0;mesh;mesh;@cconc/cpanel/cslab/sbronze/iwall/stimber;;1,1,0,0;1
+prim;floor over the shafts until they are built;;1.15,5.775,-.005;9.7,7.65,.25;0,0,0;box;hull;@sstone;;4.85,3.825,0,0;1
+HS door leaf;door badges;door,staff,s,1.35,south-badges,-0.900,1.800,1.450;-.9,1.8,1.45;1.4,.062,2.42;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door badges;door,staff,s,1.35,south-badges,0.500,1.800,1.450;.5,1.8,1.45;1.4,.062,2.42;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign badge;lit,lights,-1,.02;-.2,1.615,3.06;1.503,.04,.32;0,0,0;box;none;@ysign;;.2192,.0918,-.3899,.3555;1
+HS door leaf;door front;door,powered,s,1.55,south-front,-0.800,-4.450,1.525;-.8,-4.45,1.525;1.6,.062,2.57;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door front;door,powered,s,1.55,south-front,0.800,-4.450,1.525;.8,-4.45,1.525;1.6,.062,2.57;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;sign south;lit,lights,-1,.02;0,-4.635,3.21;2.271,.04,.46;0,0,0;box;none;@ysign;;.2305,.0918,-.3843,.4531;1
+HS door leaf;door road side;door,powered,s,1.35,south-road-side,7.250,-1.100,1.525;7.25,-1.1,1.525;1.4,.062,2.57;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door road side;door,powered,s,1.35,south-road-side,7.250,-2.500,1.525;7.25,-2.5,1.525;1.4,.062,2.57;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,9,0.6;-4,-1.4,3.12;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,9,0.6;0,-1.4,3.12;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,9,0.6;5,-1.4,3.12;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7,9,0.6;-.7,4,3.12;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,13,0.6;0,-1.8,3.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS apc;apc;apc,srf-south,8,6,6,4;-5.7,1.278,1.72;.44,.14,.64;0,0,0;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1
+HS exit light;exit light south;lit,exit,1,.10,escape,2,.45;0,-4.159,2.96;.852,.173,.22;0,0,180;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;block behind the boards;;-2.45,7.715,1.02;2.44,3.71,2.24;0,0,0;box;hull;@splaster;;.61,.9275,0,0;1
+prim;block behind the boards;;3.98,3.905,1.02;3.98,3.95,2.24;0,0,0;box;hull;@splaster;;.995,.9875,0,0;1
+prim;barrier;;-.34,5.98,1.27;1.14,.06,.2;0,0,0;box;hull;@shaz;;1.14,.2,0,0;1
+prim;sign closed;lit,lights,-1,.02;-.34,5.918,1.6;1.282,.04,.36;0,0,0;box;none;@ysign;;.166,.0918,-.4165,.1602;1

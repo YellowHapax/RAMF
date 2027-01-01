@@ -1,8 +1,0 @@
-HS door leaf;door to her;door,lift,s,.66,core1,14.250,3.075,0.395;14.25,3.075,.395;.7,.062,2.33;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
-prim;sign Her lift;lit,lights,-1,.02;13.9,3.432,1.88;1,.04,.153;0,0,180;box;none;@rsign;;.1963,.0586,-.001,.0049;1
-prim;wall behind her door until her lift is built;;13.9,2.88,.45;1.7,.1,2.7;0,0,0;box;hull;@cconc;;.1062,.1688,0,0;1
-prim;sill at her door;;13.9,3.215,-.837;1.7,.57,.165;0,0,0;box;hull;@csteel;;.85,.285,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.6,8,0.6;13.2,8.5,1.7;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.35,5,0.6;13.9,4.7,1.6;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light prim;light,lights,1,.95,.86,0.5,6,0.6;11.4,3.7,1.8;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
-prim;light escape;light,escape,1,.05,.03,0.5,8,0.6;13.2,8.3,1.6;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1

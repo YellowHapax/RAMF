@@ -1,6 +1,6 @@
 Habitation kit
-mesh;1 Habitation kit v0.1;hab balcony;hab basins;hab bath L;hab bath R;hab bed;hab counter;hab desk;hab fountain;hab frame;hab grand stair;hab kiosk;hab kitchen L;hab kitchen R;hab kitchenette;hab lamp;hab leaf;hab lift;hab mail;hab palm;hab pendant;hab planter;hab pool;hab seat;hab shelves;hab sofa;hab stair;hab stalls;hab study;hab table;hab treadmill;hab wardrobe;hab washers;hab weights
-mesh;2 Shared pieces v0.1;HS apc;HS door leaf;HS exit light
+mesh;1 Habitation kit v0.2;hab balcony@202701011950;hab basins@202701011950;hab bath L@202701011950;hab bath R@202701011950;hab bed@202701011950;hab counter@202701011950;hab desk@202701011950;hab fountain@202701011950;hab frame@202701011950;hab grand stair@202701011950;hab kiosk@202701011950;hab kitchen L@202701011950;hab kitchen R@202701011950;hab kitchenette@202701011950;hab lamp;hab leaf@202701011950;hab lift@202701011950;hab mail@202701011950;hab palm@202701011950;hab pendant;hab planter@202701011950;hab pool@202701011950;hab seat;hab shelves@202701011950;hab sofa@202701011950;hab stair@202701011950;hab stalls@202701011950;hab study@202701011950;hab table@202701011950;hab treadmill@202701011950;hab wardrobe@202701011950;hab washers@202701011950;hab weights@202701011950
+mesh;2 Shared pieces v0.2;HS apc;HS door leaf@202701011950;HS exit light
 mesh;a plain box named prim;prim
 texture;2 Textures;brass;dark terrazzo;falls;foliage;plaster;sky;steel;terrazzo;timber;water
 script;3 Scripts;room_builder;room_library;room_apc;room_door;lift_car

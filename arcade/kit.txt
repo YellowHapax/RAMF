@@ -1,6 +1,6 @@
 Arcade kit
-mesh;1 Arcade kit v0.1;arc games;arc prizes;arc wave
-mesh;2 Shared pieces v0.1;HS apc;HS door leaf;HS exit light;eng shelving;hab frame;hab leaf;hab pendant;hab table;pwr chair
+mesh;1 Arcade kit v0.2;arc games;arc prizes@202701011950;arc wave
+mesh;2 Shared pieces v0.2;HS apc;HS door leaf@202701011950;HS exit light;eng shelving@202701011950;hab frame@202701011950;hab leaf@202701011950;hab pendant;hab table@202701011950;pwr chair@202701011950
 mesh;a plain box named prim;prim
 texture;2 Textures;arcade carpet;arcade signs;brass;dark terrazzo;plaster;steel;street signs;timber
 script;3 Scripts;room_builder;room_library;room_apc;room_door
