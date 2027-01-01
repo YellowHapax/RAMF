@@ -1,0 +1,46 @@
+finish;batten;1,.96,.86,1;;1
+finish;brass;1,.95,.85,1;brass;1
+finish;conc;.86,.86,.84,1;concrete wall;.062
+finish;damc;.86,.86,.83,1;concrete wall;1
+finish;damd;.24,.25,.27,1;;1
+finish;damf;.78,.16,.12,1;;1
+finish;damg;.3,.41,.47,.45;;1
+finish;daml;1,.9,.7,1;;1
+finish;damp;.2,.42,.57,1;;1
+finish;dampool;.74,.86,.9,.7;street water;1
+finish;damr;.5,.51,.53,1;concrete paving;1
+finish;dams;.45,.48,.5,1;steel;1
+finish;damw;.9,.97,1,1;gorge falls;1
+finish;damy;.93,.72,.15,1;;1
+finish;dark;.2,.21,.23,1;;1
+finish;deckc;.84,.84,.82,1;concrete roof;.062
+finish;dsign;1,1,1,1;dam signs;0
+finish;glass;.62,.8,.84,.28;;1
+finish;hid;1,1,1,0;;1
+finish;lamp;1,.94,.82,1;;1
+finish;screed;1,1,1,1;engineering floor;.25
+finish;slatey;.27,.31,.34,1;;1
+finish;steel;.42,.44,.46,1;steel;.5
+align;Sim centre;-44.95,30,20.85
+prim;The dam floor;;0,0,0;8.7,4.6,.3;0,0,0;box;hull;@screed;;p,.125,.125,.2625,0;1
+prim;floor;;-4.2,-4.2,0;.3,3.8,.3;0,0,0;box;hull;@screed;;p,.125,.125,.2125,-.05;1
+prim;floor;;1.95,-4.2,0;4.8,3.8,.3;0,0,0;box;hull;@screed;;p,.125,.125,-.25,-.05;1
+prim;floor;;-2.25,-6,0;3.6,.2,.3;0,0,0;box;hull;@screed;;p,.125,.125,-.3,-.5;1
+dam block west;block west;lit,lights,2,0.12;-25.55,7.892,1.925;7,9.416,7.15;0,0,0;mesh;mesh;@damc/damd/daml;;1,1,0,0;1
+dam block east;block east;lit,lights,2,0.12;1.455,7.6,1.925;19.01,10,7.15;0,0,0;mesh;mesh;@damc/damd/daml;;1,1,0,0;1
+dam spillway;spillway;lit,lights,2,0.12;-15.05,3.376,.87;15,19.449,9.259;0,0,0;mesh;mesh;@damc/damd/daml/dams;;1,1,0,0;1
+dam crest;crest;lit,lights,3,0.12;-9.05,9.4,7.44;41.54,5.64,3.98;0,0,0;mesh;mesh;@damc/damd/damf/daml/damr/dams/damy;;1,1,0,0;1
+dam intake;intake;lit,lights,4,0.12;.95,14.76,3.92;4.28,5.56,9.94;0,0,0;mesh;mesh;@damc/damd/damf/damg/daml/dams/damy;;1,1,0,0;1
+dam pipes;pipes;;1.128,1.765,1.389;2.535,5.87,2.518;0,0,0;mesh;mesh;@damc/damd/damf/damp/dams/damy;;1,1,0,0;1
+dam stair;stair;;-2.25,-4.1,-4.979;3.6,3.6,12.302;0,0,0;mesh;mesh;@damd/dams/damy;;1,1,0,0;1
+dam rails;rails;;-2.22,-4.07,.686;3.704,3.704,1.072;0,0,0;mesh;none;@dams/damy;;1,1,0,0;1
+dam overflow;falls;;-14.65,4.027,.84;5,15.271,7.38;0,0,0;mesh;none;@damw;;1,1,0,0;1
+prim;pond basin;;-15.05,-.175,.08;13.96,4.85,.06;0,0,0;box;none;@dampool;;13.96,4.85,0,0;1
+prim;wall north over;;-.05,2.45,2.95;9.2,.3,1.2;0,0,0;box;hull;@conc;;p,.0312,.0312,.188,.175;1
+prim;wall north;;-3.65,2.45,1.25;2,.3,2.2;0,0,0;box;hull;@conc;;p,.0312,.0312,-.037,.069;1
+prim;wall north;;1.65,2.45,1.25;5.8,.3,2.2;0,0,0;box;hull;@conc;;p,.0312,.0312,.294,.069;1
+prim;wall south over;;-.05,-6.25,3.05;9.2,.3,1;0,0,0;box;hull;@conc;;p,.0312,.0312,.188,.181;1
+prim;wall south;;-2.05,-6.25,1.35;5.2,.3,2.4;0,0,0;box;hull;@conc;;p,.0312,.0312,.062,.075;1
+prim;wall south sill;;2.05,-6.25,.7;3,.3,1.1;0,0,0;box;hull;@conc;;p,.0312,.0312,.319,.034;1
+prim;window south;;2.05,-6.25,1.9;3,.03,1.3;0,0,0;box;hull;@glass;;3,1.3,0,0;1
+prim;wall south;;4.05,-6.25,1.35;1,.3,2.4;0,0,0;box;hull;@conc;;p,.0312,.0312,.444,.075;1

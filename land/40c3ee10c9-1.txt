@@ -1,0 +1,10 @@
+align;Sim centre;37,122,22
+finish;peg;.35,.28,.2,1;;1
+finish;river;1,1,1,1;gorge river;1
+finish;rock;.90,.89,.86,1;gorge rock;1
+prim;Gorge 2 east;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Gorge rock 3;rock 3;;-21,0.394,13.661;32,11.212,20.788;0,0,0;mesh;mesh;@rock;;1,1,0,0;1
+Gorge rock 4;rock 4;;11,0.394,15.235;32,11.211,21.724;0,0,0;mesh;mesh;@rock;;1,1,0,0;1
+Gorge rock 5;rock 5;;29.212,4.313,19.794;4.424,3.375,7.899;0,0,0;mesh;mesh;@rock;;1,1,0,0;1
+Gorge rock beyond 2;rock beyond 2;;6,16.513,12.198;42,21.025,16.342;0,0,0;mesh;none;@rock;;1,1,0,0;1
+Gorge river 2;river 2;;-8.148,3.216,5.749;57.704,5.568,1.983;0,0,0;mesh;none;@river;;1,1,0,0;1

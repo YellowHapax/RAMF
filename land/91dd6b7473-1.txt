@@ -1,0 +1,10 @@
+align;Sim centre;75,124,24
+finish;falls;1,1,1,1;gorge falls;1
+finish;foam;1,1,1,1;gorge foam;1
+finish;peg;.35,.28,.2,1;;1
+finish;river;1,1,1,1;gorge river;1
+finish;rock;.90,.89,.86,1;gorge rock;1
+prim;Gorge 3 falls;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Gorge rock beyond 3;rock beyond 3;;7.046,24,18.501;36.092,40,30.82;0,0,0;mesh;none;@rock;;1,1,0,0;1
+Gorge river beyond 2;river beyond 2;;-11.99,24,9.614;62.02,40,11.443;0,0,0;mesh;none;@river;;1,1,0,0;1
+Gorge falls;falls;;2.358,21.19,9.955;12.593,12.58,9.01;0,0,0;mesh;none;@falls/foam;;1,1,0,0;1

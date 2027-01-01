@@ -13,5 +13,3 @@ Ground 3-3;Ground 3-3;;-16,16,21.401;32,32,11.137;0,0,0;mesh;mesh;@soil33/asph/r
 Ground 3-4;Ground 3-4;;-16,-16,14.805;32,32,14.528;0,0,0;mesh;mesh;@soil34/asph/conc/line/rock;;1,1,0,0;1
 Ground 4-3;Ground 4-3;;16,16,26.737;32,32,20.609;0,0,0;mesh;mesh;@soil43/asph/rock;;1,1,0,0;1
 Ground 4-4;Ground 4-4;;16,-16,12.034;32,32,20.069;0,0,0;mesh;mesh;@soil44/asph/rock;;1,1,0,0;1
-prim;lid over the stair by the dam until it is built;;-15.2,-5.2,17.037;4.1,6.1,0.31;0,0,0;box;hull;@conc;;1.025,1.525,0,0;1
-prim;wall across the dam until it is built;;-22,10.1,21.237;47.4,0.4,6.95;0,0,0;box;hull;@conc;;11.85,1.737,0,0;1
