@@ -1,4 +1,4 @@
-# Woods 8-6 v0.3: 32 m of the southeast woods, 161 parts, about 188 land impact
+# Woods 8-6 v0.4: 32 m of the southeast woods, 161 parts, about 188 land impact
 align;Sim centre;112,-48,9.299
 finish;pine0;.78,.88,.86,1;shortleaf pine;1
 finish;pine1;.88,.95,.84,1;shortleaf pine;1
@@ -14,9 +14,7 @@ finish;brush1;1,.96,.88,1;brush;1
 finish;floor0;1,1,1,1;forest floor;1
 finish;floor1;.9,.86,.78,1;forest floor;1
 finish;peg;.35,.28,.2,1;;1
-finish;soil;1,1,1,1;ground 8-6;1
 prim;peg;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
-Ground 8-6;Ground 8-6;;0,0,2.976;32,32,11.551;0,0,0;mesh;mesh;@soil;;1,1,0,0;1
 Shortleaf pine tall;pine;;8.95,-2.767,12.414;6.784,6.962,16.912;0,0,10.4;mesh;none;@pine3;;1,1,0,0;1
 Shortleaf pine tall;pine;;-14.228,7.016,10.36;6.953,7.136,17.335;0,0,-148.6;mesh;none;@pine2;;1,1,0,0;1
 Shortleaf pine tall;pine;;-14.296,11.716,9.625;6.919,7.101,17.251;0,0,-32.7;mesh;none;@pine0;;1,1,0,0;1

@@ -1,0 +1,9 @@
+# Water 2 east v0.1
+align;Sim centre;40.252,-8.457,0
+finish;peg;.35,.28,.2,1;;1
+finish;pond;.72,.84,.88,.72;street water;1
+finish;creek;.74,.86,.88,.66;street water;1
+prim;Water 2 east;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Water plaza pond;plaza pond;;-15.652,-18.733,3;34.44,39.26,0.02;0,0,0;mesh;none;@pond;;1,1,0,0;1
+Water creek plaza;creek plaza;;-47.032,7.597,6.04;31.38,19.32,6.06;0,0,0;mesh;none;@creek;;1,1,0,0;1
+Water creek east;creek east;;62.683,11.137,3.38;45.59,26.76,5.48;0,0,0;mesh;none;@creek;;1,1,0,0;1

@@ -1,0 +1,16 @@
+# Land 2-4 v0.1: 4 tiles of ground, about 111 land impact
+align;Sim centre;-32,-96,-2
+finish;asph;.80,.80,.82,1;asphalt lot;1
+finish;conc;.86,.86,.84,1;concrete wall;1
+finish;line;.90,.76,.34,1;;1
+finish;peg;.35,.28,.2,1;;1
+finish;rock;.90,.89,.86,1;gorge rock;1
+finish;soil37;1,1,1,1;ground 3-7;1
+finish;soil38;1,1,1,1;ground 3-8;1
+finish;soil47;1,1,1,1;ground 4-7;1
+finish;soil48;1,1,1,1;ground 4-8;1
+prim;Land 2-4;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Ground 3-7;Ground 3-7;;-16,16,7.638;32,32,3.277;0,0,0;mesh;mesh;@soil37/asph/conc/line/rock;;1,1,0,0;1
+Ground 3-8;Ground 3-8;;-16,-16,6.91;32,32,1.369;0,0,0;mesh;mesh;@soil38;;1,1,0,0;1
+Ground 4-7;Ground 4-7;;16,16,6.577;32,32,3.554;0,0,0;mesh;mesh;@soil47/asph/conc/line/rock;;1,1,0,0;1
+Ground 4-8;Ground 4-8;;16,-16,4.726;32,32,5.452;0,0,0;mesh;mesh;@soil48;;1,1,0,0;1

@@ -1,0 +1,18 @@
+# Land 2-2 v0.1: 4 tiles of ground, about 150 land impact
+align;Sim centre;-32,32,1.838
+finish;asph;.80,.80,.82,1;asphalt lot;1
+finish;conc;.86,.86,.84,1;concrete wall;1
+finish;line;.90,.76,.34,1;;1
+finish;peg;.35,.28,.2,1;;1
+finish;rock;.90,.89,.86,1;gorge rock;1
+finish;soil33;1,1,1,1;ground 3-3;1
+finish;soil34;1,1,1,1;ground 3-4;1
+finish;soil43;1,1,1,1;ground 4-3;1
+finish;soil44;1,1,1,1;ground 4-4;1
+prim;Land 2-2;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Ground 3-3;Ground 3-3;;-16,16,21.401;32,32,11.137;0,0,0;mesh;mesh;@soil33/asph/rock;;1,1,0,0;1
+Ground 3-4;Ground 3-4;;-16,-16,14.805;32,32,14.528;0,0,0;mesh;mesh;@soil34/asph/conc/line/rock;;1,1,0,0;1
+Ground 4-3;Ground 4-3;;16,16,26.737;32,32,20.609;0,0,0;mesh;mesh;@soil43/asph/rock;;1,1,0,0;1
+Ground 4-4;Ground 4-4;;16,-16,12.034;32,32,20.069;0,0,0;mesh;mesh;@soil44/asph/rock;;1,1,0,0;1
+prim;lid over the stair by the dam until it is built;;-15.2,-5.2,17.037;4.1,6.1,0.31;0,0,0;box;hull;@conc;;1.025,1.525,0,0;1
+prim;wall across the dam until it is built;;-22,10.1,21.237;47.4,0.4,6.95;0,0,0;box;hull;@conc;;11.85,1.737,0,0;1

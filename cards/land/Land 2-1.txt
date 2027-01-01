@@ -1,0 +1,15 @@
+# Land 2-1 v0.1: 4 tiles of ground, about 90 land impact
+align;Sim centre;-32,96,15.35
+finish;conc;.86,.86,.84,1;concrete wall;1
+finish;peg;.35,.28,.2,1;;1
+finish;rock;.90,.89,.86,1;gorge rock;1
+finish;soil31;1,1,1,1;ground 3-1;1
+finish;soil32;1,1,1,1;ground 3-2;1
+finish;soil41;1,1,1,1;ground 4-1;1
+finish;soil42;1,1,1,1;ground 4-2;1
+prim;Land 2-1;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Ground 3-1;Ground 3-1;;-16,16,9.114;32,32,9.328;0,0,0;mesh;mesh;@soil31;;1,1,0,0;1
+Ground 3-2;Ground 3-2;;-16,-16,7.274;32,32,10.548;0,0,0;mesh;mesh;@soil32/rock;;1,1,0,0;1
+Ground 4-1;Ground 4-1;;16,16,20.547;32,32,18.701;0,0,0;mesh;mesh;@soil41/rock;;1,1,0,0;1
+Ground 4-2;Ground 4-2;;16,-16,18.666;32,32,17.728;0,0,0;mesh;mesh;@soil42/rock;;1,1,0,0;1
+prim;lid over the castle court until it is built;;27.95,-6.9,27.425;11.4,5.9,0.31;0,0,0;box;hull;@conc;;2.85,1.475,0,0;1

@@ -1,0 +1,16 @@
+align;Sim centre;-96,-32,5.249
+finish;asph;.80,.80,.82,1;asphalt lot;1
+finish;conc;.86,.86,.84,1;concrete wall;1
+finish;line;.90,.76,.34,1;;1
+finish;peg;.35,.28,.2,1;;1
+finish;rock;.90,.89,.86,1;gorge rock;1
+finish;soil15;1,1,1,1;ground 1-5;1
+finish;soil16;1,1,1,1;ground 1-6;1
+finish;soil25;1,1,1,1;ground 2-5;1
+finish;soil26;1,1,1,1;ground 2-6;1
+prim;Land 1-3;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Ground 1-5;Ground 1-5;;-16,16,15.09;32,32,10.466;0,0,0;mesh;mesh;@soil15;;1,1,0,0;1
+Ground 1-6;Ground 1-6;;-16,-16,9.524;32,32,7.147;0,0,0;mesh;mesh;@soil16/rock;;1,1,0,0;1
+Ground 2-5;Ground 2-5;;16,16,8.633;32,32,9.005;0,0,0;mesh;mesh;@soil25/asph/conc/line/rock;;1,1,0,0;1
+Ground 2-6;Ground 2-6;;16,-16,7.56;32,32,11.12;0,0,0;mesh;mesh;@soil26/asph/line/rock;;1,1,0,0;1
+prim;lid over the reactor shaft until it is built;;9.3,6.4,12.826;11.9,11.3,0.31;0,0,0;box;hull;@conc;;2.975,2.825,0,0;1

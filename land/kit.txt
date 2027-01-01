@@ -1,0 +1,21 @@
+Ground and water kit
+mesh;1 Land 1-1 v0.1;Ground 1-1;Ground 1-2;Ground 2-1;Ground 2-2
+mesh;2 Land 2-1 v0.1;Ground 3-1;Ground 3-2;Ground 4-1;Ground 4-2
+mesh;3 Land 3-1 v0.1;Ground 5-1;Ground 5-2;Ground 6-1;Ground 6-2
+mesh;4 Land 4-1 v0.1;Ground 7-1;Ground 7-2;Ground 8-1;Ground 8-2
+mesh;5 Land 1-2 v0.1;Ground 1-3;Ground 1-4;Ground 2-3;Ground 2-4
+mesh;6 Land 2-2 v0.1;Ground 3-3;Ground 3-4;Ground 4-3;Ground 4-4
+mesh;7 Land 3-2 v0.1;Ground 5-3;Ground 5-4;Ground 6-3;Ground 6-4
+mesh;8 Land 4-2 v0.1;Ground 7-3;Ground 7-4;Ground 8-3;Ground 8-4
+mesh;9 Land 1-3 v0.1;Ground 1-5;Ground 1-6;Ground 2-5;Ground 2-6
+mesh;10 Land 2-3 v0.1;Ground 3-5;Ground 3-6;Ground 4-5;Ground 4-6
+mesh;11 Land 3-3 v0.1;Ground 5-5;Ground 5-6;Ground 6-5;Ground 6-6
+mesh;12 Land 4-3 v0.1;Ground 7-5;Ground 7-6 v0.2;Ground 8-5;Ground 8-6
+mesh;13 Land 1-4 v0.1;Ground 1-7;Ground 1-8;Ground 2-7;Ground 2-8
+mesh;14 Land 2-4 v0.1;Ground 3-7;Ground 3-8;Ground 4-7;Ground 4-8
+mesh;15 Land 3-4 v0.1;Ground 5-7;Ground 5-8;Ground 6-7;Ground 6-8
+mesh;16 Land 4-4 v0.1;Ground 7-7 v0.2;Ground 7-8;Ground 8-7;Ground 8-8
+mesh;17 Water v0.1;Water creek below the dam;Water creek east;Water creek long lower;Water creek long upper;Water creek plaza;Water plaza pond;Water reservoir;Water south pond
+mesh;a plain box named prim;prim
+texture;2 Textures;asphalt lot;concrete wall;gorge rock;ground 1-1;ground 1-2;ground 1-3;ground 1-4;ground 1-5;ground 1-6;ground 1-7;ground 1-8;ground 2-1;ground 2-2;ground 2-3;ground 2-4;ground 2-5;ground 2-6;ground 2-7;ground 2-8;ground 3-1;ground 3-2;ground 3-3;ground 3-4;ground 3-5;ground 3-6;ground 3-7;ground 3-8;ground 4-1;ground 4-2;ground 4-3;ground 4-4;ground 4-5;ground 4-6;ground 4-7;ground 4-8;ground 5-1;ground 5-2;ground 5-3;ground 5-4;ground 5-5;ground 5-6;ground 5-7;ground 5-8;ground 6-1;ground 6-2;ground 6-3;ground 6-4;ground 6-5;ground 6-6;ground 6-7;ground 6-8;ground 7-1;ground 7-2;ground 7-3;ground 7-4;ground 7-5;ground 7-6;ground 7-7;ground 7-8;ground 8-1;ground 8-2;ground 8-3;ground 8-4;ground 8-5;ground 8-6;ground 8-7;ground 8-8;street water
+script;3 Scripts;room_builder;room_library;room_apc;room_door;surface_water

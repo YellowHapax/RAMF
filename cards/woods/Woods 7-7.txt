@@ -1,4 +1,4 @@
-# Woods 7-7 v0.3: 32 m of the southeast woods, 140 parts, about 173 land impact
+# Woods 7-7 v0.4: 32 m of the southeast woods, 140 parts, about 173 land impact
 align;Sim centre;80,-80,11.395
 finish;pine0;.78,.88,.86,1;shortleaf pine;1
 finish;pine1;.88,.95,.84,1;shortleaf pine;1
@@ -13,9 +13,7 @@ finish;brush1;1,.96,.88,1;brush;1
 finish;floor0;1,1,1,1;forest floor;1
 finish;floor1;.9,.86,.78,1;forest floor;1
 finish;peg;.35,.28,.2,1;;1
-finish;soil;1,1,1,1;ground 7-7;1
 prim;peg;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
-Ground 7-7;Ground 7-7;;0,0,1.760;32,32,9.120;0,0,0;mesh;mesh;@soil;;1,1,0,0;1
 Bare hardwood;oak;;4.7,-3.74,10.298;17.969,18.721,19.029;0,0,138.9;mesh;none;@hard2;;1,1,0,0;1
 Bare hardwood;oak;;6.72,-9.45,7.558;14.662,15.276,15.527;0,0,161.5;mesh;none;@hard1;;1,1,0,0;1
 Bare hardwood;oak;;.31,-10.19,5.797;11.587,12.072,12.271;0,0,-106.0;mesh;none;@hard1;;1,1,0,0;1

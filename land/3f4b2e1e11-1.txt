@@ -1,0 +1,15 @@
+align;Sim centre;96,-32,-2
+finish;asph;.80,.80,.82,1;asphalt lot;1
+finish;conc;.86,.86,.84,1;concrete wall;1
+finish;line;.90,.76,.34,1;;1
+finish;peg;.35,.28,.2,1;;1
+finish;rock;.90,.89,.86,1;gorge rock;1
+finish;soil75;1,1,1,1;ground 7-5;1
+finish;soil76;1,1,1,1;ground 7-6;1
+finish;soil85;1,1,1,1;ground 8-5;1
+finish;soil86;1,1,1,1;ground 8-6;1
+prim;Land 4-3;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Ground 7-5;Ground 7-5;;-16,16,10.369;32,32,7.938;0,0,0;mesh;mesh;@soil75/asph/conc/line/rock;;1,1,0,0;1
+Ground 7-6 v0.2;Ground 7-6;;-16,-16,14.975;32,32,10.051;0,0,0;mesh;mesh;@soil76/asph/rock;;1,1,0,0;1
+Ground 8-5;Ground 8-5;;16,16,7.497;32,32,10.994;0,0,0;mesh;mesh;@soil85/asph/conc/line/rock;;1,1,0,0;1
+Ground 8-6;Ground 8-6;;16,-16,14.275;32,32,11.551;0,0,0;mesh;mesh;@soil86;;1,1,0,0;1

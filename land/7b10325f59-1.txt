@@ -1,0 +1,7 @@
+align;Sim centre;-8.815,-97.395,-2.5
+finish;peg;.35,.28,.2,1;;1
+finish;pond;.72,.84,.88,.72;street water;1
+finish;creek;.74,.86,.88,.66;street water;1
+prim;Water 3 south;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Water south pond;south pond;;16.135,-16.605,3;42.5,27.9,0.02;0,0,0;mesh;none;@pond;;1,1,0,0;1
+Water creek long lower;creek long lower;;-16.135,16.605,4.755;27.62,44.3,3.13;0,0,0;mesh;none;@creek;;1,1,0,0;1

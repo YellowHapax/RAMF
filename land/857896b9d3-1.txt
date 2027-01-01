@@ -1,0 +1,8 @@
+align;Sim centre;-55.445,13.378,4.27
+finish;peg;.35,.28,.2,1;;1
+finish;pond;.72,.84,.88,.72;street water;1
+finish;creek;.74,.86,.88,.66;street water;1
+prim;Water 1 west;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Water reservoir;reservoir;;1.395,60.757,21.06;43.2,63.93,0.02;0,0,0;mesh;none;@pond;;1,1,0,0;1
+Water creek below the dam;creek below the dam;;-10.135,-8.788,9.905;17.76,43.02,8.55;0,0,0;mesh;none;@creek;;1,1,0,0;1
+Water creek long upper;creek long upper;;8.74,-51.968,3;24.63,43.9,7.4;0,0,0;mesh;none;@creek;;1,1,0,0;1

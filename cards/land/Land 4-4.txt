@@ -1,0 +1,12 @@
+# Land 4-4 v0.1: 4 tiles of ground, about 97 land impact
+align;Sim centre;96,-96,6.442
+finish;peg;.35,.28,.2,1;;1
+finish;soil77;1,1,1,1;ground 7-7;1
+finish;soil78;1,1,1,1;ground 7-8;1
+finish;soil87;1,1,1,1;ground 8-7;1
+finish;soil88;1,1,1,1;ground 8-8;1
+prim;Land 4-4;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
+Ground 7-7 v0.2;Ground 7-7;;-16,16,7.012;32,32,8.52;0,0,0;mesh;mesh;@soil77;;1,1,0,0;1
+Ground 7-8;Ground 7-8;;-16,-16,4.936;32,32,5.871;0,0,0;mesh;mesh;@soil78;;1,1,0,0;1
+Ground 8-7;Ground 8-7;;16,16,8.79;32,32,6.491;0,0,0;mesh;mesh;@soil87;;1,1,0,0;1
+Ground 8-8;Ground 8-8;;16,-16,9.238;32,32,6.188;0,0,0;mesh;mesh;@soil88;;1,1,0,0;1
