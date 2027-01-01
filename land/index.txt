@@ -17,7 +17,7 @@ Land 4-1;3a7f7b398c;1;6
 Land 4-2;fd2d97627c;1;5
 Land 4-3;3f4b2e1e11;1;5
 Land 4-4;c01a04da25;1;5
-The dam;22a02ed68e;4;88
+The dam;056c715ac5;4;88
 Water 1 west;857896b9d3;1;4
 Water 2 east;361a550686;1;4
 Water 3 south;7b10325f59;1;3

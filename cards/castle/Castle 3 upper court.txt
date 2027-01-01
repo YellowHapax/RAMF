@@ -1,0 +1,67 @@
+# Castle 3 upper court, v0.1, for room_builder v2.0
+finish;cconc;.8,.81,.81,1;concrete wall;.062
+finish;cglass;.13,.2,.26,.62;;1
+finish;clite;.86,.95,1,1;;1
+finish;cmark;.8,.42,.1,1;;1
+finish;cpanel;.37,.39,.41,1;steel;.5
+finish;cpave;.74,.75,.74,1;concrete paving;.062
+finish;cslab;.82,.83,.82,1;concrete roof;.062
+finish;csteel;.19,.2,.22,1;steel;.5
+finish;hid;1,1,1,0;;1
+finish;iequip;.58,.61,.63,1;;1
+finish;ifloor;.8,.8,.79,1;dark terrazzo;.5
+finish;igold;.66,.56,.28,1;;1
+finish;ilite;1,.97,.86,1;;1
+finish;iscreen;.3,.55,.68,.8;;1
+finish;isoft;.86,.8,.74,1;timber;.5
+finish;isteel;.3,.32,.35,1;steel;.5
+finish;iwall;.95,.94,.91,1;plaster;.25
+finish;ksign;1,1,.99,1;castle signs;0
+align;Sim centre;12,78,36
+prim;Castle 3 upper court;;0,0,0;.5,.5,.5;0,0,0;box;none;@cconc;;1,1,0,0;1
+cas walls 2w;walls 2w;;-12.15,-4.3,-.185;29.399,24.869,14.431;0,0,0;mesh;mesh;@cconc/cpave/csteel;;1,1,0,0;1
+cas walls 2e;walls 2e;;16.275,-4.152,.948;32.55,24.306,12.165;0,0,0;mesh;mesh;@cconc/cpave/csteel;;1,1,0,0;1
+cas parapets 2w;parapets 2w;lit,lights,2,0.12;-3.25,-4.4,3.15;42.501,21.299,12.3;0,0,0;mesh;mesh;@cconc/cglass/clite/csteel;;1,1,0,0;1
+cas parapets 2e;parapets 2e;lit,lights,2,0.12;4.075,-4.475,2.976;56.15,21.05,11.95;0,0,0;mesh;mesh;@cconc/cglass/clite/csteel;;1,1,0,0;1
+cas steps 1;steps 1;;7.193,11.256,5.756;20.226,29.114,16.512;0,0,0;mesh;mesh;@cconc/cpave;;1,1,0,0;1
+cas post 2;post 2;lit,lights,2,0.12;1.7,-7.6,8.665;4.7,4.7,11.93;0,0,0;mesh;mesh;@cconc/cglass/clite/cmark/cpanel/cslab/csteel;;1,1,0,0;1
+cas topside;topside;lit,lights,2,0.12;-11.125,13.05,9.29;13.851,11.9,4.981;0,0,0;mesh;mesh;@cconc/cglass/clite/cmark/cpave/cslab/csteel;;1,1,0,0;1
+cas topside inside;topside inside;lit,lights,2,0.10;-13.845,10.625,9.22;17.409,6.35,10.4;0,0,0;mesh;none;@iequip/igold/ilite/isoft/isteel/iwall;;1,1,0,0;1
+cas gate D;gate D;lit,lights,1,0.12;22.2,-14.1,4.55;6.4,1.7,3.3;0,0,0;mesh;mesh;@cconc/clite/cmark/cpanel/cslab/csteel;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,8,0.6;22.2,-14.9,5.6;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+cas hop office;hop office;lit,lights,2,0.12;-11.7,-4.2,6.043;16.8,11.4,6.586;0,0,0;mesh;mesh;@cconc/cglass/clite/cpanel/cpave/cslab/csteel;;1,1,0,0;1
+cas hop office inside;hop office inside;lit,lights,3,0.10,equip,4,0.03;-11.7,-4.136,5.463;14.639,9.126,4.286;0,0,0;mesh;mesh;@iequip/ifloor/igold/ilite/iscreen/isoft/isteel/iwall;;1,1,0,0;1
+HS door leaf;door hop office;door,powered,s,0.75,hop-office,-12.100,-8.640,4.540;-12.1,-8.64,4.54;.8,.062,2.3;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door hop office;door,powered,s,0.75,hop-office,-11.300,-8.640,4.540;-11.3,-8.64,4.54;.8,.062,2.3;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS exit light;exit light hop-office;lit,exit,1,.10,escape,2,.45;-11.7,-8.508,5.91;.852,.173,.22;0,0,180;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;sign hop;lit,lights,-1,.02;-11.7,-9.16,6.19;2.4,.04,.338;0,0,0;box;none;@ksign;;.499,.1387,.25,.0078;1
+HS door leaf;door hop office 0;door,staff,s,1.16,hop-office-0,-17.600,-4.980,4.540;-17.6,-4.98,4.54;1.2,.062,2.3;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door hop office 1;door,staff,s,1.16,hop-office-1,-9.420,-1.200,4.540;-9.42,-1.2,4.54;1.2,.062,2.3;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7840000000000005,8.340000000000003,0.6;-15.3,-6.75,7.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7840000000000005,8.340000000000003,0.6;-8.1,-6.75,7.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.9452500000000001,9.9525,0.6;-14.25,-2.25,7.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7667499999999996,8.167499999999995,0.6;-7.05,-2.25,7.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,14,0.6;-11.7,-4.2,6.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+cas ops centre;ops centre;lit,lights,2,0.12;17.5,-2.5,8.19;23.2,13.201,10.88;0,0,0;mesh;mesh;@cconc/cglass/clite/cmark/cpanel/cpave/cslab/csteel;;1,1,0,0;1
+cas ops centre inside;ops centre inside;lit,lights,3,0.10,equip,4,0.03;17.56,-2.5,5.863;20.92,11.052,5.086;0,0,0;mesh;mesh;@iequip/ifloor/igold/ilite/iscreen/isoft/isteel/iwall;;1,1,0,0;1
+HS door leaf;door ops centre;door,powered,s,0.75,ops-centre,17.100,-7.840,4.540;17.1,-7.84,4.54;.8,.062,2.3;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door ops centre;door,powered,s,0.75,ops-centre,17.900,-7.840,4.540;17.9,-7.84,4.54;.8,.062,2.3;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS exit light;exit light ops-centre;lit,exit,1,.10,escape,2,.45;17.5,-7.709,5.91;.852,.173,.22;0,0,180;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;sign ops;lit,lights,-1,.02;17.5,-8.36,6.19;2,.04,.281;0,0,0;box;none;@ksign;;.499,.1387,-.25,-.1328;1
+HS door leaf;door ops centre 0;door,staff,s,1.76,ops-centre-0,16.200,-4.380,4.540;16.2,-4.38,4.54;1.8,.062,2.3;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door ops centre 1;door,staff,s,1.36,ops-centre-1,21.180,0.600,4.540;21.18,.6,4.54;1.4,.062,2.3;0,0,270;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door ops centre 2;door,powered,s,1.36,ops-centre-2,21.180,-6.400,4.540;21.18,-6.4,4.54;1.4,.062,2.3;0,0,90;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7658333333333331,8.158333333333331,0.6;17.5,-6.05,7.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.9612083333333337,10.112083333333334,0.6;10.575,-.65,7.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.9612083333333337,10.112083333333334,0.6;17.525,-.65,7.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.7627499999999999,8.1275,0.6;10.55,-6.05,7.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8547500000000001,9.047500000000001,0.6;24.45,.25,7.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8662500000000003,9.162500000000003,0.6;24.45,-5.15,7.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light escape;light,escape,1,.05,.03,0.6,14,0.6;17.5,-2.5,6.02;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.8,11,0.6;-12,11,9.7;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+prim;light prim;light,lights,1,.95,.86,0.6,7,0.6;-7.8,7,9.3;.1,.1,.1;0,0,0;box;none;@hid;;.1,.1,0,0;1
+HS door leaf;door topside;door,staff,s,1.25,topside,-8.450,8.260,8.260;-8.45,8.26,8.26;1.3,.062,2.42;0,0,180;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS door leaf;door topside;door,staff,s,1.25,topside,-7.150,8.260,8.260;-7.15,8.26,8.26;1.3,.062,2.42;0,0,0;mesh;hull;0.66,0.69,0.71/0.24,0.26,0.29/0.88,0.52,0.14/0.20,0.28,0.32;;1,1,0,0;1
+HS exit light;exit light topside;lit,exit,1,.10,escape,2,.45;-7.8,8.401,9.75;.852,.173,.22;0,0,180;mesh;none;0.06,0.30,0.16/0.85,1.00,0.90/0.90,0.10,0.06/0.20,0.21,0.23;;1,1,0,0;1
+prim;sign topside;lit,lights,-1,.02;-7.8,7.03,9.72;2.4,.04,.338;0,0,0;box;none;@ksign;;.499,.1387,.25,-.2734;1
+HS apc;apc;apc,castle-upper,8,6,14,4;20.808,2,4.85;.44,.14,.64;0,0,270;mesh;none;0.60,0.63,0.65/0.13,0.14,0.16/0.30,0.75,0.55/0.85,0.20,0.15/0.95,0.80,0.35/0.35,0.65,0.95/0.45,0.85,0.55/0.35,0.90,0.45;;1,1,0,0;1

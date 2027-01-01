@@ -1,0 +1,4 @@
+Castle 1 lower courts;4f59bba462;4;57
+Castle 2 middle courts;142e2df120;3;54
+Castle 3 upper court;5091606c9b;3;47
+Castle 4 keep;63c60bc71e;3;50

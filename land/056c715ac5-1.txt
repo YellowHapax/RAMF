@@ -1,14 +1,14 @@
 finish;batten;1,.96,.86,1;;1
 finish;brass;1,.95,.85,1;brass;1
 finish;conc;.86,.86,.84,1;concrete wall;.062
-finish;damc;.86,.86,.83,1;concrete wall;1
+finish;damc;.86,.86,.83,1;concrete wall;.25
 finish;damd;.24,.25,.27,1;;1
 finish;damf;.78,.16,.12,1;;1
 finish;damg;.3,.41,.47,.45;;1
 finish;daml;1,.9,.7,1;;1
 finish;damp;.2,.42,.57,1;;1
 finish;dampool;.74,.86,.9,.7;street water;1
-finish;damr;.5,.51,.53,1;concrete paving;1
+finish;damr;.5,.51,.53,1;concrete paving;.25
 finish;dams;.45,.48,.5,1;steel;1
 finish;damw;.9,.97,1,1;gorge falls;1
 finish;damy;.93,.72,.15,1;;1
