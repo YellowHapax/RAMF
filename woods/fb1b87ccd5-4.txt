@@ -1,0 +1,19 @@
+Shortleaf pine edge;young pine;;18.672,29.154,5.997;5.263,5.313,10.715;0,0,-15.7;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-21.465,-2.379,6.792;2.958,2.987,6.023;0,0,-104.4;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;12.102,-14.262,5.626;4.964,5.012,10.107;0,0,-167.0;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;-15.663,29.248,10.282;5.782,5.935,14.416;0,0,-114.6;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;12.657,-17.634,5.22;4.801,4.847,9.775;0,0,-109.9;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;10.754,1.907,5.52;4.399,4.441,8.956;0,0,11.8;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;12.309,-2.155,4.646;3.177,3.208,6.469;0,0,32.5;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;6.653,.935,5.685;4.658,4.702,9.483;0,0,-103.9;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;12.868,28.371,9.264;6.477,6.648,16.149;0,0,-97.8;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;17.948,-12.912,4.735;3.631,3.666,7.393;0,0,87.1;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;10.087,-4.931,9.308;6.502,6.673,16.211;0,0,-93.7;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;21.466,-4.937,5.464;4.509,4.553,9.181;0,0,-7.3;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;8.594,-9.535,9.279;6.759,6.937,16.85;0,0,-165.6;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;1.391,3.996,9.359;7.027,7.212,17.521;0,0,-112.0;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;14.576,7.524,5.764;5.005,5.053,10.191;0,0,-21.4;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;17.407,-.339,8.681;6.193,6.356,15.44;0,0,133.7;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;22.437,-1.543,8.498;6.154,6.316,15.342;0,0,-94.6;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-20.153,23.112,4.842;3.839,3.876,7.817;0,0,-150.2;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;-17.441,-10.5,10.563;7.17,7.358,17.875;0,0,121.3;mesh;none;@pine1;;1,1,0,0;1

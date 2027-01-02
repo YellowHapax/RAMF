@@ -1,4 +1,4 @@
-# Trees A6 v0.1: 31 parts, about 30 land impact
+# Trees A6 v0.2: 31 parts, about 30 land impact
 align;Sim centre;-111.053,-119.165,13.085
 finish;pine0;.78,.88,.86,1;shortleaf pine;1
 finish;pine1;.88,.95,.84,1;shortleaf pine;1

@@ -1,11 +1,10 @@
-# Trees F5 v0.1: 23 parts, about 27 land impact
+# Trees F5 v0.2: 23 parts, about 26 land impact
 align;Sim centre;119.521,-104.006,16.148
 finish;pine0;.78,.88,.86,1;shortleaf pine;1
 finish;pine1;.88,.95,.84,1;shortleaf pine;1
 finish;pine2;1,1,.96,1;shortleaf pine;1
 finish;pine3;.98,.96,.78,1;shortleaf pine;1
 finish;pine4;.88,.84,.68,1;shortleaf pine;1
-finish;hard1;.9,.88,.88,1;hardwood;1
 finish;hard2;1,1,1,1;hardwood;1
 finish;scrub1;.9,.88,.84,1;brush;1
 finish;floor0;1,1,1,1;forest floor;1
@@ -21,7 +20,7 @@ Shortleaf pine edge;redcedar;;-.943,8.002,1.06;3.269,3.301,6.656;0,0,-125.8;mesh
 Shortleaf pine tall;pine;;-3.58,-5.21,10.141;6.769,6.948,16.877;0,0,57.5;mesh;none;@pine3;;1,1,0,0;1
 Shortleaf pine tall;pine;;.658,-3.568,8.831;5.971,6.128,14.886;0,0,-82.9;mesh;none;@pine1;;1,1,0,0;1
 Shortleaf pine tall;pine;;3.004,3.045,6.614;5.79,5.942,14.435;0,0,112.4;mesh;none;@pine3;;1,1,0,0;1
-Bare hardwood;oak;;5.469,-6.794,7.828;11.551,12.035,12.233;0,0,-14.9;mesh;none;@hard1;;1,1,0,0;1
+Shortleaf pine tall;pine;;5.528,-6.928,10.922;7.49,7.687,18.674;0,0,-14.9;mesh;none;@pine4;;1,1,0,0;1
 Shortleaf pine tall;pine;;.872,-7.385,9.521;6.307,6.473,15.723;0,0,51.0;mesh;none;@pine4;;1,1,0,0;1
 Cut stump;stump;;-.971,1.025,.788;1.66,1.588,.778;0,0,25.4;mesh;hull;@floor0;;1,1,0,0;1
 Shortleaf pine tall;pine;;3.835,7.419,5.289;6.115,6.276,15.245;0,0,-26.0;mesh;none;@pine1;;1,1,0,0;1

@@ -1,0 +1,28 @@
+Shortleaf pine edge;young pine;;-2.236,2.111,7.221;4.504,4.547,9.17;0,0,13.1;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-3.865,5.379,8.179;3.617,3.652,7.365;0,0,139.4;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-3.871,-7.762,4.2;4.041,4.079,8.227;0,0,92.0;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-5.406,1.296,8.449;5.207,5.257,10.602;0,0,110.1;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-8.781,-10.518,6.647;5.091,5.14,10.366;0,0,150.4;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine tall;pine;;-9.686,9.449,16.097;5.853,6.007,14.593;0,0,-50.4;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;20.709,-18.934,2.413;5.25,5.3,10.689;0,0,32.9;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-16.229,-10.786,6.308;5.255,5.305,10.699;0,0,18.9;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-13.435,-3.855,5.98;2.852,2.88,5.807;0,0,-104.0;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-9.517,-1.244,8.142;5.355,5.406,10.902;0,0,-103.8;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine tall;pine;;26.368,-.656,2.78;5.588,5.735,13.931;0,0,-27.2;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine tall;pine;;17.923,-26.219,.78;5.649,5.797,14.083;0,0,-30.0;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;24.015,-19.838,4.256;5.92,6.076,14.76;0,0,-173.7;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-15.01,6.609,12.72;3.306,3.338,6.731;0,0,-35.0;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;18.139,-2.04,2.682;4.605,4.65,9.377;0,0,-32.4;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-3.93,-10.912,5.482;4.717,4.762,9.604;0,0,127.8;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-10.139,-8.837,5.986;4.854,4.9,9.882;0,0,-165.8;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-10.194,-13.2,5.681;4.806,4.852,9.784;0,0,147.0;mesh;none;@pine0;;1,1,0,0;1
+Bare sapling;sapling;;26.733,4.66,3.599;4.752,4.912,6.253;0,0,-148.8;mesh;none;@hard3;;1,1,0,0;1
+Bare sapling;sapling;;-12.845,18.189,15.798;4.567,4.721,6.011;0,0,176.0;mesh;none;@hard1;;1,1,0,0;1
+Bare sapling;sapling;;3.656,11.096,6.135;3.914,4.045,5.151;0,0,-86.0;mesh;none;@hard1;;1,1,0,0;1
+Bare sapling;sapling;;20.217,-5.143,.348;4.966,5.133,6.535;0,0,-121.3;mesh;none;@hard3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-13.033,20.413,17.31;3.594,3.629,7.318;0,0,-66.8;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-15.622,18.022,17.225;3.381,3.414,6.884;0,0,73.9;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-14.057,19.181,18.175;4.593,4.637,9.351;0,0,-70.3;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-15.458,19.501,17.214;2.933,2.962,5.973;0,0,109.3;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-17.203,17.455,17.164;2.908,2.936,5.921;0,0,-53.8;mesh;none;@cedar;;1,1,0,0;1
+Shortleaf pine edge;redcedar;;-15.99,16.544,16.209;2.529,2.553,5.149;0,0,110.0;mesh;none;@cedar;;1,1,0,0;1

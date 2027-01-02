@@ -1,4 +1,4 @@
-# Trees E5 v0.1: 33 parts, about 40 land impact
+# Trees E5 v0.2: 33 parts, about 40 land impact
 align;Sim centre;86.165,-105.736,11.131
 finish;pine0;.78,.88,.86,1;shortleaf pine;1
 finish;pine1;.88,.95,.84,1;shortleaf pine;1

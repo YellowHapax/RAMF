@@ -1,11 +1,10 @@
-# Trees F2 v0.1: 72 parts, about 68 land impact
+# Trees F2 v0.2: 72 parts, about 64 land impact
 align;Sim centre;119.827,61.295,11.768
 finish;pine0;.78,.88,.86,1;shortleaf pine;1
 finish;pine1;.88,.95,.84,1;shortleaf pine;1
 finish;pine2;1,1,.96,1;shortleaf pine;1
 finish;pine3;.98,.96,.78,1;shortleaf pine;1
 finish;pine4;.88,.84,.68,1;shortleaf pine;1
-finish;hard0;.8,.78,.78,1;hardwood;1
 finish;hard2;1,1,1,1;hardwood;1
 finish;hard3;1,.92,.82,1;hardwood;1
 finish;scrub0;1,1,1,1;brush;1
@@ -15,12 +14,12 @@ finish;peg;.35,.28,.2,1;;1
 finish;cedar;.72,.8,.7,1;shortleaf pine;1
 prim;Trees F2;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
 Shortleaf pine edge;redcedar;;6.603,7.61,10.602;2.937,2.965,5.98;0,0,125.4;mesh;none;@cedar;;1,1,0,0;1
-Bare hardwood;oak;;5.663,1.895,14.522;17.969,18.721,19.029;0,0,-157.3;mesh;none;@hard0;;1,1,0,0;1
+Shortleaf pine tall;pine;;5.531,1.967,14.583;7.679,7.881,19.145;0,0,-157.3;mesh;none;@pine1;;1,1,0,0;1
 Bare hardwood;oak;;-3.587,-4.465,6.94;12.166,12.676,12.884;0,0,-69.3;mesh;none;@hard3;;1,1,0,0;1
 Shortleaf pine edge;redcedar;;.746,5.615,6.823;3.12,3.15,6.352;0,0,31.3;mesh;none;@cedar;;1,1,0,0;1
 Shortleaf pine tall;pine;;6.36,-11.631,7.912;5.669,5.818,14.134;0,0,-55.6;mesh;none;@pine3;;1,1,0,0;1
 Shortleaf pine tall;pine;;1.997,-7.306,6.458;5.724,5.875,14.271;0,0,-3.5;mesh;none;@pine0;;1,1,0,0;1
-Bare hardwood;hickory;;.673,-2.715,8.459;11.551,12.035,12.233;0,0,121.8;mesh;none;@hard3;;1,1,0,0;1
+Shortleaf pine tall;pine;;.718,-2.586,10.962;6.996,7.181,17.443;0,0,121.8;mesh;none;@pine4;;1,1,0,0;1
 Shortleaf pine tall;pine;;4.816,-18.601,11.894;5.801,5.954,14.462;0,0,53.1;mesh;none;@pine1;;1,1,0,0;1
 Shortleaf pine tall;pine;;2.475,-12.278,8.196;5.474,5.618,13.647;0,0,-105.0;mesh;none;@pine1;;1,1,0,0;1
 Shortleaf pine tall;pine;;-.957,-8.905,8.925;6.02,6.179,15.01;0,0,121.0;mesh;none;@pine4;;1,1,0,0;1

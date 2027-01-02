@@ -1,5 +1,0 @@
-align;Sim centre;-29.62,79.42,24.742
-finish;scrub0;1,1,1,1;brush;1
-finish;peg;.35,.28,.2,1;;1
-prim;Trees C2;;0,0,0;.5,.5,.5;0,0,0;box;none;@peg;;1,1,0,0;1
-Bramble patch;bramble;;-.184,-.241,1.756;3.338,2.727,1.904;2.3,-10.8,-47.0;mesh;none;@scrub0;;1,1,0,0;1

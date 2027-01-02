@@ -1,9 +1,0 @@
-Scrub oak patch;scrub oak;;-2.49,12.413,-1.588;2.714,2.286,2.201;2.7,20.1,25.6;mesh;none;@scrub0;;1,1,0,0;1
-Scrub oak patch;scrub oak;;15.048,4.03,-1.055;3.173,2.673,2.574;-6.4,16.4,79.2;mesh;none;@scrub1;;1,1,0,0;1
-Bare sapling;sapling;;7.682,-16.66,.04;4.661,4.818,6.134;0,0,32.4;mesh;none;@hard3;;1,1,0,0;1
-Shortleaf pine edge;young pine;;-29.25,-12.591,3.919;5.193,5.243,10.573;0,0,-155.7;mesh;none;@pine3;;1,1,0,0;1
-Shortleaf pine tall;pine;;-25.148,-6.455,9.492;6.634,6.809,16.54;0,0,-23.1;mesh;none;@pine2;;1,1,0,0;1
-prim;trunk;;-25.183,-6.331,2.857;.392,.392,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
-Shortleaf pine edge;young pine;;-28.734,-9.786,4.86;5.154,5.203,10.493;0,0,2.0;mesh;none;@pine4;;1,1,0,0;1
-Shortleaf pine edge;young pine;;-27.45,-13.656,3.352;5.076,5.125,10.335;0,0,154.4;mesh;none;@pine0;;1,1,0,0;1
-Shortleaf pine edge;young pine;;-27.334,-.615,8.459;4.918,4.965,10.013;0,0,-26.5;mesh;none;@pine2;;1,1,0,0;1

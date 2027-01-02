@@ -1,4 +1,4 @@
-# Trees D2 v0.1: 8 parts, about 7 land impact
+# Trees D2 v0.2: 8 parts, about 7 land impact
 align;Sim centre;63.537,57.151,25.578
 finish;pine0;.78,.88,.86,1;shortleaf pine;1
 finish;pine1;.88,.95,.84,1;shortleaf pine;1

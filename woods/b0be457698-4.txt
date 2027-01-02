@@ -1,0 +1,29 @@
+Bluestem patch;reeds;;-3.327,14.642,2.24;3.311,2.78,1.192;-1.8,23.0,117.5;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-1.909,8.926,1.577;2.244,1.884,.808;0.4,14.7,56.8;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;17.212,-16.69,-3.997;2.51,2.107,.904;-12.8,7.5,13.3;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-1.623,14.985,1.667;3.073,2.58,1.107;-0.1,13.8,-44.9;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-2.861,19.304,2.055;3.317,2.785,1.194;1.7,22.4,-67.1;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-.67,17.333,1.374;2.297,1.929,.827;0,-9.8,-118.4;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-1.506,21.054,1.557;2.533,2.127,.912;4.2,8.7,90.3;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;11.574,-9.772,-4.002;1.986,1.668,.715;8.6,4.7,36.8;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-.257,11.786,1.577;2.357,1.979,.849;-2.5,-21.5,-5.7;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-.954,18.681,1.349;2.229,1.871,.803;0.1,2.6,-87.4;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-.458,14.726,1.487;2.589,2.173,.932;0.2,-13.0,127.7;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-.17,20.754,1.593;2.157,1.811,.777;5.5,-18.3,-159.1;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;13.483,-11.709,-4.28;2.482,2.084,.894;-3.0,11.3,-33.5;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-2.28,6.757,1.946;3.719,3.123,1.339;0,18.2,160.2;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;16.483,-15.206,-4.185;2.68,2.25,.965;-12.6,8.3,-47.0;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-2.999,11.671,2.088;3.276,2.75,1.18;1.8,19.4,142.0;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;4.942,1.034,-.704;1.398,1.173,.503;20.9,-12.1,-75.9;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-1.279,10.392,1.434;2.22,1.864,.8;0,9.4,97.6;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;14.476,-13.34,-4.231;2.64,2.217,.951;-8.0,9.8,146.6;mesh;none;@reed;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-9.8,10.545,9.014;3.485,3.518,7.096;0,0,-51.4;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine tall;pine;;-10.354,2.247,12.504;5.778,5.93,14.404;0,0,102.7;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-12.494,.019,9.465;4.749,4.795,9.67;0,0,-110.0;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine tall;pine;;21.71,6.003,8.5;5.647,5.795,14.078;0,0,-98.5;mesh;none;@pine2;;1,1,0,0;1
+prim;trunk;;21.805,6.059,3.047;.334,.334,3;0,0,0;cyl;hull;1,1,1;;1,1,0,0;0
+Shortleaf pine edge;young pine;;-5.176,-2.175,7.58;4.669,4.713,9.506;0,0,-155.5;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;6.443,-17.825,2.595;5.026,5.074,10.233;0,0,-13.3;mesh;none;@pine2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;21.099,-4.268,3.601;5.186,5.236,10.559;0,0,152.8;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-18.481,-13.819,4.241;3.133,3.163,6.379;0,0,-140.2;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;8.584,-17.067,1.416;4.123,4.163,8.394;0,0,-105.7;mesh;none;@pine3;;1,1,0,0;1

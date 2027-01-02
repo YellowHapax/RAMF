@@ -1,4 +1,4 @@
-# Trees F1 v0.1: 59 parts, about 54 land impact
+# Trees F1 v0.2: 59 parts, about 54 land impact
 align;Sim centre;120.791,109.006,31.069
 finish;pine0;.78,.88,.86,1;shortleaf pine;1
 finish;pine1;.88,.95,.84,1;shortleaf pine;1

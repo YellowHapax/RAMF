@@ -1,4 +1,4 @@
-# Trees E1 south v0.1: 130 parts, about 101 land impact
+# Trees E1 south v0.2: 130 parts, about 101 land impact
 align;Sim centre;78.693,94.495,35.963
 finish;pine0;.78,.88,.86,1;shortleaf pine;1
 finish;pine1;.88,.95,.84,1;shortleaf pine;1

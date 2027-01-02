@@ -1,0 +1,1 @@
+Shortleaf pine edge;young pine;;-7.067,19.087,3.23;5.319,5.37,10.831;0,0,23.3;mesh;none;@pine0;;1,1,0,0;1

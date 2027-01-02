@@ -1,0 +1,28 @@
+Bluestem patch;bluestem;;10.642,-18.576,4.399;4.067,3.414,1.464;19.9,13.6,131.0;mesh;none;@scrub1;;1,1,0,0;1
+Buckbrush patch;buckbrush;;7.469,17.419,7.509;2.124,1.534,.998;15.6,-4.4,-56.9;mesh;none;@scrub1;;1,1,0,0;1
+Bramble patch;bramble;;-11.14,-8.603,6.216;4.184,3.419,2.387;1.1,12.3,-155.5;mesh;none;@scrub0;;1,1,0,0;1
+Scrub oak patch;scrub oak;;-7.126,.263,5.085;3.414,2.875,2.769;-3.9,23.7,-23.6;mesh;none;@scrub0;;1,1,0,0;1
+Bluestem patch;bluestem;;-11.904,-2.214,5.883;2.924,2.455,1.053;0.7,20.6,-108.9;mesh;none;@scrub0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-7.41,13.508,8.489;2.84,2.867,5.783;0,0,150.6;mesh;none;@pine1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-13.715,3.447,9.797;3.696,3.731,7.524;0,0,-145.2;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;10.17,13.988,10.855;3.654,3.689,7.439;0,0,-75.5;mesh;none;@pine3;;1,1,0,0;1
+Shortleaf pine edge;young pine;;5.067,6.757,9.928;4.135,4.174,8.418;0,0,-108.8;mesh;none;@pine0;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-19.407,-11.708,12.361;4.573,4.617,9.312;0,0,34.1;mesh;none;@pine0;;1,1,0,0;1
+Bare sapling;sapling;;-1.747,10.385,7.554;4.526,4.679,5.957;0,0,76.7;mesh;none;@hard2;;1,1,0,0;1
+Shortleaf pine edge;young pine;;-19.545,-8.963,10.916;3.113,3.143,6.338;0,0,17.3;mesh;none;@pine4;;1,1,0,0;1
+Bare sapling;sapling;;-5.339,-12.323,5.626;3.875,4.006,5.1;0,0,-164.5;mesh;none;@hard1;;1,1,0,0;1
+Shortleaf pine edge;young pine;;10.123,4.894,10.12;3.839,3.875,7.816;0,0,-119.2;mesh;none;@pine4;;1,1,0,0;1
+Shortleaf pine edge;young pine;;6.344,12.883,10.274;3.251,3.282,6.618;0,0,162.7;mesh;none;@pine1;;1,1,0,0;1
+Bare sapling;sapling;;-6.33,-4.547,6.636;4.786,4.947,6.298;0,0,31.2;mesh;none;@hard0;;1,1,0,0;1
+Bluestem patch;reeds;;-.984,1.466,1.12;2.823,2.37,1.016;-9.9,-20.8,17.7;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;2.762,1.041,1.378;1.109,.931,.399;12.0,-20.9,144.1;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;3.184,-4.529,1.22;1.721,1.445,.62;-22.5,-8.6,46.4;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;3.562,-1.436,.865;1.373,1.153,.495;13.3,-20.2,130.4;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-3.54,3.188,1.335;3.564,2.993,1.283;-14.2,19.6,-15.3;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-3.419,6.567,1.143;1.59,1.335,.573;17.0,-17.2,20.7;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;.168,-1.955,.97;2.839,2.383,1.022;-10.4,16.0,169.8;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;-6.225,7.539,.857;1.737,1.459,.626;14.1,19.6,-173.9;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;5.884,-3.292,1.925;1.445,1.213,.52;4.5,-14.4,-168.9;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;1.395,1.461,1.514;2.231,1.873,.803;16.7,2.8,-13.4;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;21.834,-12.954,.656;1.154,.969,.416;14.1,19.6,83.3;mesh;none;@reed;;1,1,0,0;1
+Bluestem patch;reeds;;14.467,-13.866,.686;2.497,2.096,.899;-10.8,2.5,179.6;mesh;none;@reed;;1,1,0,0;1

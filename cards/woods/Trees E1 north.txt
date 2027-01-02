@@ -1,4 +1,4 @@
-# Trees E1 north v0.1: 127 parts, about 133 land impact
+# Trees E1 north v0.2: 127 parts, about 129 land impact
 align;Sim centre;87.283,117.043,39.67
 finish;pine0;.78,.88,.86,1;shortleaf pine;1
 finish;pine1;.88,.95,.84,1;shortleaf pine;1
@@ -6,7 +6,6 @@ finish;pine2;1,1,.96,1;shortleaf pine;1
 finish;pine3;.98,.96,.78,1;shortleaf pine;1
 finish;pine4;.88,.84,.68,1;shortleaf pine;1
 finish;hard1;.9,.88,.88,1;hardwood;1
-finish;hard2;1,1,1,1;hardwood;1
 finish;hard3;1,.92,.82,1;hardwood;1
 finish;scrub0;1,1,1,1;brush;1
 finish;scrub1;.9,.88,.84,1;brush;1
@@ -28,7 +27,7 @@ Fallen log;log;;4.827,8.701,1.593;5.554,.618,.703;-0.2,-0.8,175.5;mesh;hull;@flo
 Shortleaf pine tall;pine;;18.812,8.363,5.785;5.515,5.66,13.749;0,0,-166.5;mesh;none;@pine2;;1,1,0,0;1
 Shortleaf pine tall;pine;;7.618,8.389,8.184;5.774,5.926,14.395;0,0,140.8;mesh;none;@pine4;;1,1,0,0;1
 Shortleaf pine edge;young pine;;21.406,8.112,2.796;4.061,4.1,8.268;0,0,-44.8;mesh;none;@pine3;;1,1,0,0;1
-Bare hardwood;oak;;-7.463,7.667,8.587;14.796,15.415,15.669;0,0,-174.1;mesh;none;@hard2;;1,1,0,0;1
+Shortleaf pine tall;pine;;-7.555,7.761,9.166;6.765,6.943,16.867;0,0,-174.1;mesh;none;@pine4;;1,1,0,0;1
 Shortleaf pine edge;redcedar;;16.674,7.594,2.598;3.233,3.264,6.583;0,0,-102.4;mesh;none;@cedar;;1,1,0,0;1
 Shortleaf pine tall;pine;;-18.871,7.503,9.794;5.857,6.011,14.602;0,0,119.9;mesh;none;@pine1;;1,1,0,0;1
 Shortleaf pine edge;young pine;;-12.261,7.264,5.422;3.573,3.607,7.274;0,0,-132.4;mesh;none;@pine2;;1,1,0,0;1
@@ -78,7 +77,7 @@ Shortleaf pine tall;pine;;4.804,.663,7.808;5.828,5.981,14.529;0,0,-131.8;mesh;no
 Shortleaf pine tall;pine;;-21.521,.379,10.772;6.108,6.269,15.228;0,0,-13.0;mesh;none;@pine0;;1,1,0,0;1
 Shortleaf pine tall;pine;;22.029,.245,4.617;5.561,5.708,13.866;0,0,72.2;mesh;none;@pine2;;1,1,0,0;1
 Shortleaf pine edge;redcedar;;-19.421,.146,5.973;3.141,3.171,6.395;0,0,-64.4;mesh;none;@cedar;;1,1,0,0;1
-Bare hardwood;oak;;15.617,-.033,5.456;11.551,12.035,12.233;0,0,-13.6;mesh;none;@hard1;;1,1,0,0;1
+Shortleaf pine tall;pine;;15.684,-.177,9.289;8.109,8.322,20.216;0,0,-13.6;mesh;none;@pine3;;1,1,0,0;1
 Shortleaf pine tall;pine;;-17.441,-.103,9.077;5.603,5.751,13.97;0,0,-118.4;mesh;none;@pine3;;1,1,0,0;1
 Shortleaf pine tall;pine;;-6.555,-.31,8.903;6.095,6.256,15.196;0,0,43.3;mesh;none;@pine0;;1,1,0,0;1
 Buckbrush patch;buckbrush;;-15.295,-.291,3.026;4.236,3.058,1.99;7.9,4.9,-122.9;mesh;none;@scrub1;;1,1,0,0;1
@@ -98,7 +97,7 @@ Bramble patch;bramble;;-7.985,-2.251,2.721;4.783,3.909,2.729;7.8,-0.3,172.5;mesh
 Shortleaf pine edge;young pine;;-16.774,-2.376,5.208;3.289,3.321,6.697;0,0,-106.0;mesh;none;@pine1;;1,1,0,0;1
 Shortleaf pine tall;pine;;11.43,-2.537,6.761;5.591,5.738,13.938;0,0,129.5;mesh;none;@pine2;;1,1,0,0;1
 Shortleaf pine tall;pine;;-21.048,-2.966,10.226;5.894,6.049,14.695;0,0,100.9;mesh;none;@pine0;;1,1,0,0;1
-Bare hardwood;oak;;5.987,-3.283,7.94;13.949,14.533,14.772;0,0,-161.3;mesh;none;@hard3;;1,1,0,0;1
+Shortleaf pine tall;pine;;5.873,-3.21,9.14;6.925,7.107,17.265;0,0,-161.3;mesh;none;@pine0;;1,1,0,0;1
 Buckbrush patch;buckbrush;;7.921,-4.037,1.431;3.885,2.805,1.826;4.5,7.1,14.9;mesh;none;@scrub0;;1,1,0,0;1
 Scrub oak patch;scrub oak;;-4.612,-3.872,2.64;3.23,2.721,2.62;4.3,-0.4,-3.1;mesh;none;@scrub1;;1,1,0,0;1
 Shortleaf pine edge;young pine;;-12.901,-3.779,5.697;4.204,4.245,8.56;0,0,134.9;mesh;none;@pine3;;1,1,0,0;1
@@ -136,7 +135,7 @@ Buckbrush patch;buckbrush;;-23.329,-8.913,3.282;4.66,3.364,2.189;17.2,7.6,-20.1;
 Shortleaf pine tall;pine;;-11.246,-8.572,8.393;6.511,6.682,16.232;0,0,47.6;mesh;none;@pine3;;1,1,0,0;1
 Shortleaf pine edge;young pine;;-8.991,-8.791,5.179;5.049,5.097,10.28;0,0,-111.3;mesh;none;@pine0;;1,1,0,0;1
 Shortleaf pine edge;redcedar;;16.202,-8.946,-4.488;2.008,2.028,4.089;0,0,-172.6;mesh;none;@cedar;;1,1,0,0;1
-Bare hardwood;hickory;;-21.663,-9.173,7.818;11.551,12.035,12.233;0,0,164.1;mesh;none;@hard3;;1,1,0,0;1
+Shortleaf pine tall;pine;;-21.718,-9.042,10.665;7.284,7.476,18.161;0,0,164.1;mesh;none;@pine4;;1,1,0,0;1
 Bramble patch;bramble;;2.507,-9.205,1.818;3.999,3.268,2.281;3.4,-1.1,178.4;mesh;none;@scrub0;;1,1,0,0;1
 Shortleaf pine edge;redcedar;;-.803,-9.467,2.378;2.003,2.022,4.078;0,0,107.3;mesh;none;@cedar;;1,1,0,0;1
 Shortleaf pine tall;pine;;-5.75,-9.647,6.875;5.765,5.916,14.372;0,0,-4.9;mesh;none;@pine3;;1,1,0,0;1
