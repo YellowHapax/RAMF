@@ -1,5 +1,5 @@
 Maintenance kit
-mesh;1 Maintenance kit v0.3;maint bend in@202701011950;maint bend out@202701011950;maint crown north@202701011950;maint crown south@202701012043;maint door;maint fire@202701011950;maint flight@202701011950;maint lamp;maint oxygen@202701011950;maint rib@202701011950;maint shelter@202701011950;maint tee far turned@202701011950;maint tee near@202701011950;maint tee near turned@202701011950;maint weld@202701011950
+mesh;1 Maintenance kit v0.6;maint bend in@202701011950;maint bend out@202701011950;maint crown north@202701020106;maint crown south@202701020501;maint door;maint fire@202701011950;maint flight@202701011950;maint lamp;maint oxygen@202701011950;maint rib@202701011950;maint shelter@202701020106;maint tee far turned@202701011950;maint tee near@202701011950;maint tee near turned@202701011950;maint weld@202701011950
 mesh;2 Shared pieces v0.3;HS apc;HS door leaf@202701012043;HS exit light@202701012043;hab lamp
 mesh;a plain box named prim;prim
 texture;2 Textures;brass;maintenance floor;maintenance signs;maintenance wall;plaster;steel

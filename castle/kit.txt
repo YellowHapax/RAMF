@@ -1,17 +1,17 @@
 Castle kit
 mesh;1 Walls west v0.2;cas walls 1w@202701011950;cas walls 2w@202701011950;cas walls 3w@202701011950;cas walls 4w@202701011950
-mesh;2 Walls east v0.2;cas walls 1e@202701011950;cas walls 2e@202701011950;cas walls 3e@202701011950;cas walls 4e@202701011950
-mesh;3 Parapets low v0.3;cas parapets 1e@202701012043;cas parapets 1w@202701012043;cas parapets 3e@202701012043;cas parapets 3w@202701012043
-mesh;4 Parapets high v0.3;cas parapets 2e@202701012043;cas parapets 2w@202701012043;cas parapets 4e@202701012043;cas parapets 4w@202701012043
-mesh;5 Stairs v0.2;cas steps 1@202701011950;cas steps 2e;cas steps 2w@202701011950;cas steps 3e;cas steps 3w
-mesh;6 Curtain and bastion v0.3;cas bastion@202701012043;cas curtain north@202701012043;cas curtain south@202701011950
-mesh;7 Gates and posts v0.3;cas canopy@202701011950;cas gate A@202701011950;cas gate B@202701011950;cas gate C@202701011950;cas gate D@202701011950;cas gate E@202701011950;cas gate P@202701011950;cas gatehouse@202701012043;cas gatehouse inside@202701011950;cas post 1@202701011950;cas post 2@202701011950;cas post 3@202701011950
-mesh;8 Keep v0.4;cas keep 1@202701012043;cas keep 1 inside@202701012043;cas keep 2@202701012043;cas keep 2 inside@202701012043;cas keep 3@202701011950;cas keep 3 inside@202701012043;cas keep 4@202701011950;cas keep 4 inside@202701011950;cas shaft head@202701011950;cas topside@202701011950;cas topside inside@202701011950
-mesh;9 Paving v0.1;cas paving 1;cas paving 2;cas paving 2n;cas paving 3e;cas paving 3w;cas paving 4;cas paving 5
-mesh;10 Lower halls v0.3;cas armoury@202701011950;cas armoury inside@202701011950;cas guard hall@202701012043;cas guard hall inside@202701011950;cas inspection@202701011950;cas inspection inside@202701011950;cas records@202701011950;cas records inside@202701011950;cas stores@202701011950;cas stores inside@202701011950
-mesh;11 Upper halls v0.3;cas hop office@202701012043;cas hop office inside@202701012043;cas medical@202701012043;cas medical inside@202701011950;cas ops centre@202701012043;cas ops centre inside@202701011950;cas security@202701012043;cas security inside@202701011950
-mesh;12 Residence floors v0.4;res dining east@202701011950;res dining shell;res dining west@202701012043;res living east@202701011950;res living shell@202701011950;res living west@202701011952;res sleeping east@202701011950;res sleeping shell;res sleeping west@202701011950;res watch@202701012043
-mesh;13 Residence lift and stairs v0.3;res core high@202701011950;res core low@202701012043;res passage@202701011950;res shaft high@202701011950;res shaft low@202701011950;res spiral@202701011950
+mesh;2 Walls east v0.5;cas walls 1e@202701011950;cas walls 2e@202701020501;cas walls 3e@202701011950;cas walls 4e@202701011950
+mesh;3 Parapets low v0.6;cas parapets 1e@202701012043;cas parapets 1w@202701020501;cas parapets 3e@202701012043;cas parapets 3w@202701020501
+mesh;4 Parapets high v0.6;cas parapets 2e@202701020501;cas parapets 2w@202701020447;cas parapets 4e@202701020105;cas parapets 4w@202701020105
+mesh;5 Stairs v0.5;cas steps 1@202701020501;cas steps 2e;cas steps 2w@202701020105;cas steps 3e@202701020501;cas steps 3w
+mesh;6 Curtain and bastion v0.7;cas bastion@202701020501;cas curtain north@202701020501;cas curtain south@202701020501
+mesh;7 Gates and posts v0.7;cas canopy@202701011950;cas gate A@202701020447;cas gate B@202701020447;cas gate C@202701020501;cas gate D@202701020447;cas gate E@202701020447;cas gate P@202701020501;cas gatehouse@202701020501;cas gatehouse inside@202701011950;cas post 1@202701020105;cas post 2@202701020105;cas post 3@202701020105
+mesh;8 Keep v0.8;cas keep 1@202701020501;cas keep 1 inside@202701020501;cas keep 2@202701020105;cas keep 2 inside@202701020105;cas keep 3@202701020501;cas keep 3 inside@202701020105;cas keep 4@202701020501;cas keep 4 inside@202701020501;cas shaft head@202701011950;cas topside@202701020105;cas topside inside@202701011950
+mesh;9 Paving v0.2;cas paving 1;cas paving 2@202701020105;cas paving 2n;cas paving 3e;cas paving 3w;cas paving 4;cas paving 5
+mesh;10 Lower halls v0.5;cas armoury@202701011950;cas armoury inside@202701011950;cas guard hall@202701012043;cas guard hall inside@202701011950;cas inspection@202701011950;cas inspection inside@202701011950;cas records@202701011950;cas records inside@202701020447;cas stores@202701011950;cas stores inside@202701011950
+mesh;11 Upper halls v0.7;cas hop office@202701012043;cas hop office inside@202701012043;cas medical@202701012043;cas medical inside@202701020501;cas ops centre@202701020501;cas ops centre inside@202701011950;cas security@202701012043;cas security inside@202701011950
+mesh;12 Residence floors v0.8;res dining east@202701020501;res dining shell@202701020105;res dining west@202701012043;res living east@202701020501;res living shell@202701020105;res living west@202701011952;res sleeping east@202701020501;res sleeping shell@202701020501;res sleeping west@202701020501;res watch@202701012043
+mesh;13 Residence lift and stairs v0.6;res core high@202701011950;res core low@202701012043;res passage@202701020105;res shaft high@202701011950;res shaft low@202701011950;res spiral@202701020501
 mesh;14 Shared pieces v0.3;HS apc;HS door leaf@202701012043;HS exit light@202701012043
 mesh;a plain box named prim;prim
 texture;2 Textures;castle signs;concrete paving;concrete roof;concrete wall;dark terrazzo;plaster;residence signs;steel;terrazzo;timber

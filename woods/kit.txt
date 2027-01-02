@@ -3,4 +3,4 @@ mesh;1 Trees v0.1;Bare hardwood;Bare sapling;Shortleaf pine edge;Shortleaf pine 
 mesh;2 Undergrowth v0.1;Bluestem patch;Bramble patch;Buckbrush patch;Cut stump;Dropped limbs;Fallen log;Fallen log with roots;Fern patch;Limestone ledge;Scrub oak patch
 mesh;a plain box named prim;prim
 texture;2 Textures;brush;forest floor;hardwood;shortleaf pine
-script;3 Scripts;room_builder;room_library;room_apc;room_door
+script;3 Scripts;room_builder;room_library;room_apc;room_door;woods_wardrobe
